@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:03+02:00"},"Haltestellenname":"Wieseneckstr. (Malmsbach)","VAGKennung":"WSNECK","VGNKennung":7832,"Abfahrten":[]}

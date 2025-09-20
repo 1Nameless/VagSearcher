@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:38:18+02:00"},"Haltestellenname":"Paul-Moor-Schule (Nürnberg)","VAGKennung":"PAULMO","VGNKennung":1344,"Abfahrten":[]}

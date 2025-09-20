@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:44:33+02:00"},"Haltestellenname":"Baywa/Bahnhof (Schwabach)","VAGKennung":"SC-BAY","VGNKennung":4550,"Abfahrten":[]}

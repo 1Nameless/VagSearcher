@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:44:26+02:00"},"Haltestellenname":"Helmschule (Schwabach)","VAGKennung":"SC-HEL","VGNKennung":4353,"Abfahrten":[]}

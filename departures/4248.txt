@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:44:16+02:00"},"Haltestellenname":"Vorderer Rotenberg (Dietersdorf/SC)","VAGKennung":"DVRRTB","VGNKennung":4248,"Abfahrten":[],"Sonderinformationen":["Straßenbauarbeiten Katzwang Sportplatz: Linie 83 fährt bis 28.02.27 zwischen Katzwang Sportplatz und eine Umleitung. "]}

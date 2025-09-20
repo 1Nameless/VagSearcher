@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:36:59+02:00"},"Haltestellenname":"Neunhof Schule (Nürnberg)","VAGKennung":"NEUNSC","VGNKennung":1242,"Abfahrten":[]}

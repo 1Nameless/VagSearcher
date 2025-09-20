@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:37:51+02:00"},"Haltestellenname":"Rotfuchsstr. (Nürnberg)","VAGKennung":"ROTFUC","VGNKennung":1308,"Abfahrten":[]}

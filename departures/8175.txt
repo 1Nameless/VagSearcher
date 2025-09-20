@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:51+02:00"},"Haltestellenname":"Frankenstr. (Kleinschwarzenlohe)","VAGKennung":"KLFRNK","VGNKennung":8175,"Abfahrten":[]}

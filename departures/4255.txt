@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:44:23+02:00"},"Haltestellenname":"Schule (Wolkersdorf)","VAGKennung":"WSCHUL","VGNKennung":4255,"Abfahrten":[],"Sonderinformationen":["Straßenbauarbeiten Katzwang Sportplatz: Linie 83 fährt bis 28.02.27 zwischen Katzwang Sportplatz und eine Umleitung. "]}

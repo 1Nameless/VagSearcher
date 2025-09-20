@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:36:58+02:00"},"Haltestellenname":"Binzenweg (Nürnberg)","VAGKennung":"BINZWG","VGNKennung":1241,"Abfahrten":[]}

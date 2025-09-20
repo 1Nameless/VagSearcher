@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:31+02:00"},"Haltestellenname":"Hospiz (Rummelsberg)","VAGKennung":"RUH","VGNKennung":7886,"Abfahrten":[]}

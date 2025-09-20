@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:43:50+02:00"},"Haltestellenname":"Görlitzer Str. (Erlangen)","VAGKennung":"GOERLI","VGNKennung":3362,"Abfahrten":[]}

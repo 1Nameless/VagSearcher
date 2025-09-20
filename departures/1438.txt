@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:39:07+02:00"},"Haltestellenname":"Mögeldorfer Hauptstr. (Nürnberg)","VAGKennung":"MOEGHA","VGNKennung":1438,"Abfahrten":[]}

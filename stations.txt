@@ -1,0 +1,1019 @@
+{'Haltestellenname': 'Nürnberg Hauptbahnhof (Nürnberg)', 'VAGKennung': 'HBF,HB', 'VGNKennung': 510, 'Longitude': 11.0817969774928, 'Latitude': 49.446372198251, 'Produkte': 'Bus,Tram,UBahn'}
+{'Haltestellenname': 'Plärrer (Nürnberg)', 'VAGKennung': 'PLAE,PL', 'VGNKennung': 704, 'Longitude': 11.0647882822154, 'Latitude': 49.4480881582118, 'Produkte': 'Bus,Tram,UBahn'}
+{'Haltestellenname': 'Friedrich-Ebert-Platz (Nürnberg)', 'VAGKennung': 'FE,FRIE,FRIET', 'VGNKennung': 232, 'Longitude': 11.0715654057199, 'Latitude': 49.4623853419343, 'Produkte': 'Bus,Tram,UBahn'}
+{'Haltestellenname': 'Frankenstr. (Nürnberg)', 'VAGKennung': 'FR,FRAN', 'VGNKennung': 561, 'Longitude': 11.0863064103548, 'Latitude': 49.4293059932223, 'Produkte': 'Bus,Tram,UBahn'}
+{'Haltestellenname': 'Langwasser Mitte (Nürnberg)', 'VAGKennung': 'LM,LWMI', 'VGNKennung': 1567, 'Longitude': 11.1318743667611, 'Latitude': 49.404723473934, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Rathenauplatz (Nürnberg)', 'VAGKennung': 'RAP,RA', 'VGNKennung': 332, 'Longitude': 11.0892118095359, 'Latitude': 49.4570318401078, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Am Wegfeld (Nürnberg)', 'VAGKennung': 'AWEG-T,AWEG-B', 'VGNKennung': 1283, 'Longitude': 11.0535649562529, 'Latitude': 49.4930712895478, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Nordostbahnhof (Nürnberg)', 'VAGKennung': 'NO,N-O', 'VGNKennung': 1335, 'Longitude': 11.1047912767049, 'Latitude': 49.4725649107175, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Röthenbach (Nürnberg)', 'VAGKennung': 'ROET,RB', 'VGNKennung': 1970, 'Longitude': 11.0321300818744, 'Latitude': 49.420826740682, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Thon (Nürnberg)', 'VAGKennung': 'THON', 'VGNKennung': 1293, 'Longitude': 11.0644948455283, 'Latitude': 49.4736486760126, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Mögeldorf Bahnhof (Nürnberg)', 'VAGKennung': 'MOEG', 'VGNKennung': 1431, 'Longitude': 11.132171346846, 'Latitude': 49.4589896377473, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Schweiggerstr. (Nürnberg)', 'VAGKennung': 'SCHW', 'VGNKennung': 536, 'Longitude': 11.0900236713561, 'Latitude': 49.441491879584, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Stadtgrenze (Nürnberg)', 'VAGKennung': 'STAD,SG', 'VGNKennung': 1101, 'Longitude': 11.0112740618315, 'Latitude': 49.4654912340699, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Aufseßplatz (Nürnberg)', 'VAGKennung': 'AUFS,AP', 'VGNKennung': 534, 'Longitude': 11.0803656815774, 'Latitude': 49.4403185100074, 'Produkte': 'Bus,Tram,UBahn'}
+{'Haltestellenname': 'Christuskirche (Nürnberg)', 'VAGKennung': 'CHR', 'VGNKennung': 533, 'Longitude': 11.074481054724, 'Latitude': 49.4394173657674, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Finkenbrunn (Nürnberg)', 'VAGKennung': 'FINK', 'VGNKennung': 1758, 'Longitude': 11.0792161844277, 'Latitude': 49.4148092851819, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Hallertor (Nürnberg)', 'VAGKennung': 'HALL', 'VGNKennung': 234, 'Longitude': 11.0703084040287, 'Latitude': 49.4551820277277, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Schweinau (Nürnberg)', 'VAGKennung': 'SCHWN,SC', 'VGNKennung': 601, 'Longitude': 11.0484509052304, 'Latitude': 49.4342967117847, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'St. Johannisfriedhof (Nürnberg)', 'VAGKennung': 'ST-JOH', 'VGNKennung': 237, 'Longitude': 11.0600991281095, 'Latitude': 49.4596402277269, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Thumenberger Weg (Nürnberg)', 'VAGKennung': 'THUMEN', 'VGNKennung': 1340, 'Longitude': 11.1254919640826, 'Latitude': 49.4669147798422, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gustav-Adolf-Str. (Nürnberg)', 'VAGKennung': 'GUA,GA', 'VGNKennung': 654, 'Longitude': 11.0363067623489, 'Latitude': 49.4391055383544, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Landgrabenstr. (Nürnberg)', 'VAGKennung': 'LAND', 'VGNKennung': 531, 'Longitude': 11.067197739321, 'Latitude': 49.4395746421235, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Deichslerstr. (Nürnberg)', 'VAGKennung': 'DEICHS', 'VGNKennung': 335, 'Longitude': 11.1011922536799, 'Latitude': 49.4596252080173, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maxfeld (Nürnberg)', 'VAGKennung': 'MAXFLD,MXFLD,MF', 'VGNKennung': 331, 'Longitude': 11.084942406952, 'Latitude': 49.4633461468799, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Maximilianstr. (Nürnberg)', 'VAGKennung': 'MAXI,MA', 'VGNKennung': 701, 'Longitude': 11.0413065828442, 'Latitude': 49.4556465903685, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Meistersingerhalle (Nürnberg)', 'VAGKennung': 'MSH', 'VGNKennung': 444, 'Longitude': 11.1061060801016, 'Latitude': 49.4382185114886, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Ostbahnhof (Nürnberg)', 'VAGKennung': 'OSTB', 'VGNKennung': 1310, 'Longitude': 11.1209934018811, 'Latitude': 49.4638865117333, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Peterskirche (Nürnberg)', 'VAGKennung': 'PETERS', 'VGNKennung': 437, 'Longitude': 11.0990680726045, 'Latitude': 49.4430642816706, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Rothenburger Str. (Nürnberg)', 'VAGKennung': 'ROTH,RO', 'VGNKennung': 710, 'Longitude': 11.0549977307128, 'Latitude': 49.4444479166125, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Saarbrückener Str. (Nürnberg)', 'VAGKennung': 'SAAR', 'VGNKennung': 1756, 'Longitude': 11.0876346302199, 'Latitude': 49.4060013224716, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Tauroggenstr. (Nürnberg)', 'VAGKennung': 'TAUR', 'VGNKennung': 336, 'Longitude': 11.1059342100645, 'Latitude': 49.4605611135179, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bamberger Str. (Nürnberg)', 'VAGKennung': 'BAMN-T,BAMN-N', 'VGNKennung': 1301, 'Longitude': 11.0587184648748, 'Latitude': 49.4841848003787, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Bayernstr. (Nürnberg)', 'VAGKennung': 'BAYE', 'VGNKennung': 466, 'Longitude': 11.1031002356277, 'Latitude': 49.4314156126965, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bucher Str./Nordring (Nürnberg)', 'VAGKennung': 'BUNR', 'VGNKennung': 230, 'Longitude': 11.0680420810516, 'Latitude': 49.469226518812, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Business Tower (Nürnberg)', 'VAGKennung': 'BUSINE', 'VGNKennung': 435, 'Longitude': 11.1179971227226, 'Latitude': 49.4555825283099, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Dürrenhof (Nürnberg)', 'VAGKennung': 'DUEREN', 'VGNKennung': 427, 'Longitude': 11.0972841481455, 'Latitude': 49.448598144116, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Dutzendteich Bf (Nürnberg)', 'VAGKennung': 'DUTZ-B', 'VGNKennung': 1510, 'Longitude': 11.1172687666189, 'Latitude': 49.4370004870658, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großkraftwerk (Nürnberg)', 'VAGKennung': 'GROSKR', 'VGNKennung': 1975, 'Longitude': 11.0128866338597, 'Latitude': 49.4229838927754}
+{'Haltestellenname': 'Julienstr. (Nürnberg)', 'VAGKennung': 'JULIEN', 'VGNKennung': 236, 'Longitude': 11.0549182588613, 'Latitude': 49.4607758970059, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Muggenhof (Nürnberg)', 'VAGKennung': 'MUGGEN,MU', 'VGNKennung': 1102, 'Longitude': 11.0229394690015, 'Latitude': 49.4616251058192, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Rennweg (Nürnberg)', 'VAGKennung': 'RE,RENNWE', 'VGNKennung': 340, 'Longitude': 11.09242310926, 'Latitude': 49.4609054523943, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Schleswiger Str. (Nürnberg)', 'VAGKennung': 'SCHL-B,SCHL-T', 'VGNKennung': 1295, 'Longitude': 11.0607004578394, 'Latitude': 49.4801367592243, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Tafelhalle (Nürnberg)', 'VAGKennung': 'TAFELH', 'VGNKennung': 1338, 'Longitude': 11.1110596191454, 'Latitude': 49.4616616189603, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Vogelweiherstr. (Nürnberg)', 'VAGKennung': 'VOGELW', 'VGNKennung': 558, 'Longitude': 11.0711087407671, 'Latitude': 49.4296165036526, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Westfriedhof (Nürnberg)', 'VAGKennung': 'WEST', 'VGNKennung': 235, 'Longitude': 11.0495342632066, 'Latitude': 49.4617028602618, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Widhalmstr. (Nürnberg)', 'VAGKennung': 'WIDHAL', 'VGNKennung': 546, 'Longitude': 11.0859469600786, 'Latitude': 49.4449394538253, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Am Tillypark (Nürnberg)', 'VAGKennung': 'A-TILL', 'VGNKennung': 1987, 'Longitude': 11.0341358659025, 'Latitude': 49.4338003839134, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brehmstr. (Nürnberg)', 'VAGKennung': 'BREH', 'VGNKennung': 537, 'Longitude': 11.0681378490994, 'Latitude': 49.4350774529366, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Dianaplatz (Nürnberg)', 'VAGKennung': 'DIAN', 'VGNKennung': 539, 'Longitude': 11.0655393903826, 'Latitude': 49.4281599545508, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Dutzendteich (Nürnberg)', 'VAGKennung': 'DUTT,DUT', 'VGNKennung': 441, 'Longitude': 11.1158469448063, 'Latitude': 49.4355599704146, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Erlenstegen (Nürnberg)', 'VAGKennung': 'ERLS', 'VGNKennung': 1311, 'Longitude': 11.1370734068918, 'Latitude': 49.4720459878553, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fliegerstr. (Nürnberg)', 'VAGKennung': 'FLIEGE', 'VGNKennung': 440, 'Longitude': 11.1139019624094, 'Latitude': 49.4386741379949, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Friedenstr. (Nürnberg)', 'VAGKennung': 'FRIEDE', 'VGNKennung': 352, 'Longitude': 11.0886320013305, 'Latitude': 49.4659828160413, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gibitzenhof (Nürnberg)', 'VAGKennung': 'GIB', 'VGNKennung': 1730, 'Longitude': 11.0653113815537, 'Latitude': 49.4256494633643, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Harsdörfferplatz (Nürnberg)', 'VAGKennung': 'HARSDO,HARS', 'VGNKennung': 436, 'Longitude': 11.094050571011, 'Latitude': 49.4429621426338, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Herrnhütte (Nürnberg)', 'VAGKennung': 'HERRNH,HH', 'VGNKennung': 1324, 'Longitude': 11.1101152676491, 'Latitude': 49.4787651586559, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Heynestr. (Nürnberg)', 'VAGKennung': 'HEYNES', 'VGNKennung': 532, 'Longitude': 11.0716592513361, 'Latitude': 49.4391609669435, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Hugo-Wolf-Str. (Nürnberg)', 'VAGKennung': 'HUGOWO', 'VGNKennung': 1856, 'Longitude': 11.0587489573055, 'Latitude': 49.347836573056, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Humboldtstr. (Nürnberg)', 'VAGKennung': 'HUMBOL', 'VGNKennung': 544, 'Longitude': 11.0748125167605, 'Latitude': 49.4371901136833, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Juvenellstr. (Nürnberg)', 'VAGKennung': 'JUVENE', 'VGNKennung': 231, 'Longitude': 11.0694283694153, 'Latitude': 49.4659647720761, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Katzwang Süd (Nürnberg)', 'VAGKennung': 'KATZ-S', 'VGNKennung': 1858, 'Longitude': 11.0605050056142, 'Latitude': 49.3459626044108, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Klinikum Nord (Nürnberg)', 'VAGKennung': 'KN,KL-NOR', 'VGNKennung': 258, 'Longitude': 11.0646099091693, 'Latitude': 49.463983735721, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Kohlenhof (Nürnberg)', 'VAGKennung': 'KOH', 'VGNKennung': 630, 'Longitude': 11.0687986385021, 'Latitude': 49.4453241510269, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Langer Steig (Nürnberg)', 'VAGKennung': 'LANG', 'VGNKennung': 1292, 'Longitude': 11.0814623023287, 'Latitude': 49.4738745831295, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Langwasser Bad (Nürnberg)', 'VAGKennung': 'LWBA', 'VGNKennung': 1565, 'Longitude': 11.144328227196, 'Latitude': 49.4127738513809, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lothringer Str. (Nürnberg)', 'VAGKennung': 'LOTH', 'VGNKennung': 541, 'Longitude': 11.0809237524106, 'Latitude': 49.4303782898804, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Löwenberger Str. (Nürnberg)', 'VAGKennung': 'LOE', 'VGNKennung': 1661, 'Longitude': 11.1681971863079, 'Latitude': 49.4094952696081, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Luitpoldhain (Nürnberg)', 'VAGKennung': 'LUIT', 'VGNKennung': 443, 'Longitude': 11.1085776929763, 'Latitude': 49.4365022235471, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Marientunnel (Nürnberg)', 'VAGKennung': 'MTUN', 'VGNKennung': 431, 'Longitude': 11.0885730051299, 'Latitude': 49.4475946993873, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Platz der Opfer d. Faschism. (Nürnberg)', 'VAGKennung': 'PL-D-O', 'VGNKennung': 445, 'Longitude': 11.1021945728718, 'Latitude': 49.4387366934646, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Reichelsdorf Bahnhof (Nürnberg)', 'VAGKennung': 'REIC-B', 'VGNKennung': 1912, 'Longitude': 11.0387575211723, 'Latitude': 49.3821281430183, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Scharfreiterring (Nürnberg)', 'VAGKennung': 'SCHARF,SR', 'VGNKennung': 1504, 'Longitude': 11.1267652042456, 'Latitude': 49.4084524705559, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Scharrerstr. (Nürnberg)', 'VAGKennung': 'SAR', 'VGNKennung': 438, 'Longitude': 11.1043262103019, 'Latitude': 49.4428263887383, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Schillerplatz (Nürnberg)', 'VAGKennung': 'SCHI', 'VGNKennung': 356, 'Longitude': 11.0862905447939, 'Latitude': 49.4642919220562, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stephanstr. (Nürnberg)', 'VAGKennung': 'STEPHA', 'VGNKennung': 420, 'Longitude': 11.0975531294698, 'Latitude': 49.4459657257779, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Süd (Fürth)', 'VAGKennung': 'F-SU', 'VGNKennung': 2268, 'Longitude': 10.9942177666598, 'Latitude': 49.4374073775942, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sündersbühl (Nürnberg)', 'VAGKennung': 'SNDRSB,SB', 'VGNKennung': 1120, 'Longitude': 11.0436166700971, 'Latitude': 49.4418367182753, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Tullnaupark (Nürnberg)', 'VAGKennung': 'TULL-P', 'VGNKennung': 429, 'Longitude': 11.1035221236163, 'Latitude': 49.4506248030676, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Wodanstr. (Nürnberg)', 'VAGKennung': 'WODA', 'VGNKennung': 545, 'Longitude': 11.0911715129965, 'Latitude': 49.4368342955571, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Wöhrder Wiese (Nürnberg)', 'VAGKennung': 'WW,WOEHWI', 'VGNKennung': 333, 'Longitude': 11.0870545887216, 'Latitude': 49.4528697405582, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Ziegelstein Süd (Nürnberg)', 'VAGKennung': 'ZIEG-S', 'VGNKennung': 1331, 'Longitude': 11.10501960397, 'Latitude': 49.4842645900346, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Alemannenstr. (Nürnberg)', 'VAGKennung': 'ALEMAN', 'VGNKennung': 538, 'Longitude': 11.0669684712031, 'Latitude': 49.4313095511169, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Altenfurter Str. (Nürnberg)', 'VAGKennung': 'ALTENF', 'VGNKennung': 1649, 'Longitude': 11.1709951116615, 'Latitude': 49.4110978783863, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Boxdorf (Nürnberg)', 'VAGKennung': 'BOXD', 'VGNKennung': 1271, 'Longitude': 11.0337754366184, 'Latitude': 49.5138578010811, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Celtisplatz (Nürnberg)', 'VAGKennung': 'CELTIS', 'VGNKennung': 530, 'Longitude': 11.0809575348172, 'Latitude': 49.4433263903716, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Doku-Zentrum (Nürnberg)', 'VAGKennung': 'DOKU-Z', 'VGNKennung': 464, 'Longitude': 11.1109285070399, 'Latitude': 49.4338318504354, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Fischbach Bahnhof (Nürnberg)', 'VAGKennung': 'FISCHB', 'VGNKennung': 1610, 'Longitude': 11.1741141176587, 'Latitude': 49.4132871634262, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hallerstr. (Nürnberg)', 'VAGKennung': 'HALLER', 'VGNKennung': 238, 'Longitude': 11.0653368086367, 'Latitude': 49.4584058790173, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Heinemannbrücke (Nürnberg)', 'VAGKennung': 'HEIN', 'VGNKennung': 365, 'Longitude': 11.1141993063732, 'Latitude': 49.459671612045, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hohe Marter Nord (Nürnberg)', 'VAGKennung': 'HO-N', 'VGNKennung': 657, 'Longitude': 11.0447035697328, 'Latitude': 49.4298959112479, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Karl-Martell-Str. (Nürnberg)', 'VAGKennung': 'K-MART', 'VGNKennung': 1152, 'Longitude': 11.0106214375376, 'Latitude': 49.4588498966315, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Königshof (Nürnberg)', 'VAGKennung': 'KOENIG', 'VGNKennung': 1877, 'Longitude': 11.0731184108189, 'Latitude': 49.3851332123562, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kriegerdenkmal (Nürnberg)', 'VAGKennung': 'KRIEGE', 'VGNKennung': 1276, 'Longitude': 11.0484367261575, 'Latitude': 49.5169285164354, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Langwasser Süd (Nürnberg)', 'VAGKennung': 'LS,LWSU', 'VGNKennung': 1507, 'Longitude': 11.1413111175459, 'Latitude': 49.3984998375667, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Leyh Kirche (Nürnberg)', 'VAGKennung': 'LEYH-K', 'VGNKennung': 1155, 'Longitude': 11.0159390904071, 'Latitude': 49.4536801689928, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Marthastr. (Nürnberg)', 'VAGKennung': 'MARTHA', 'VGNKennung': 434, 'Longitude': 11.1138759841467, 'Latitude': 49.4538875961369, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Maxfeldstr. (Nürnberg)', 'VAGKennung': 'MAFD', 'VGNKennung': 338, 'Longitude': 11.0830983746598, 'Latitude': 49.4608858514705, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nordwestring (Nürnberg)', 'VAGKennung': 'NRDWRG,NW', 'VGNKennung': 275, 'Longitude': 11.0547017688568, 'Latitude': 49.4655755995686, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Rathaus (Nürnberg)', 'VAGKennung': 'RATH', 'VGNKennung': 152, 'Longitude': 11.0789867060247, 'Latitude': 49.4557819650671, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rothenburger Str./Sigmundstr. (Nürnberg)', 'VAGKennung': 'R-SIGM', 'VGNKennung': 1163, 'Longitude': 11.0049188522243, 'Latitude': 49.4400535656206, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schoppershof (Nürnberg)', 'VAGKennung': 'SCHOPP,SH', 'VGNKennung': 341, 'Longitude': 11.1006809161928, 'Latitude': 49.4649531947479, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Schuckertstr. (Nürnberg)', 'VAGKennung': 'SCHU', 'VGNKennung': 543, 'Longitude': 11.0764535979027, 'Latitude': 49.4342360191229, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Siemensstr. (Nürnberg)', 'VAGKennung': 'SIEMEN', 'VGNKennung': 542, 'Longitude': 11.0784802142416, 'Latitude': 49.4327685803776, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Steinbühl Bahnhof (Nürnberg)', 'VAGKennung': 'STBU', 'VGNKennung': 620, 'Longitude': 11.0683351589974, 'Latitude': 49.4428567349896, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Tiergärtnertor (Nürnberg)', 'VAGKennung': 'TIERGT', 'VGNKennung': 233, 'Longitude': 11.0729976701154, 'Latitude': 49.4581258599112, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Trafowerk (Nürnberg)', 'VAGKennung': 'TRA', 'VGNKennung': 1765, 'Longitude': 11.0853143773497, 'Latitude': 49.4233457347405, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Virnsberger Str. (Nürnberg)', 'VAGKennung': 'VIRN', 'VGNKennung': 1160, 'Longitude': 11.0084262755582, 'Latitude': 49.4459551890135, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Worzeldorfer Str. (Nürnberg)', 'VAGKennung': 'WORZ', 'VGNKennung': 1731, 'Longitude': 11.0937558589057, 'Latitude': 49.4065709760694, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Zerzabelshof Mitte (Nürnberg)', 'VAGKennung': 'ZABM', 'VGNKennung': 1457, 'Longitude': 11.1235242511886, 'Latitude': 49.4418765204227, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Bäumling (Nürnberg)', 'VAGKennung': 'AM-BAE', 'VGNKennung': 1288, 'Longitude': 11.0760992142569, 'Latitude': 49.486842547669, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Rangierbahnhof (Nürnberg)', 'VAGKennung': 'AM-RAN', 'VGNKennung': 1764, 'Longitude': 11.0830749452049, 'Latitude': 49.4199921248566, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Am Steig (Nürnberg)', 'VAGKennung': 'AM-STE', 'VGNKennung': 1266, 'Longitude': 11.0078852577334, 'Latitude': 49.5246532005912, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Arminiusstr. (Nürnberg)', 'VAGKennung': 'ARMINI', 'VGNKennung': 433, 'Longitude': 11.1079058627046, 'Latitude': 49.4514949128629, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Ayrerstr. (Nürnberg)', 'VAGKennung': 'AYRERS', 'VGNKennung': 1454, 'Longitude': 11.1274284124421, 'Latitude': 49.4394423664114, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Balthasar-Neumann-Str. (Nürnberg)', 'VAGKennung': 'BALNEU', 'VGNKennung': 1432, 'Longitude': 11.1332907377887, 'Latitude': 49.4565253697519, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Bärenschanze (Nürnberg)', 'VAGKennung': 'BS,BAER-S', 'VGNKennung': 702, 'Longitude': 11.0509280698124, 'Latitude': 49.4523900886399, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Bauernfeindstr. (Nürnberg)', 'VAGKennung': 'BAUERN,BA', 'VGNKennung': 1550, 'Longitude': 11.1072973762163, 'Latitude': 49.4174032755474, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Bestelmeyerstr. (Nürnberg)', 'VAGKennung': 'BESTEL', 'VGNKennung': 457, 'Longitude': 11.1077561241493, 'Latitude': 49.445307590416, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bibertstr. (Nürnberg)', 'VAGKennung': 'BIBERT', 'VGNKennung': 1978, 'Longitude': 11.005140187484, 'Latitude': 49.4291127124445, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Buch Nord (Nürnberg)', 'VAGKennung': 'BUCH-N', 'VGNKennung': 1280, 'Longitude': 11.0449818055826, 'Latitude': 49.5028643890369, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Burgstr. (Nürnberg)', 'VAGKennung': 'BURGST', 'VGNKennung': 156, 'Longitude': 11.0775401664111, 'Latitude': 49.4556895124669, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Clarsbacher Str. (Nürnberg)', 'VAGKennung': 'CLARSB', 'VGNKennung': 1166, 'Longitude': 11.0151963775715, 'Latitude': 49.4411845696216, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Cuxhavener Str. (Nürnberg)', 'VAGKennung': 'CUXH-B,CUXH-T', 'VGNKennung': 1294, 'Longitude': 11.0624135269428, 'Latitude': 49.4771474990526, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Eberhardshof (Nürnberg)', 'VAGKennung': 'EBERHA,EB', 'VGNKennung': 1103, 'Longitude': 11.0338385158603, 'Latitude': 49.4580571149143, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Flughafen (Nürnberg)', 'VAGKennung': 'FLUGHA,FL', 'VGNKennung': 1391, 'Longitude': 11.0786154627815, 'Latitude': 49.4939658792509, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Freystädter Str. (Nürnberg)', 'VAGKennung': 'FREYST', 'VGNKennung': 1669, 'Longitude': 11.166584969616, 'Latitude': 49.4111201236941, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Furtenbachstr. (Nürnberg)', 'VAGKennung': 'FURTEN', 'VGNKennung': 1953, 'Longitude': 11.0303930075329, 'Latitude': 49.381662656346, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Geisseestr. (Nürnberg)', 'VAGKennung': 'GEISSE', 'VGNKennung': 655, 'Longitude': 11.0381191895844, 'Latitude': 49.4345619037919, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gemeinschaftshaus (Nürnberg)', 'VAGKennung': 'GE,GEMEIN', 'VGNKennung': 1506, 'Longitude': 11.1367881583921, 'Latitude': 49.4010916996092, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Geraer Str. (Nürnberg)', 'VAGKennung': 'GERAER', 'VGNKennung': 1944, 'Longitude': 11.0368021603734, 'Latitude': 49.4201464269414, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Glasgowstr. (Nürnberg)', 'VAGKennung': 'GLASGO', 'VGNKennung': 1943, 'Longitude': 11.0413319722701, 'Latitude': 49.4168571828986, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gleiwitzer /Liegnitz.Str. (Nürnberg)', 'VAGKennung': 'G-LIEG', 'VGNKennung': 1560, 'Longitude': 11.155902563762, 'Latitude': 49.4032289594445, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großgründlach Mitte (Nürnberg)', 'VAGKennung': 'GROSGM', 'VGNKennung': 1263, 'Longitude': 11.0110117130075, 'Latitude': 49.5271526155588, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großgründlach Nord (Nürnberg)', 'VAGKennung': 'GGNO', 'VGNKennung': 1260, 'Longitude': 11.0185130521974, 'Latitude': 49.5312536493304, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Habermannstr. (Nürnberg)', 'VAGKennung': 'HABERM', 'VGNKennung': 1866, 'Longitude': 11.0951988471305, 'Latitude': 49.3700313485668, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hamburger Str. (Nürnberg)', 'VAGKennung': 'HAMBUR', 'VGNKennung': 1763, 'Longitude': 11.053957682128, 'Latitude': 49.4067557110711, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Harnischschlag (Nürnberg)', 'VAGKennung': 'HARNIS', 'VGNKennung': 1750, 'Longitude': 11.1148898593181, 'Latitude': 49.4036955396496, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hasenbuck (Nürnberg)', 'VAGKennung': 'HAB,HA', 'VGNKennung': 1701, 'Longitude': 11.0897722325869, 'Latitude': 49.424531832835, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Herderstr. (Nürnberg)', 'VAGKennung': 'HERDER', 'VGNKennung': 1170, 'Longitude': 11.0177642333857, 'Latitude': 49.4700153251515, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Herpersdorf (Nürnberg)', 'VAGKennung': 'HERPER', 'VGNKennung': 1868, 'Longitude': 11.078129019495, 'Latitude': 49.3712991760781, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Höfles Ost (Nürnberg)', 'VAGKennung': 'HOEFOS', 'VGNKennung': 1314, 'Longitude': 11.0331443139475, 'Latitude': 49.4905286553482, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Holzgartenstr. (Nürnberg)', 'VAGKennung': 'HOLZGA', 'VGNKennung': 446, 'Longitude': 11.0970719154715, 'Latitude': 49.4376268154157, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Holzheim (Nürnberg)', 'VAGKennung': 'HZHE', 'VGNKennung': 1950, 'Longitude': 11.0261105995971, 'Latitude': 49.3739567715468, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Holzstatt (Nürnberg)', 'VAGKennung': 'HOLZ', 'VGNKennung': 1655, 'Longitude': 11.1998661823128, 'Latitude': 49.4195195410793, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hügelstr. (Nürnberg)', 'VAGKennung': 'HUEG', 'VGNKennung': 1976, 'Longitude': 11.010256961383, 'Latitude': 49.4242022540695, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hummelsteiner Weg (Nürnberg)', 'VAGKennung': 'HUMMEL,HUL', 'VGNKennung': 535, 'Longitude': 11.0854289946161, 'Latitude': 49.4409071491672, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Hutbergstr. (Nürnberg)', 'VAGKennung': 'HUTBER', 'VGNKennung': 1656, 'Longitude': 11.1961980298032, 'Latitude': 49.4187927603726, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Immelmannstr. (Nürnberg)', 'VAGKennung': 'IMMELM', 'VGNKennung': 439, 'Longitude': 11.1112443949262, 'Latitude': 49.4400024740339, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Kafkastr. (Nürnberg)', 'VAGKennung': 'KAFKAS', 'VGNKennung': 1568, 'Longitude': 11.1384905153991, 'Latitude': 49.4148255368122, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Katzwang Süd Wende (Nürnberg)', 'VAGKennung': 'KATZWE', 'VGNKennung': 1848, 'Longitude': 11.0606874831696, 'Latitude': 49.3457752619158}
+{'Haltestellenname': 'Kaulbachplatz (Nürnberg)', 'VAGKennung': 'KA,KAULBP', 'VGNKennung': 250, 'Longitude': 11.0787063802325, 'Latitude': 49.4633775635804, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Kleinreuther Weg (Nürnberg)', 'VAGKennung': 'KLREUW', 'VGNKennung': 1318, 'Longitude': 11.0715972451693, 'Latitude': 49.4738407763329, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Köhnstr. (Nürnberg)', 'VAGKennung': 'KOEHNS', 'VGNKennung': 462, 'Longitude': 11.0889453812579, 'Latitude': 49.4461050392869, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kornburg Süd (Nürnberg)', 'VAGKennung': 'KOSU', 'VGNKennung': 1861, 'Longitude': 11.0996571491206, 'Latitude': 49.3528471344218, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kraftshof (Nürnberg)', 'VAGKennung': 'KRAF', 'VGNKennung': 1278, 'Longitude': 11.0493209915786, 'Latitude': 49.5112082356011, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kraftshof Süd (Nürnberg)', 'VAGKennung': 'KRAF-S', 'VGNKennung': 1279, 'Longitude': 11.0475140103575, 'Latitude': 49.5075518336984, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kriegsopfersiedlung (Nürnberg)', 'VAGKennung': 'KRIE', 'VGNKennung': 1256, 'Longitude': 11.0314449993475, 'Latitude': 49.4738172218241, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Langwasser Nord (Nürnberg)', 'VAGKennung': 'LN,LWNO', 'VGNKennung': 1503, 'Longitude': 11.1213745520742, 'Latitude': 49.4124668321803, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Lechnerstr. (Nürnberg)', 'VAGKennung': 'LECHNE', 'VGNKennung': 1430, 'Longitude': 11.1247181186867, 'Latitude': 49.4576926440367, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Lohhof (Nürnberg)', 'VAGKennung': 'LOHHOF', 'VGNKennung': 1931, 'Longitude': 11.0235605437651, 'Latitude': 49.3886815770561, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maffeiplatz (Nürnberg)', 'VAGKennung': 'MP,MAFFEI', 'VGNKennung': 503, 'Longitude': 11.083743121867, 'Latitude': 49.4359214786191, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Marienbader Str. (Nürnberg)', 'VAGKennung': 'MARIEB', 'VGNKennung': 454, 'Longitude': 11.1213836576152, 'Latitude': 49.4428313615774, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Marientor (Nürnberg)', 'VAGKennung': 'MAR', 'VGNKennung': 430, 'Longitude': 11.0834238945706, 'Latitude': 49.4500896153425}
+{'Haltestellenname': 'Martinskirche (Nürnberg)', 'VAGKennung': 'MART', 'VGNKennung': 351, 'Longitude': 11.0823537540091, 'Latitude': 49.4660410719324, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Neunhof (Nürnberg)', 'VAGKennung': 'NEUN', 'VGNKennung': 1275, 'Longitude': 11.0515151775974, 'Latitude': 49.5198490390217, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nordostpark (Nürnberg)', 'VAGKennung': 'NO-PAR', 'VGNKennung': 1372, 'Longitude': 11.1258413451979, 'Latitude': 49.4891443357491, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Obere Turnstr. (Nürnberg)', 'VAGKennung': 'OTS', 'VGNKennung': 730, 'Longitude': 11.0667725371057, 'Latitude': 49.451080386058, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Opernhaus (Nürnberg)', 'VAGKennung': 'OPERNH,OP', 'VGNKennung': 505, 'Longitude': 11.0756094680969, 'Latitude': 49.4468713886159, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Platnersberg (Nürnberg)', 'VAGKennung': 'PLATNE', 'VGNKennung': 1341, 'Longitude': 11.1305516408238, 'Latitude': 49.4694525581796, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Preßburger Str. (Nürnberg)', 'VAGKennung': 'PRESSB', 'VGNKennung': 1783, 'Longitude': 11.0557203931039, 'Latitude': 49.386691831693, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Propsteistr. (Nürnberg)', 'VAGKennung': 'PROBST', 'VGNKennung': 1876, 'Longitude': 11.0672744243273, 'Latitude': 49.37952937737, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rangaustr. (Nürnberg)', 'VAGKennung': 'RANGAU', 'VGNKennung': 1974, 'Longitude': 11.0179890096037, 'Latitude': 49.4201050694471, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Reutleser Str. (Nürnberg)', 'VAGKennung': 'REUTLS', 'VGNKennung': 1303, 'Longitude': 11.0330821172726, 'Latitude': 49.5315111943164, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Richard-Wagner-Str. (Nürnberg)', 'VAGKennung': 'R-WAGN', 'VGNKennung': 1151, 'Longitude': 11.0110181999473, 'Latitude': 49.4631242723759, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rollnerstr./Nordring (Nürnberg)', 'VAGKennung': 'ROLL', 'VGNKennung': 350, 'Longitude': 11.0814625803186, 'Latitude': 49.4694327858693, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rothenburger/Von-der-Tann-Str. (Nürnberg)', 'VAGKennung': 'ROTH-V', 'VGNKennung': 1171, 'Longitude': 11.0358448420197, 'Latitude': 49.4408640343274, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sandreuthstr. (Nürnberg)', 'VAGKennung': 'SANDRE', 'VGNKennung': 651, 'Longitude': 11.0597137404715, 'Latitude': 49.4350811929829, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Scheinfelder Str. (Nürnberg)', 'VAGKennung': 'SCHEIN', 'VGNKennung': 1158, 'Longitude': 11.0296749660496, 'Latitude': 49.4502625547544, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schenkendorfstr. (Nürnberg)', 'VAGKennung': 'SCHENK', 'VGNKennung': 1863, 'Longitude': 11.0971580715639, 'Latitude': 49.3577820501187, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Scheurlstr. (Nürnberg)', 'VAGKennung': 'SCRL', 'VGNKennung': 442, 'Longitude': 11.0890122339624, 'Latitude': 49.4447298612522, 'Produkte': 'Tram'}
+{'Haltestellenname': 'Schieräckerstr. (Nürnberg)', 'VAGKennung': 'SCHIER', 'VGNKennung': 1153, 'Longitude': 11.0099270693367, 'Latitude': 49.4570276619446, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schniegling (Nürnberg)', 'VAGKennung': 'SCHNIE', 'VGNKennung': 1251, 'Longitude': 11.0284535156505, 'Latitude': 49.4694941866745, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schopenhauerstr. (Nürnberg)', 'VAGKennung': 'SCHO', 'VGNKennung': 354, 'Longitude': 11.0885801977672, 'Latitude': 49.4702623615936, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schulzentrum Südwest (Nürnberg)', 'VAGKennung': 'SCHULS', 'VGNKennung': 1962, 'Longitude': 11.0431310846238, 'Latitude': 49.4115130924982, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schußleitenweg (Nürnberg)', 'VAGKennung': 'SCHUSS', 'VGNKennung': 1961, 'Longitude': 11.0354510060786, 'Latitude': 49.408212298921796, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sieboldstr. (Nürnberg)', 'VAGKennung': 'SIEBOL', 'VGNKennung': 1374, 'Longitude': 11.1224743461694, 'Latitude': 49.4821504604356, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Siedlerstr. (Nürnberg)', 'VAGKennung': 'SIED', 'VGNKennung': 1433, 'Longitude': 11.1352377771948, 'Latitude': 49.4540492986748, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Sinbronner Str. (Nürnberg)', 'VAGKennung': 'SINBRO', 'VGNKennung': 1973, 'Longitude': 11.0206293887462, 'Latitude': 49.4231756152887, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stockweiher (Nürnberg)', 'VAGKennung': 'STOCKW', 'VGNKennung': 1874, 'Longitude': 11.064013790693, 'Latitude': 49.3728312198082, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stresemannplatz (Nürnberg)', 'VAGKennung': 'STRE', 'VGNKennung': 334, 'Longitude': 11.0956792910913, 'Latitude': 49.4586201408518, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Südfriedhof (Nürnberg)', 'VAGKennung': 'SUEDFR', 'VGNKennung': 1757, 'Longitude': 11.0829601079802, 'Latitude': 49.4106219857219, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Technische Hochschule (Nürnberg)', 'VAGKennung': 'FACH', 'VGNKennung': 366, 'Longitude': 11.0972945649571, 'Latitude': 49.4510349284379, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tellstr. (Nürnberg)', 'VAGKennung': 'TELLST', 'VGNKennung': 353, 'Longitude': 11.089259444771, 'Latitude': 49.4678579907319, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tiergarten (Nürnberg)', 'VAGKennung': 'TIER', 'VGNKennung': 1434, 'Longitude': 11.1381783739514, 'Latitude': 49.450744392299, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Tristanstraße (Nürnberg)', 'VAGKennung': 'TRISTA', 'VGNKennung': 547, 'Longitude': 11.0945745869499, 'Latitude': 49.4339747042737, 'Produkte': 'Bus,Tram'}
+{'Haltestellenname': 'Tucholskystr. (Nürnberg)', 'VAGKennung': 'TUCHOL', 'VGNKennung': 1571, 'Longitude': 11.1357998944396, 'Latitude': 49.4134387403901, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldaustr. (Nürnberg)', 'VAGKennung': 'WALDAU', 'VGNKennung': 652, 'Longitude': 11.0541883662884, 'Latitude': 49.434190925222, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wetzendorf West (Nürnberg)', 'VAGKennung': 'WETZ-W', 'VGNKennung': 1257, 'Longitude': 11.0366326290898, 'Latitude': 49.4710282201131, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wilhelmshavener Str. (Nürnberg)', 'VAGKennung': 'WILHEL', 'VGNKennung': 1289, 'Longitude': 11.0720956403193, 'Latitude': 49.4810559521712, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Zum Schüsselstein (Nürnberg)', 'VAGKennung': 'ZSCHUE', 'VGNKennung': 1657, 'Longitude': 11.193141132024, 'Latitude': 49.420300030971, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Almoshof (Nürnberg)', 'VAGKennung': 'ALMOSH', 'VGNKennung': 1284, 'Longitude': 11.0622076797131, 'Latitude': 49.4900935705099, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Kressenstein (Nürnberg)', 'VAGKennung': 'A-KRES', 'VGNKennung': 1277, 'Longitude': 11.047003787331, 'Latitude': 49.5124929304313, 'Produkte': 'Bus'}
+{'Haltestellenname': 'August-Meier-Heim (Nürnberg)', 'VAGKennung': 'AU-MEI', 'VGNKennung': 1448, 'Longitude': 11.1358881618868, 'Latitude': 49.4303884760296, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Austr. (Nürnberg)', 'VAGKennung': 'AUSTRA', 'VGNKennung': 755, 'Longitude': 11.0573919729151, 'Latitude': 49.446877191148, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bessemerstr. (Nürnberg)', 'VAGKennung': 'BESS', 'VGNKennung': 1334, 'Longitude': 11.1037227935978, 'Latitude': 49.474408881923, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bingstr. (Nürnberg)', 'VAGKennung': 'BING', 'VGNKennung': 1458, 'Longitude': 11.1280455210049, 'Latitude': 49.4450757152098, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bismarckschule (Nürnberg)', 'VAGKennung': 'BISM', 'VGNKennung': 362, 'Longitude': 11.1030846232676, 'Latitude': 49.464018761356, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Boxdorf Nord (Nürnberg)', 'VAGKennung': 'BOX-NO', 'VGNKennung': 1273, 'Longitude': 11.0326112298464, 'Latitude': 49.5231722006164, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bremer Str. (Nürnberg)', 'VAGKennung': 'BREMER', 'VGNKennung': 1761, 'Longitude': 11.0628237123181, 'Latitude': 49.4057219493706, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brieger Str. (Nürnberg)', 'VAGKennung': 'BRIEGE', 'VGNKennung': 1672, 'Longitude': 11.14734010955, 'Latitude': 49.4147202952975, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dieselstr. (Nürnberg)', 'VAGKennung': 'DIES-N', 'VGNKennung': 656, 'Longitude': 11.0406684055309, 'Latitude': 49.430393007663, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Drahtzieherstr. (Nürnberg)', 'VAGKennung': 'DRAHTZ', 'VGNKennung': 1936, 'Longitude': 11.022116825672, 'Latitude': 49.3774477887531, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dresdener Str. (Nürnberg)', 'VAGKennung': 'DRESDE', 'VGNKennung': 1386, 'Longitude': 11.1165672477935, 'Latitude': 49.4722058811149, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Eibach Bahnhof / Hafenstr. (Nürnberg)', 'VAGKennung': 'EIB-HA', 'VGNKennung': 1915, 'Longitude': 11.0474380153096, 'Latitude': 49.4082847035405, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Erich-Ollenhauer-Str. (Nürnberg)', 'VAGKennung': 'ERICH-', 'VGNKennung': 1270, 'Longitude': 11.0253014399997, 'Latitude': 49.5163852458998, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Falkenheim (Nürnberg)', 'VAGKennung': 'FALK-H', 'VGNKennung': 1755, 'Longitude': 11.0861946171147, 'Latitude': 49.3996958303935, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fallrohrstr. (Nürnberg)', 'VAGKennung': 'FALLRO', 'VGNKennung': 1459, 'Longitude': 11.1303163633981, 'Latitude': 49.4492289121119, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Flataustr. (Nürnberg)', 'VAGKennung': 'FLATAU', 'VGNKennung': 1333, 'Longitude': 11.1057963641079, 'Latitude': 49.4772302735659, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Flughafenstr. (Nürnberg)', 'VAGKennung': 'FLUGHS', 'VGNKennung': 1287, 'Longitude': 11.0822375525053, 'Latitude': 49.4855516838683, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Frankenstadion (Nürnberg)', 'VAGKennung': 'FRANKB', 'VGNKennung': 410, 'Longitude': 11.1296512217135, 'Latitude': 49.4307103542383, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Frühlingstr. (Nürnberg)', 'VAGKennung': 'FRUE', 'VGNKennung': 761, 'Longitude': 11.0364521270978, 'Latitude': 49.44857485917, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gleißhammer Bahnhof (Nürnberg)', 'VAGKennung': 'GLEISH', 'VGNKennung': 411, 'Longitude': 11.1114968148804, 'Latitude': 49.4443473228542, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Goldhammer (Nürnberg)', 'VAGKennung': 'GOLDHA', 'VGNKennung': 1428, 'Longitude': 11.1266741900483, 'Latitude': 49.4632731678537, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gostenhof Ost (Nürnberg)', 'VAGKennung': 'GOSTOS', 'VGNKennung': 754, 'Longitude': 11.0582543167933, 'Latitude': 49.4500941970073, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großgründlach Hauptstr. (Nürnberg)', 'VAGKennung': 'GROSGH', 'VGNKennung': 1265, 'Longitude': 11.0110308643912, 'Latitude': 49.5289420758191, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großweidenmühlstr. (Nürnberg)', 'VAGKennung': 'GROSWE', 'VGNKennung': 256, 'Longitude': 11.0590951721622, 'Latitude': 49.4573212422175, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hauptmarkt (Nürnberg)', 'VAGKennung': 'HAUPTM', 'VGNKennung': 151, 'Longitude': 11.0763096853775, 'Latitude': 49.4543759203004, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hermann-Kolb-Str. (Nürnberg)', 'VAGKennung': 'ALFH', 'VGNKennung': 1665, 'Longitude': 11.1773186755182, 'Latitude': 49.4004790514376, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hermann-Löns-Str. (Nürnberg)', 'VAGKennung': 'H-LOEN', 'VGNKennung': 1365, 'Longitude': 11.11044915851, 'Latitude': 49.4999426126168, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hiroshimaplatz (Nürnberg)', 'VAGKennung': 'HIROSH', 'VGNKennung': 563, 'Longitude': 11.0974240821016, 'Latitude': 49.4312095997909, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hofer Str. (Nürnberg)', 'VAGKennung': 'HOFERS', 'VGNKennung': 1354, 'Longitude': 11.1131575166207, 'Latitude': 49.487582179245, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hohe Marter Süd (Nürnberg)', 'VAGKennung': 'HOHEMA', 'VGNKennung': 1969, 'Longitude': 11.0422636917429, 'Latitude': 49.4270523731895, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Industriestr. (Nürnberg)', 'VAGKennung': 'INDUST', 'VGNKennung': 659, 'Longitude': 11.0568196037352, 'Latitude': 49.4292670546818, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Innerer Laufer Platz (Nürnberg)', 'VAGKennung': 'INNLAU', 'VGNKennung': 155, 'Longitude': 11.0843464003698, 'Latitude': 49.4560942695833, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Jaeckelstr. (Nürnberg)', 'VAGKennung': 'JAEC', 'VGNKennung': 658, 'Longitude': 11.0524782506348, 'Latitude': 49.4299239133687, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Jägerstr. (Nürnberg)', 'VAGKennung': 'JAEGER', 'VGNKennung': 1965, 'Longitude': 11.0347245408631, 'Latitude': 49.4136371671229, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Katzwang Bahnhof (Nürnberg)', 'VAGKennung': 'KATBHN', 'VGNKennung': 1810, 'Longitude': 11.042554959474, 'Latitude': 49.3553824679995, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kellerstr. (Nürnberg)', 'VAGKennung': 'KELLER', 'VGNKennung': 1851, 'Longitude': 11.046049415335, 'Latitude': 49.3682874433304, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Klingenhofstr. (Nürnberg)', 'VAGKennung': 'KLINGS', 'VGNKennung': 1345, 'Longitude': 11.1131986343297, 'Latitude': 49.4769006297064, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Koppenhof (Nürnberg)', 'VAGKennung': 'KOPP', 'VGNKennung': 1956, 'Longitude': 11.0326372063958, 'Latitude': 49.3880115777778, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kornburg Mitte (Nürnberg)', 'VAGKennung': 'KORN-M', 'VGNKennung': 1862, 'Longitude': 11.0987142646007, 'Latitude': 49.3562386367684, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Krottenbach Mitte (Nürnberg)', 'VAGKennung': 'KROMIT', 'VGNKennung': 1934, 'Longitude': 11.0125484883348, 'Latitude': 49.381439675844, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kuglerstr. (Nürnberg)', 'VAGKennung': 'KUGLER', 'VGNKennung': 1996, 'Longitude': 11.0151947096379, 'Latitude': 49.4219875230801, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lechstr. (Nürnberg)', 'VAGKennung': 'LECHST', 'VGNKennung': 1762, 'Longitude': 11.0582246438468, 'Latitude': 49.4062780248912, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lerchenbühlstr. (Nürnberg)', 'VAGKennung': 'LERCHE', 'VGNKennung': 253, 'Longitude': 11.061256459956, 'Latitude': 49.4669327566506, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Löffelholzstr. (Nürnberg)', 'VAGKennung': 'LOEFFE', 'VGNKennung': 557, 'Longitude': 11.0718169170599, 'Latitude': 49.4256928752848, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maiach (Nürnberg)', 'VAGKennung': 'MAI-AC', 'VGNKennung': 1790, 'Longitude': 11.0650454146449, 'Latitude': 49.409903047544, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maybachstr. (Nürnberg)', 'VAGKennung': 'MAYB', 'VGNKennung': 660, 'Longitude': 11.0616725417867, 'Latitude': 49.4285242699432, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Messe (Nürnberg)', 'VAGKennung': 'ME,MESSE', 'VGNKennung': 1502, 'Longitude': 11.114050860909, 'Latitude': 49.4158637112613, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Moosäckerstr. (Nürnberg)', 'VAGKennung': 'MOOSAE', 'VGNKennung': 1274, 'Longitude': 11.0338044153103, 'Latitude': 49.5186954422739, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mühlfeldstr. (Nürnberg)', 'VAGKennung': 'MUEHLF', 'VGNKennung': 1949, 'Longitude': 11.037124542117, 'Latitude': 49.3994414380225, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Neulandsiedlung (Nürnberg)', 'VAGKennung': 'NEULAN', 'VGNKennung': 1553, 'Longitude': 11.1234524021182, 'Latitude': 49.3979342230351, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nuschelbergweg (Nürnberg)', 'VAGKennung': 'NUSCHE', 'VGNKennung': 1362, 'Longitude': 11.1049792759592, 'Latitude': 49.5069137442159, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ohrwaschelweg (Nürnberg)', 'VAGKennung': 'OHRWAS', 'VGNKennung': 1361, 'Longitude': 11.1030716545761, 'Latitude': 49.505523280048, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ostring (Nürnberg)', 'VAGKennung': 'OSTRIN', 'VGNKennung': 451, 'Longitude': 11.1199404917048, 'Latitude': 49.4541227255403, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Passauer Str. (Nürnberg)', 'VAGKennung': 'PASSAU', 'VGNKennung': 453, 'Longitude': 11.1224809654231, 'Latitude': 49.4485672920883, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Pellerschloss (Nürnberg)', 'VAGKennung': 'PELLER', 'VGNKennung': 1654, 'Longitude': 11.1926228715254, 'Latitude': 49.4216451435156, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Platenstr. (Nürnberg)', 'VAGKennung': 'PLATEN', 'VGNKennung': 555, 'Longitude': 11.0688129990088, 'Latitude': 49.4234478049437, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Püttlachweg (Nürnberg)', 'VAGKennung': 'PUET', 'VGNKennung': 1981, 'Longitude': 11.0124821444838, 'Latitude': 49.4273413625782, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Reichelsdorf Süd (Nürnberg)', 'VAGKennung': 'REIC-S', 'VGNKennung': 1952, 'Longitude': 11.0293967722338, 'Latitude': 49.3791006658858, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rezatweg (Nürnberg)', 'VAGKennung': 'REZATW', 'VGNKennung': 1982, 'Longitude': 11.0163223377139, 'Latitude': 49.4297029163543, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Röthestr. (Nürnberg)', 'VAGKennung': 'ROETHE', 'VGNKennung': 1881, 'Longitude': 11.0825028682549, 'Latitude': 49.3715587654279, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rotterdamer Str. (Nürnberg)', 'VAGKennung': 'ROTTER', 'VGNKennung': 1760, 'Longitude': 11.0668288880119, 'Latitude': 49.4059611518532, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Saganer Str. (Nürnberg)', 'VAGKennung': 'SAGANE', 'VGNKennung': 1671, 'Longitude': 11.1581435427539, 'Latitude': 49.4139902180945, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schedelstr. (Nürnberg)', 'VAGKennung': 'SCHEDE', 'VGNKennung': 1456, 'Longitude': 11.1217879189196, 'Latitude': 49.4394985753972, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schmalau (Nürnberg)', 'VAGKennung': 'SCHMAL', 'VGNKennung': 1267, 'Longitude': 11.0060422630584, 'Latitude': 49.5167698601049}
+{'Haltestellenname': 'Stadtpark (Nürnberg)', 'VAGKennung': 'STPA', 'VGNKennung': 330, 'Longitude': 11.0952586241664, 'Latitude': 49.4642365427505, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Strawinskystr. (Nürnberg)', 'VAGKennung': 'STRW', 'VGNKennung': 1857, 'Longitude': 11.0633497700737, 'Latitude': 49.3483505083095, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Teutoburger Str. (Nürnberg)', 'VAGKennung': 'TEUTOB', 'VGNKennung': 1384, 'Longitude': 11.1114976930952, 'Latitude': 49.4679500408099, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Triester Str. Nord (Nürnberg)', 'VAGKennung': 'TRIESN', 'VGNKennung': 1793, 'Longitude': 11.0582281576734, 'Latitude': 49.4024925864777, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Volksfestplatz (Nürnberg)', 'VAGKennung': 'VOLKFE', 'VGNKennung': 465, 'Longitude': 11.1077744302641, 'Latitude': 49.4328994114524, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Westfriedhof Kreuzung (Nürnberg)', 'VAGKennung': 'WEF-KR', 'VGNKennung': 251, 'Longitude': 11.0512824354075, 'Latitude': 49.46332669638, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wöhrd (Nürnberg)', 'VAGKennung': 'WOEHRD', 'VGNKennung': 360, 'Longitude': 11.095501137553, 'Latitude': 49.4540600496933, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Worzeldorf Feuerwehrhaus (Nürnberg)', 'VAGKennung': 'WOFEUE', 'VGNKennung': 1740, 'Longitude': 11.0988224382151, 'Latitude': 49.3721636989795, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Züricher Str. (Nürnberg)', 'VAGKennung': 'ZUERIC', 'VGNKennung': 1168, 'Longitude': 11.0271423532146, 'Latitude': 49.4416453482065, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Akademie d.b.K. (Nürnberg)', 'VAGKennung': 'AKADEM', 'VGNKennung': 1435, 'Longitude': 11.1362326705595, 'Latitude': 49.4468815097147, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Almoshof Schule (Nürnberg)', 'VAGKennung': 'ALM-SC', 'VGNKennung': 1285, 'Longitude': 11.0663215620715, 'Latitude': 49.4886072902909, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Alte Wallensteinstr. (Nürnberg)', 'VAGKennung': 'AWALST', 'VGNKennung': 1984, 'Longitude': 11.0237301415468, 'Latitude': 49.4350167789651, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Altmühlweg (Nürnberg)', 'VAGKennung': 'ALTMUE', 'VGNKennung': 1955, 'Longitude': 11.0372395161746, 'Latitude': 49.3865124261279, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Bauernfeld (Nürnberg)', 'VAGKennung': 'AM-BAU', 'VGNKennung': 1653, 'Longitude': 11.1922622035766, 'Latitude': 49.4243041177978, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Hartgraben (Nürnberg)', 'VAGKennung': 'AM-HAR', 'VGNKennung': 1659, 'Longitude': 11.1821171935911, 'Latitude': 49.4176599923752, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Ludwigskanal (Nürnberg)', 'VAGKennung': 'AM-KAN', 'VGNKennung': 1759, 'Longitude': 11.076470050174, 'Latitude': 49.4120629326016, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Schlag (Nürnberg)', 'VAGKennung': 'AM-SCH', 'VGNKennung': 1651, 'Longitude': 11.187340420475, 'Latitude': 49.4260229808667, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Weiher (Nürnberg)', 'VAGKennung': 'AMWEIH', 'VGNKennung': 1244, 'Longitude': 11.0249748330247, 'Latitude': 49.5182257410532, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Zollhaus (Nürnberg)', 'VAGKennung': 'AM-ZOL', 'VGNKennung': 1555, 'Longitude': 11.127896452719, 'Latitude': 49.3935979155479}
+{'Haltestellenname': 'An der Bergleite (Nürnberg)', 'VAGKennung': 'A-D-BE', 'VGNKennung': 1872, 'Longitude': 11.0607666144796, 'Latitude': 49.3531850580049, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Annette-Kolb-Str. (Nürnberg)', 'VAGKennung': 'ANN-KO', 'VGNKennung': 1570, 'Longitude': 11.1333313137983, 'Latitude': 49.4119726211417, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Anzengruberstr. (Nürnberg)', 'VAGKennung': 'ANZENG', 'VGNKennung': 1658, 'Longitude': 11.1858057681474, 'Latitude': 49.4188009751347, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Appelstr. (Nürnberg)', 'VAGKennung': 'APPELS', 'VGNKennung': 1852, 'Longitude': 11.0485647886116, 'Latitude': 49.3656556319845, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Arno-Hamburger-Str. (Nürnberg)', 'VAGKennung': 'ARNHAM', 'VGNKennung': 271, 'Longitude': 11.1014146905869, 'Latitude': 49.4746157605265, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Äußere Buttendorfer Str. (Nürnberg)', 'VAGKennung': 'BUTTEN', 'VGNKennung': 1162, 'Longitude': 11.0051364117377, 'Latitude': 49.4422493815656, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bärenbühlgraben (Nürnberg)', 'VAGKennung': 'BAER-B', 'VGNKennung': 1652, 'Longitude': 11.1931689039024, 'Latitude': 49.4261716939769, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Baststraße (Nürnberg)', 'VAGKennung': 'BASTST', 'VGNKennung': 1305, 'Longitude': 11.0439771112999, 'Latitude': 49.4984502710778, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bauvereinstr. (Nürnberg)', 'VAGKennung': 'BAUVER', 'VGNKennung': 363, 'Longitude': 11.0982490357972, 'Latitude': 49.4546389823453, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bayernlinie (Nürnberg)', 'VAGKennung': 'BAYLIN', 'VGNKennung': 1865, 'Longitude': 11.1057851099402, 'Latitude': 49.3830526838022, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ben-Gurion-Ring (Nürnberg)', 'VAGKennung': 'BEGURI', 'VGNKennung': 1462, 'Longitude': 11.1199499032983, 'Latitude': 49.4405006453518, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bennostr. (Nürnberg)', 'VAGKennung': 'BENNOS', 'VGNKennung': 1343, 'Longitude': 11.1167689044476, 'Latitude': 49.4778720525224, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Berufsförderungswerk (Nürnberg)', 'VAGKennung': 'BERU', 'VGNKennung': 1298, 'Longitude': 11.0470886200144, 'Latitude': 49.4761320997532, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Beuthener Str. (Nürnberg)', 'VAGKennung': 'BEUTHE', 'VGNKennung': 1575, 'Longitude': 11.1325727208459, 'Latitude': 49.4268659429, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bienweg (Nürnberg)', 'VAGKennung': 'BIENWE', 'VGNKennung': 1249, 'Longitude': 11.0471297251288, 'Latitude': 49.4647671668386, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Binzenweg (Nürnberg)', 'VAGKennung': 'BINZWG', 'VGNKennung': 1241, 'Longitude': 11.0460424891733, 'Latitude': 49.5186081811567, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Birnthon (Nürnberg)', 'VAGKennung': 'BIRNTH', 'VGNKennung': 1679, 'Longitude': 11.2642880241349, 'Latitude': 49.4139320515571, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Birnthon West (Nürnberg)', 'VAGKennung': 'BIRN-W', 'VGNKennung': 1680, 'Longitude': 11.256305758655, 'Latitude': 49.4159490369506, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Blücherstr. (Nürnberg)', 'VAGKennung': 'BLUECH', 'VGNKennung': 759, 'Longitude': 11.0409876307369, 'Latitude': 49.440888814968, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bochumer Str. (Nürnberg)', 'VAGKennung': 'BOCHUM', 'VGNKennung': 1788, 'Longitude': 11.0510038821434, 'Latitude': 49.3948625703962, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Boxbergweg (Nürnberg)', 'VAGKennung': 'BOXBER', 'VGNKennung': 1269, 'Longitude': 11.0151507117144, 'Latitude': 49.5150224922234}
+{'Haltestellenname': 'Brandstr. (Nürnberg)', 'VAGKennung': 'BRAN', 'VGNKennung': 1469, 'Longitude': 11.162087395, 'Latitude': 49.4664483890667, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brettergartenstr. (Nürnberg)', 'VAGKennung': 'BRETTE', 'VGNKennung': 1253, 'Longitude': 11.0345176700003, 'Latitude': 49.4677196886438, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brunn Mitte (Nürnberg)', 'VAGKennung': 'BRUN-M', 'VGNKennung': 1674, 'Longitude': 11.2515912240564, 'Latitude': 49.4359606874502, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brunn Ost (Nürnberg)', 'VAGKennung': 'BRUN-O', 'VGNKennung': 1675, 'Longitude': 11.2552808233579, 'Latitude': 49.4354090514613, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brunner Berg (Nürnberg)', 'VAGKennung': 'BR-BER', 'VGNKennung': 1673, 'Longitude': 11.2405972130922, 'Latitude': 49.4363116141457, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brunner Str. (Nürnberg)', 'VAGKennung': 'BRUNNE', 'VGNKennung': 1677, 'Longitude': 11.2120241915556, 'Latitude': 49.4228669566415, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Buch Mitte (Nürnberg)', 'VAGKennung': 'BUCH-M', 'VGNKennung': 1300, 'Longitude': 11.0452101473122, 'Latitude': 49.4968060241365, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Buch Süd (Nürnberg)', 'VAGKennung': 'BUCH-S', 'VGNKennung': 1281, 'Longitude': 11.0467512977633, 'Latitude': 49.4963511778404, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Buchenbühler Weg (Nürnberg)', 'VAGKennung': 'BUBUEW', 'VGNKennung': 1366, 'Longitude': 11.1094182274773, 'Latitude': 49.492849418985, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Burgerstr. (Nürnberg)', 'VAGKennung': 'BURGER', 'VGNKennung': 458, 'Longitude': 11.1052836639518, 'Latitude': 49.4462865475316, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Cadolzburger Str. (Nürnberg)', 'VAGKennung': 'CADOLZ', 'VGNKennung': 1980, 'Longitude': 10.997804577208, 'Latitude': 49.4346061698945, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Cargo-Zentrum (Nürnberg)', 'VAGKennung': 'CARGOZ', 'VGNKennung': 1396, 'Longitude': 11.0831980927766, 'Latitude': 49.4925007157798, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Carl-von-Linde-Str. (Nürnberg)', 'VAGKennung': 'C-V-LI', 'VGNKennung': 1382, 'Longitude': 11.1028485106304, 'Latitude': 49.4678832739378, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Castellstr. (Nürnberg)', 'VAGKennung': 'CASTEL', 'VGNKennung': 1960, 'Longitude': 11.0350364925493, 'Latitude': 49.405457406343, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Charkovstr. (Nürnberg)', 'VAGKennung': 'CHARKO', 'VGNKennung': 1941, 'Longitude': 11.0398883780143, 'Latitude': 49.4202080609403, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Cramergasse (Nürnberg)', 'VAGKennung': 'CRAMER', 'VGNKennung': 459, 'Longitude': 11.1012600630125, 'Latitude': 49.446111483609, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Deutschherrnstr. (Nürnberg)', 'VAGKennung': 'DEUTSC', 'VGNKennung': 752, 'Longitude': 11.0570852835659, 'Latitude': 49.4542387609929, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Diebacher Straße (Nürnberg)', 'VAGKennung': 'DIEBAC', 'VGNKennung': 1164, 'Longitude': 11.0010520251225, 'Latitude': 49.4383118267585, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Donaustr. (Nürnberg)', 'VAGKennung': 'DONAUS', 'VGNKennung': 1789, 'Longitude': 11.0551051690979, 'Latitude': 49.4108652654048, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dooser Str. (Nürnberg)', 'VAGKennung': 'DOOSER', 'VGNKennung': 1105, 'Longitude': 11.018048419134, 'Latitude': 49.4633909807406, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dorfäckerstr. (Nürnberg)', 'VAGKennung': 'DÄS', 'VGNKennung': 1218, 'Longitude': 11.0388172462207, 'Latitude': 49.4679712969813, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dorffeldstr. (Nürnberg)', 'VAGKennung': 'DORFFE', 'VGNKennung': 1248, 'Longitude': 11.0726243540618, 'Latitude': 49.4859425673194, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dortmunder Str. (Nürnberg)', 'VAGKennung': 'DORTMU', 'VGNKennung': 1259, 'Longitude': 11.0493986652236, 'Latitude': 49.4672854800032, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dr.Carlo-Schmid-Str. (Nürnberg)', 'VAGKennung': 'DR-CAR', 'VGNKennung': 1393, 'Longitude': 11.1205419644638, 'Latitude': 49.4629030069665, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dr.-Luppe-Platz (Nürnberg)', 'VAGKennung': 'DR-LUP', 'VGNKennung': 648, 'Longitude': 11.0640484679519, 'Latitude': 49.4362403036767, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Duisburger Str. (Nürnberg)', 'VAGKennung': 'DUISBU', 'VGNKennung': 1792, 'Longitude': 11.0534820752274, 'Latitude': 49.4035418141125, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Duisburger Str. Mitte (Nürnberg)', 'VAGKennung': 'DUISBM', 'VGNKennung': 1778, 'Longitude': 11.047543845861, 'Latitude': 49.3978283278667}
+{'Haltestellenname': 'Duisburger Str. Nord (Nürnberg)', 'VAGKennung': 'DUISBN', 'VGNKennung': 1776, 'Longitude': 11.0483935878841, 'Latitude': 49.4037608010987}
+{'Haltestellenname': 'Duisburger Str.Ost (Nürnberg)', 'VAGKennung': 'DUISBO', 'VGNKennung': 1775, 'Longitude': 11.05305155193, 'Latitude': 49.4037181209832}
+{'Haltestellenname': 'Eckenstr. (Nürnberg)', 'VAGKennung': 'ECKENS', 'VGNKennung': 1460, 'Longitude': 11.1260780253004, 'Latitude': 49.4487024284099, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Edisonstr. (Nürnberg)', 'VAGKennung': 'EDISON', 'VGNKennung': 1989, 'Longitude': 11.022940223378, 'Latitude': 49.4338322107606, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Egidienplatz (Nürnberg)', 'VAGKennung': 'EGID-P', 'VGNKennung': 149, 'Longitude': 11.0818554112499, 'Latitude': 49.4557957835478, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Eibach Bahnhof (Nürnberg)', 'VAGKennung': 'B-EIBA', 'VGNKennung': 1913, 'Longitude': 11.0477563702844, 'Latitude': 49.4096360667497, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Eibach Mitte (Nürnberg)', 'VAGKennung': 'EIBM', 'VGNKennung': 1959, 'Longitude': 11.0354787762551, 'Latitude': 49.4025747875694, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Einsteinring (Nürnberg)', 'VAGKennung': 'EINSTE', 'VGNKennung': 1957, 'Longitude': 11.0338891352349, 'Latitude': 49.3916007194781, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ellingstr. (Nürnberg)', 'VAGKennung': 'ELLING', 'VGNKennung': 1967, 'Longitude': 11.0363602227734, 'Latitude': 49.4166719887736, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ernst-Heinkel-Weg (Nürnberg)', 'VAGKennung': 'EHEINC', 'VGNKennung': 1351, 'Longitude': 11.0967258433614, 'Latitude': 49.4842270952754, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Feuchtwanger Str. (Nürnberg)', 'VAGKennung': 'FEUCHT', 'VGNKennung': 1991, 'Longitude': 11.0274454582499, 'Latitude': 49.4235298687168, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fischbach Bf. Wende (Nürnberg)', 'VAGKennung': 'FISCHW', 'VGNKennung': 1612, 'Longitude': 11.1737717898047, 'Latitude': 49.4139770672214, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Flachslander Str. (Nürnberg)', 'VAGKennung': 'FLACHS', 'VGNKennung': 1172, 'Longitude': 11.0121724602703, 'Latitude': 49.4441349873278, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Föhrenbuck (Nürnberg)', 'VAGKennung': 'FOEHRE', 'VGNKennung': 1878, 'Longitude': 11.08134457656, 'Latitude': 49.3908546054195, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Frauentaler Weg (Nürnberg)', 'VAGKennung': 'FRAUEN', 'VGNKennung': 1252, 'Longitude': 11.0310446496346, 'Latitude': 49.4689314746144, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Freilandsiedlung (Nürnberg)', 'VAGKennung': 'FREILA', 'VGNKennung': 1473, 'Longitude': 11.1808294802878, 'Latitude': 49.4693340384886, 'Produkte': 'Bus'}
+{'Haltestellenname': 'G.Ledebour/Gleiw.Str. (Nürnberg)', 'VAGKennung': 'G-L-GL', 'VGNKennung': 1562, 'Longitude': 11.1543515904696, 'Latitude': 49.4044854376912, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gaulnhofen (Nürnberg)', 'VAGKennung': 'GAULNH', 'VGNKennung': 1870, 'Longitude': 11.0759419364426, 'Latitude': 49.3653022623349, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gebbertstr. (Nürnberg)', 'VAGKennung': 'GEBERT', 'VGNKennung': 1347, 'Longitude': 11.1212844866318, 'Latitude': 49.4815479906493}
+{'Haltestellenname': 'Geisseestr. Mitte (Nürnberg)', 'VAGKennung': 'GEIS-M', 'VGNKennung': 664, 'Longitude': 11.0429257596303, 'Latitude': 49.4348265748394, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Georg-Ledebour/Liegnitzer Str. (Nürnberg)', 'VAGKennung': 'G-L-LI', 'VGNKennung': 1559, 'Longitude': 11.1508766569951, 'Latitude': 49.4006475412199, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gewerbepark N/F Am Tower (Nürnberg)', 'VAGKennung': 'ATOWER', 'VGNKennung': 1678, 'Longitude': 11.1773298716392, 'Latitude': 49.3890868004075, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gewerbepark N/F Südallee (Nürnberg)', 'VAGKennung': 'SÜDALL', 'VGNKennung': 1689, 'Longitude': 11.174954729493, 'Latitude': 49.386974834238, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Glafeystr. (Nürnberg)', 'VAGKennung': 'GLAFEY', 'VGNKennung': 1977, 'Longitude': 11.0078853958376, 'Latitude': 49.425602602393, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gleißhammerstr. (Nürnberg)', 'VAGKennung': 'GLEISS', 'VGNKennung': 452, 'Longitude': 11.1216379291863, 'Latitude': 49.4525261497334, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gostenhof (Nürnberg)', 'VAGKennung': 'GO', 'VGNKennung': 703, 'Longitude': 11.0567712655539, 'Latitude': 49.4504777383035, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Gostenhof West (Nürnberg)', 'VAGKennung': 'GOSTWE', 'VGNKennung': 753, 'Longitude': 11.0553940160386, 'Latitude': 49.4510959048417, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Greuth (Nürnberg)', 'VAGKennung': 'GREUTH', 'VGNKennung': 1859, 'Longitude': 11.0778624537075, 'Latitude': 49.3457966731657, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großgründlach Schule (Nürnberg)', 'VAGKennung': 'SCHULE', 'VGNKennung': 1264, 'Longitude': 11.0137245660754, 'Latitude': 49.5303137854454, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großmarkt (Nürnberg)', 'VAGKennung': 'GROSSM', 'VGNKennung': 1156, 'Longitude': 11.0221557758592, 'Latitude': 49.4531754241982, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Großreuth b. Schw. (Nürnberg)', 'VAGKennung': 'GR', 'VGNKennung': 1180, 'Longitude': 11.024206, 'Latitude': 49.43926, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Großreuth h. d. V. (Nürnberg)', 'VAGKennung': 'GROSRH', 'VGNKennung': 1370, 'Longitude': 11.0892242398624, 'Latitude': 49.4734773981332, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Groß-Strehlitz. Str. (Nürnberg)', 'VAGKennung': 'GR-STR', 'VGNKennung': 1566, 'Longitude': 11.1379928458075, 'Latitude': 49.4086176464486, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Grünreuther Str. (Nürnberg)', 'VAGKennung': 'GRUENR', 'VGNKennung': 1468, 'Longitude': 11.1579927915408, 'Latitude': 49.4662837805091, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Haeselerstr. (Nürnberg)', 'VAGKennung': 'HAESEL', 'VGNKennung': 1169, 'Longitude': 11.0337588144383, 'Latitude': 49.4410624206942, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hafenbahnhof (Nürnberg)', 'VAGKennung': 'HAFENB', 'VGNKennung': 1779, 'Longitude': 11.0470112683637, 'Latitude': 49.3961604886994}
+{'Haltestellenname': 'Hammer (Nürnberg)', 'VAGKennung': 'HAMMER', 'VGNKennung': 1470, 'Longitude': 11.1675471480239, 'Latitude': 49.4674678845774, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hansastr. (Nürnberg)', 'VAGKennung': 'HANSA', 'VGNKennung': 1998, 'Longitude': 11.0400503696533, 'Latitude': 49.4274476325502, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hans-Fallada-Str. (Nürnberg)', 'VAGKennung': 'H-FALL', 'VGNKennung': 1572, 'Longitude': 11.1361947087038, 'Latitude': 49.4176407499983, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hans-Kalb-Str. (Nürnberg)', 'VAGKennung': 'H-KALB', 'VGNKennung': 1451, 'Longitude': 11.1316479799182, 'Latitude': 49.4323977921134, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Happurger Str. (Nürnberg)', 'VAGKennung': 'HAPPUR', 'VGNKennung': 1467, 'Longitude': 11.1521906965065, 'Latitude': 49.4651354434089, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Harmoniestr. (Nürnberg)', 'VAGKennung': 'HARMON', 'VGNKennung': 361, 'Longitude': 11.0912831961423, 'Latitude': 49.455411678215, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heidestr. (Nürnberg)', 'VAGKennung': 'HEIDES', 'VGNKennung': 1963, 'Longitude': 11.0407252419467, 'Latitude': 49.407680715602, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heinrichstr. (Nürnberg)', 'VAGKennung': 'HEINRI', 'VGNKennung': 757, 'Longitude': 11.0489185794743, 'Latitude': 49.4421951493055, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heistersteg (Nürnberg)', 'VAGKennung': 'HEISTE', 'VGNKennung': 1768, 'Longitude': 11.0635138205559, 'Latitude': 49.424492989085, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Henfenfelder Str. (Nürnberg)', 'VAGKennung': 'HENF', 'VGNKennung': 1471, 'Longitude': 11.1743376855908, 'Latitude': 49.4689462027032, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heroldsberger Weg (Nürnberg)', 'VAGKennung': 'HEROLD', 'VGNKennung': 1353, 'Longitude': 11.1087538770723, 'Latitude': 49.4853454247128, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Herpersdorfer Str. (Nürnberg)', 'VAGKennung': 'HERDOS', 'VGNKennung': 1753, 'Longitude': 11.1001539077036, 'Latitude': 49.4078348121876, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Herzogstandstr. (Nürnberg)', 'VAGKennung': 'HERZST', 'VGNKennung': 1498, 'Longitude': 11.1163088680301, 'Latitude': 49.4121494883507}
+{'Haltestellenname': 'Herzogstr. (Nürnberg)', 'VAGKennung': 'HERZOG', 'VGNKennung': 1581, 'Longitude': 11.117976282358, 'Latitude': 49.4359898420632}
+{'Haltestellenname': 'Hiltpoltsteiner Str. (Nürnberg)', 'VAGKennung': 'HILTPO', 'VGNKennung': 1376, 'Longitude': 11.1156271367604, 'Latitude': 49.4815048743231, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hintermayrstr. (Nürnberg)', 'VAGKennung': 'HINTER', 'VGNKennung': 355, 'Longitude': 11.0946224759665, 'Latitude': 49.4703098176251, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hirschberger Str. (Nürnberg)', 'VAGKennung': 'HIRSCH', 'VGNKennung': 1564, 'Longitude': 11.1482868651356, 'Latitude': 49.4093862847517, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Höfener Spange (Nürnberg)', 'VAGKennung': 'HÖFSPA', 'VGNKennung': 1176, 'Longitude': 11.0031936758501, 'Latitude': 49.4503340536044}
+{'Haltestellenname': 'Höfles West (Nürnberg)', 'VAGKennung': 'HOEFWE', 'VGNKennung': 1315, 'Longitude': 11.0301114883266, 'Latitude': 49.4889387462616, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hohe Marter (Nürnberg)', 'VAGKennung': 'HM', 'VGNKennung': 1902, 'Longitude': 11.0438804162998, 'Latitude': 49.4289809587497, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Hohenecker Weg (Nürnberg)', 'VAGKennung': 'HOHENE', 'VGNKennung': 1979, 'Longitude': 11.001793998454, 'Latitude': 49.4316464781556, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hordlerstr. (Nürnberg)', 'VAGKennung': 'HORDLE', 'VGNKennung': 1883, 'Longitude': 11.0714153628832, 'Latitude': 49.3797605301417, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hubertusstr. (Nürnberg)', 'VAGKennung': 'HUBERT', 'VGNKennung': 1388, 'Longitude': 11.1276908654747, 'Latitude': 49.4743853226684, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hüttenbacher Str. (Nürnberg)', 'VAGKennung': 'HUETTE', 'VGNKennung': 1466, 'Longitude': 11.147435473116, 'Latitude': 49.4640934424655, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Imbuschstr. (Nürnberg)', 'VAGKennung': 'IMBUSC', 'VGNKennung': 1558, 'Longitude': 11.1469688470963, 'Latitude': 49.3987665092409, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Jauerstr. (Nürnberg)', 'VAGKennung': 'JAUERS', 'VGNKennung': 1563, 'Longitude': 11.1513040515544, 'Latitude': 49.4070257055056, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Johann-Sperl-Str. (Nürnberg)', 'VAGKennung': 'J-SPER', 'VGNKennung': 1313, 'Longitude': 11.0594395025589, 'Latitude': 49.491932330571, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kammersteiner Str. (Nürnberg)', 'VAGKennung': 'KAMM', 'VGNKennung': 1968, 'Longitude': 11.038545528024, 'Latitude': 49.4240363113089, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Katzwang Hallenbad (Nürnberg)', 'VAGKennung': 'KATZ-H', 'VGNKennung': 1854, 'Longitude': 11.0527488509827, 'Latitude': 49.3564105852233, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Katzwang Mitte (Nürnberg)', 'VAGKennung': 'KATZ-M', 'VGNKennung': 1855, 'Longitude': 11.0564934247785, 'Latitude': 49.351351917863, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kieler Str. (Nürnberg)', 'VAGKennung': 'KIELER', 'VGNKennung': 1297, 'Longitude': 11.0556648512317, 'Latitude': 49.478630142867, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kilianstr. (Nürnberg)', 'VAGKennung': 'KILIAN', 'VGNKennung': 1307, 'Longitude': 11.0775014671953, 'Latitude': 49.4739149922291, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kirchhoffstr. (Nürnberg)', 'VAGKennung': 'KIRCHO', 'VGNKennung': 1988, 'Longitude': 11.0286175719735, 'Latitude': 49.4318839119175, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kleinreuth b. Schw. (Nürnberg)', 'VAGKennung': 'KLREUT', 'VGNKennung': 1165, 'Longitude': 11.0098241027565, 'Latitude': 49.4409139046374, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kleinreuth h.d.V. (Nürnberg)', 'VAGKennung': 'KLREUH', 'VGNKennung': 1291, 'Longitude': 11.0714690304793, 'Latitude': 49.4747838542654, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Klingenhof (Nürnberg)', 'VAGKennung': 'KLINGE', 'VGNKennung': 1342, 'Longitude': 11.1139392980207, 'Latitude': 49.4771490758274, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Klinikum Süd (Nürnberg)', 'VAGKennung': 'KL-SUE', 'VGNKennung': 261, 'Longitude': 11.1487281953873, 'Latitude': 49.4141460717701, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Koblenzer Str. (Nürnberg)', 'VAGKennung': 'KOBLEN', 'VGNKennung': 1781, 'Longitude': 11.0497469102297, 'Latitude': 49.3907520628374, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Komotauer Str. (Nürnberg)', 'VAGKennung': 'KOMOTA', 'VGNKennung': 455, 'Longitude': 11.1177842146525, 'Latitude': 49.4436221872421, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Königshofer Weg (Nürnberg)', 'VAGKennung': 'KOEN-W', 'VGNKennung': 1958, 'Longitude': 11.0381854502192, 'Latitude': 49.3952062209368, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kontumazgarten (Nürnberg)', 'VAGKennung': 'KNTMZG', 'VGNKennung': 734, 'Longitude': 11.0685590429799, 'Latitude': 49.4528751118929}
+{'Haltestellenname': 'Kopernikusplatz (Nürnberg)', 'VAGKennung': 'KOPERN', 'VGNKennung': 528, 'Longitude': 11.0822071729663, 'Latitude': 49.4391732304627, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Koperstr. (Nürnberg)', 'VAGKennung': 'KOPER', 'VGNKennung': 1796, 'Longitude': 11.0622102884384, 'Latitude': 49.4024799969399, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kornburg Nord (Nürnberg)', 'VAGKennung': 'KORN-N', 'VGNKennung': 1849, 'Longitude': 11.0975679634559, 'Latitude': 49.3609593075116, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kornburger Str. (Nürnberg)', 'VAGKennung': 'KORN-S', 'VGNKennung': 1751, 'Longitude': 11.1120016327868, 'Latitude': 49.4049322151936, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kranichstr. (Nürnberg)', 'VAGKennung': 'KRANIC', 'VGNKennung': 1250, 'Longitude': 11.0239662199563, 'Latitude': 49.4710479052186, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Krelingstr. (Nürnberg)', 'VAGKennung': 'KRELIN', 'VGNKennung': 239, 'Longitude': 11.0785458479776, 'Latitude': 49.4609036187638}
+{'Haltestellenname': 'Krematorium (Nürnberg)', 'VAGKennung': 'KREMAT', 'VGNKennung': 1254, 'Longitude': 11.0410985330472, 'Latitude': 49.4663088190556, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kreutzerstr. (Nürnberg)', 'VAGKennung': 'KREUTZ', 'VGNKennung': 662, 'Longitude': 11.0468983089289, 'Latitude': 49.4354438374238, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Krottenbach Nord (Nürnberg)', 'VAGKennung': 'KRONOR', 'VGNKennung': 1933, 'Longitude': 11.0154490950885, 'Latitude': 49.3837752721174, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kurzer Steig (Nürnberg)', 'VAGKennung': 'KURZST', 'VGNKennung': 1369, 'Longitude': 11.086062606201, 'Latitude': 49.4735783398003, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Landesgewerbeanstalt (Nürnberg)', 'VAGKennung': 'LAGEAN', 'VGNKennung': 1992, 'Longitude': 11.0327625073664, 'Latitude': 49.4356321769142, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lange Zeile (Nürnberg)', 'VAGKennung': 'LA-ZEI', 'VGNKennung': 259, 'Longitude': 11.0678972325979, 'Latitude': 49.4608632451783, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Laufer Tor (Nürnberg)', 'VAGKennung': 'LAUF-T', 'VGNKennung': 154, 'Longitude': 11.0886765655831, 'Latitude': 49.4576300552568, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lausitzer Str. (Nürnberg)', 'VAGKennung': 'LAUSIT', 'VGNKennung': 1853, 'Longitude': 11.0508661199718, 'Latitude': 49.360540305473, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lehrberger Str. (Nürnberg)', 'VAGKennung': 'LEHRBE', 'VGNKennung': 1167, 'Longitude': 11.0238657222583, 'Latitude': 49.4413839555559, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Leipziger Str. (Nürnberg)', 'VAGKennung': 'LEIPZI', 'VGNKennung': 1385, 'Longitude': 11.1145317525815, 'Latitude': 49.4703110956957, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lenkersheimer Str. (Nürnberg)', 'VAGKennung': 'LENKER', 'VGNKennung': 1159, 'Longitude': 11.0124552184805, 'Latitude': 49.4492805760691, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Leopoldstr. (Nürnberg)', 'VAGKennung': 'LEOPOL', 'VGNKennung': 606, 'Longitude': 11.0512840818434, 'Latitude': 49.4382313203888, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Linzer Str. (Nürnberg)', 'VAGKennung': 'LINZER', 'VGNKennung': 1791, 'Longitude': 11.0624532603104, 'Latitude': 49.3860992324905, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Loeschweg (Nürnberg)', 'VAGKennung': 'LOESCH', 'VGNKennung': 1359, 'Longitude': 11.1032397384598, 'Latitude': 49.4933052076063, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lohe (Nürnberg)', 'VAGKennung': 'LOHE', 'VGNKennung': 1286, 'Longitude': 11.0717041288878, 'Latitude': 49.4878953279499, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Loher Moos (Nürnberg)', 'VAGKennung': 'LOHM', 'VGNKennung': 1332, 'Longitude': 11.1057525353288, 'Latitude': 49.4803949345162, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lohestr. (Nürnberg)', 'VAGKennung': 'LOHEST', 'VGNKennung': 1322, 'Longitude': 11.0726215490177, 'Latitude': 49.4846297888028, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lorenzkirche (Nürnberg)', 'VAGKennung': 'LO', 'VGNKennung': 511, 'Longitude': 11.0775012628854, 'Latitude': 49.4511484814503, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Luftamt Nordbayern (Nürnberg)', 'VAGKennung': 'LUFTNO', 'VGNKennung': 1400, 'Longitude': 11.0711120821198, 'Latitude': 49.4936541085916, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Marburger Str. (Nürnberg)', 'VAGKennung': 'MARBUR', 'VGNKennung': 1212, 'Longitude': 11.0063355073165, 'Latitude': 49.5200182949972}
+{'Haltestellenname': 'Marconistr. (Nürnberg)', 'VAGKennung': 'BAYRUF', 'VGNKennung': 1985, 'Longitude': 11.0277274601464, 'Latitude': 49.4364621344854, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Marienbuck (Nürnberg)', 'VAGKennung': 'MARI-B', 'VGNKennung': 1327, 'Longitude': 11.0960792920814, 'Latitude': 49.4743673828133, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Markgrafenstr. (Nürnberg)', 'VAGKennung': 'MARKGR', 'VGNKennung': 559, 'Longitude': 11.0764239533843, 'Latitude': 49.4306751252229, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Martha-Maria-Krkhs. (Nürnberg)', 'VAGKennung': 'M-MA', 'VGNKennung': 1390, 'Longitude': 11.1350163604881, 'Latitude': 49.4822988793397, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Martin-Albert-Str. (Nürnberg)', 'VAGKennung': 'MARALB', 'VGNKennung': 1346, 'Longitude': 11.1274961688102, 'Latitude': 49.4651496017849}
+{'Haltestellenname': 'Matthiasstr. (Nürnberg)', 'VAGKennung': 'MATTHI', 'VGNKennung': 1099, 'Longitude': 11.0203495631801, 'Latitude': 49.4593732953429}
+{'Haltestellenname': 'Max-Grundig-Platz (Nürnberg)', 'VAGKennung': 'MGRUND', 'VGNKennung': 1574, 'Longitude': 11.1331882027745, 'Latitude': 49.4247935109006, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maxtor (Nürnberg)', 'VAGKennung': 'MAXTOR', 'VGNKennung': 153, 'Longitude': 11.0815037861096, 'Latitude': 49.4583735574513, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Memminger Str. (Nürnberg)', 'VAGKennung': 'MEMMIN', 'VGNKennung': 1869, 'Longitude': 11.0759993247935, 'Latitude': 49.3681171102062, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Merianstr. (Nürnberg)', 'VAGKennung': 'MERIAN', 'VGNKennung': 1328, 'Longitude': 11.0989629552845, 'Latitude': 49.47136874289, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Michaelstr. (Nürnberg)', 'VAGKennung': 'MICHAE', 'VGNKennung': 1309, 'Longitude': 11.0680521680266, 'Latitude': 49.4737852917914, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Minervaplatz (Nürnberg)', 'VAGKennung': 'MINERV', 'VGNKennung': 1766, 'Longitude': 11.0722588527445, 'Latitude': 49.4190696308608, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Moorenbrunn (Nürnberg)', 'VAGKennung': 'MOOREN', 'VGNKennung': 1664, 'Longitude': 11.1737046251238, 'Latitude': 49.3966318598354, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Moorenbrunnfeld (Nürnberg)', 'VAGKennung': 'MOORFE', 'VGNKennung': 1561, 'Longitude': 11.1608104750582, 'Latitude': 49.3990206629457, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mühlgasse (Nürnberg)', 'VAGKennung': 'MÜHLGA', 'VGNKennung': 240, 'Longitude': 11.0675057182885, 'Latitude': 49.4575062516988}
+{'Haltestellenname': 'Mühlhof (Nürnberg)', 'VAGKennung': 'MUEHLH', 'VGNKennung': 1951, 'Longitude': 11.025484709112, 'Latitude': 49.3763612631881, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mülheimer Str. (Nürnberg)', 'VAGKennung': 'MUELHE', 'VGNKennung': 1777, 'Longitude': 11.0526612777709, 'Latitude': 49.4003700434528, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Neumeyerstr. (Nürnberg)', 'VAGKennung': 'NMEYER', 'VGNKennung': 1373, 'Longitude': 11.123263574553, 'Latitude': 49.4843233879147, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Neunhof Schule (Nürnberg)', 'VAGKennung': 'NEUNSC', 'VGNKennung': 1242, 'Longitude': 11.0367248044751, 'Latitude': 49.5162651305576, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Neuselsbrunn (Nürnberg)', 'VAGKennung': 'NEUSEL', 'VGNKennung': 1551, 'Longitude': 11.1127103034181, 'Latitude': 49.4137763788612, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nordostpark Mitte (Nürnberg)', 'VAGKennung': 'NOPAMI', 'VGNKennung': 1380, 'Longitude': 11.1244538684431, 'Latitude': 49.4864543882243, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nordostpark Ost (Nürnberg)', 'VAGKennung': 'NO-P', 'VGNKennung': 1398, 'Longitude': 11.1274366071323, 'Latitude': 49.4871422945393, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nordostpark Wende (Nürnberg)', 'VAGKennung': 'NO-P-W', 'VGNKennung': 1397, 'Longitude': 11.1262372414808, 'Latitude': 49.4893900961364}
+{'Haltestellenname': 'Nötteleinweg (Nürnberg)', 'VAGKennung': 'NOETTE', 'VGNKennung': 1552, 'Longitude': 11.1198491267365, 'Latitude': 49.4006672671314, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Oelser Str. (Nürnberg)', 'VAGKennung': 'OELSER', 'VGNKennung': 1662, 'Longitude': 11.1636378219991, 'Latitude': 49.4069537330864, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Oskar-v.-Miller-Str. (Nürnberg)', 'VAGKennung': 'O-MILL', 'VGNKennung': 1774, 'Longitude': 11.1041036876884, 'Latitude': 49.4270355136008, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Oststr. (Nürnberg)', 'VAGKennung': 'OSTSTR', 'VGNKennung': 1154, 'Longitude': 11.0091955319527, 'Latitude': 49.4543149403643, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Paul-Moor-Schule (Nürnberg)', 'VAGKennung': 'PAULMO', 'VGNKennung': 1344, 'Longitude': 11.1179498995122, 'Latitude': 49.4789600413385, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Paulusstein (Nürnberg)', 'VAGKennung': 'PAULUS', 'VGNKennung': 1364, 'Longitude': 11.1104665125158, 'Latitude': 49.5027930327268, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Pommernstr./Berufsbildungsw. (Nürnberg)', 'VAGKennung': 'POMS-N', 'VGNKennung': 1917, 'Longitude': 11.0436849587621, 'Latitude': 49.4135048189033, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Poststr. (Nürnberg)', 'VAGKennung': 'POSTST', 'VGNKennung': 1577, 'Longitude': 11.1318844838314, 'Latitude': 49.421339966118, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Prager Str. (Nürnberg)', 'VAGKennung': 'PRAGER', 'VGNKennung': 1942, 'Longitude': 11.0423817549646, 'Latitude': 49.4188620159269, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Prutzstr. (Nürnberg)', 'VAGKennung': 'PRUTZS', 'VGNKennung': 1465, 'Longitude': 11.1407124128974, 'Latitude': 49.4627848802159, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Regelsbacher Str. (Nürnberg)', 'VAGKennung': 'N-REGE', 'VGNKennung': 1173, 'Longitude': 11.0203986212393, 'Latitude': 49.4409949746744, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Regensburger Str. (Nürnberg)', 'VAGKennung': 'REGENS', 'VGNKennung': 1449, 'Longitude': 11.1297332881576, 'Latitude': 49.4330847382518, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Reichelsdorfer Hauptstr. (Nürnberg)', 'VAGKennung': 'REIC-H', 'VGNKennung': 1940, 'Longitude': 11.0313148345345, 'Latitude': 49.3845117461915, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Reutles (Nürnberg)', 'VAGKennung': 'REUTLE', 'VGNKennung': 1272, 'Longitude': 11.0243328803117, 'Latitude': 49.5338294643497, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rheinstr. (Nürnberg)', 'VAGKennung': 'RHEINS', 'VGNKennung': 1787, 'Longitude': 11.0604409316324, 'Latitude': 49.4121675712284, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Röhrichtweg (Nürnberg)', 'VAGKennung': 'ROEHRI', 'VGNKennung': 1306, 'Longitude': 11.0192292648685, 'Latitude': 49.5154797393357}
+{'Haltestellenname': 'Roter Bühl (Nürnberg)', 'VAGKennung': 'ROTBUE', 'VGNKennung': 1871, 'Longitude': 11.0691870840527, 'Latitude': 49.3591966736953, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rotfuchsstr. (Nürnberg)', 'VAGKennung': 'ROTFUC', 'VGNKennung': 1308, 'Longitude': 11.0226794668044, 'Latitude': 49.5211375851674, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Röthenb. Hauptstr. (Nürnberg)', 'VAGKennung': 'ROETHH', 'VGNKennung': 1966, 'Longitude': 11.032211571646, 'Latitude': 49.4180849860949, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Röthensteig (Nürnberg)', 'VAGKennung': 'ROETST', 'VGNKennung': 255, 'Longitude': 11.0747146940529, 'Latitude': 49.4694958887684, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schafhofstr. (Nürnberg)', 'VAGKennung': 'SCHAFH', 'VGNKennung': 1375, 'Longitude': 11.1175698997754, 'Latitude': 49.4809082920281, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schleifweg (Nürnberg)', 'VAGKennung': 'SCHLEI', 'VGNKennung': 1368, 'Longitude': 11.0819748744137, 'Latitude': 49.4708125525759, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schnelldorfer Str. (Nürnberg)', 'VAGKennung': 'SCHNEL', 'VGNKennung': 1971, 'Longitude': 11.0274910252441, 'Latitude': 49.4205270596842, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schnepfenreuth (Nürnberg)', 'VAGKennung': 'SCHNEP', 'VGNKennung': 1296, 'Longitude': 11.0528075204651, 'Latitude': 49.4858269474555, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schwander Str. (Nürnberg)', 'VAGKennung': 'SCHWAN', 'VGNKennung': 1752, 'Longitude': 11.1090298952616, 'Latitude': 49.4069684262101, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schwendengarten (Nürnberg)', 'VAGKennung': 'SCHWEN', 'VGNKennung': 1367, 'Longitude': 11.1037503395777, 'Latitude': 49.489532752366, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schweriner Str. (Nürnberg)', 'VAGKennung': 'SCHWER', 'VGNKennung': 1290, 'Longitude': 11.0711620606998, 'Latitude': 49.4786117656682, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sebastianspital (Nürnberg)', 'VAGKennung': 'SEBAST', 'VGNKennung': 364, 'Longitude': 11.108862196493, 'Latitude': 49.4596036372347, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Seeweg (Nürnberg)', 'VAGKennung': 'HOEFLE', 'VGNKennung': 1282, 'Longitude': 11.0401566197679, 'Latitude': 49.4919177950947}
+{'Haltestellenname': 'Senefelderstr. (Nürnberg)', 'VAGKennung': 'SENEFE', 'VGNKennung': 1337, 'Longitude': 11.1000374782843, 'Latitude': 49.4692011677196, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Siedlungswerk (Nürnberg)', 'VAGKennung': 'SDLW', 'VGNKennung': 1363, 'Longitude': 11.1084894697187, 'Latitude': 49.5052234843999, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sigmund-Freud-Str. (Nürnberg)', 'VAGKennung': 'SI-FRE', 'VGNKennung': 1873, 'Longitude': 11.0731828154917, 'Latitude': 49.3714574412365, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Skopjestr. (Nürnberg)', 'VAGKennung': 'SKOPJE', 'VGNKennung': 1945, 'Longitude': 11.0427339272461, 'Latitude': 49.415636949559, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Solnhofener Str. (Nürnberg)', 'VAGKennung': 'SOLNHO', 'VGNKennung': 1921, 'Longitude': 11.0356193592996, 'Latitude': 49.3827314220128, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sonntagsweg (Nürnberg)', 'VAGKennung': 'SONNWG', 'VGNKennung': 1246, 'Longitude': 11.0631201127633, 'Latitude': 49.4921869863428, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Spessartstr. (Nürnberg)', 'VAGKennung': 'SPESSA', 'VGNKennung': 1209, 'Longitude': 11.014186402179, 'Latitude': 49.5238348931622, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Spitalhof (Nürnberg)', 'VAGKennung': 'SPITAL', 'VGNKennung': 1387, 'Longitude': 11.1222462365474, 'Latitude': 49.4748386637363, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sportanlage FCN (Nürnberg)', 'VAGKennung': 'SPORTF', 'VGNKennung': 1452, 'Longitude': 11.1329351753678, 'Latitude': 49.4344575210142, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sportanlage Fischbach (Nürnberg)', 'VAGKennung': 'SP-FIS', 'VGNKennung': 1647, 'Longitude': 11.2060048199625, 'Latitude': 49.4200473987134, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sportplatz Süd (Nürnberg)', 'VAGKennung': 'SCHUCW', 'VGNKennung': 1769, 'Longitude': 11.0612711377533, 'Latitude': 49.4206623743027, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sprottauer Str. (Nürnberg)', 'VAGKennung': 'SPROTT', 'VGNKennung': 1670, 'Longitude': 11.1661635166884, 'Latitude': 49.4148485804838, 'Produkte': 'Bus'}
+{'Haltestellenname': 'St. Leonhard (Nürnberg)', 'VAGKennung': 'SL', 'VGNKennung': 602, 'Longitude': 11.0499617331101, 'Latitude': 49.4388768479784, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Stein Bahnhof (Nürnberg)', 'VAGKennung': 'STEIBF', 'VGNKennung': 1910, 'Longitude': 11.0182930230859, 'Latitude': 49.4255925246919}
+{'Haltestellenname': 'Stein Schloss (Nürnberg)', 'VAGKennung': 'SCHLOS', 'VGNKennung': 1990, 'Longitude': 11.0212673721963, 'Latitude': 49.4181277389823, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Steinacher Str. (Nürnberg)', 'VAGKennung': 'STEINA', 'VGNKennung': 1268, 'Longitude': 11.0061362342972, 'Latitude': 49.5128144241131}
+{'Haltestellenname': 'Steinbrüchlein (Nürnberg)', 'VAGKennung': 'STEINB', 'VGNKennung': 1879, 'Longitude': 11.1114189086448, 'Latitude': 49.3883562199689, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Steinplattenweg (Nürnberg)', 'VAGKennung': 'STPLWG', 'VGNKennung': 1339, 'Longitude': 11.1212696692713, 'Latitude': 49.4692655217894, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stirnerstr. (Nürnberg)', 'VAGKennung': 'STIR', 'VGNKennung': 1371, 'Longitude': 11.0922512296481, 'Latitude': 49.4739417772681, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Streubuck (Nürnberg)', 'VAGKennung': 'STREUB', 'VGNKennung': 1663, 'Longitude': 11.1697738215635, 'Latitude': 49.3960821881365, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Südwestpark (Nürnberg)', 'VAGKennung': 'SW-PAR', 'VGNKennung': 1994, 'Longitude': 11.0182719715375, 'Latitude': 49.4280290669046, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sylter Str. (Nürnberg)', 'VAGKennung': 'SYLTST', 'VGNKennung': 1321, 'Longitude': 11.0663572222273, 'Latitude': 49.4802005410987, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tattersall (Nürnberg)', 'VAGKennung': 'TATTER', 'VGNKennung': 1389, 'Longitude': 11.131681218233, 'Latitude': 49.4781378169823, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tauberstr. (Nürnberg)', 'VAGKennung': 'TAUBER', 'VGNKennung': 1972, 'Longitude': 11.0237765667805, 'Latitude': 49.4250365136985, 'Produkte': 'Bus'}
+{'Haltestellenname': 'TH Nürnberg (Nürnberg)', 'VAGKennung': 'WOLLNT', 'VGNKennung': 359, 'Longitude': 11.0937141287525, 'Latitude': 49.4529850603865}
+{'Haltestellenname': 'Theresienkrankenhaus (Nürnberg)', 'VAGKennung': 'THERES', 'VGNKennung': 1383, 'Longitude': 11.1089166706942, 'Latitude': 49.4695306698463, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Thomas-Mann-Str. (Nürnberg)', 'VAGKennung': 'TH-MAN', 'VGNKennung': 1578, 'Longitude': 11.1399178000043, 'Latitude': 49.415168850226, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Thuisbrunner Str. (Nürnberg)', 'VAGKennung': 'THUI', 'VGNKennung': 1356, 'Longitude': 11.1165730345487, 'Latitude': 49.4887592217283, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tillystr. (Nürnberg)', 'VAGKennung': 'TILLYS', 'VGNKennung': 1986, 'Longitude': 11.0321283430975, 'Latitude': 49.4377308980344, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tiroler Str. (Nürnberg)', 'VAGKennung': 'TIROLE', 'VGNKennung': 562, 'Longitude': 11.0931393220372, 'Latitude': 49.4303128871086, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Triester Str. Süd (Nürnberg)', 'VAGKennung': 'TRIESS', 'VGNKennung': 1794, 'Longitude': 11.060325188177, 'Latitude': 49.3972945129578, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tuchenbacher Str. (Nürnberg)', 'VAGKennung': 'TUCHEN', 'VGNKennung': 1157, 'Longitude': 11.0270472602406, 'Latitude': 49.4513284548375, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tucherhof (Nürnberg)', 'VAGKennung': 'TUCHER', 'VGNKennung': 1350, 'Longitude': 11.0906445933099, 'Latitude': 49.4847009519552, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Uffenheimer Str. (Nürnberg)', 'VAGKennung': 'UFFENH', 'VGNKennung': 1983, 'Longitude': 11.0200773293314, 'Latitude': 49.4322074841143, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Untere Baustr. (Nürnberg)', 'VAGKennung': 'UNBAUS', 'VGNKennung': 460, 'Longitude': 11.0933820874021, 'Latitude': 49.4463107457494, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Untersbergstr. (Nürnberg)', 'VAGKennung': 'UNTERS', 'VGNKennung': 1499, 'Longitude': 11.1223339903735, 'Latitude': 49.4088954723927}
+{'Haltestellenname': 'Valznerweiher (Nürnberg)', 'VAGKennung': 'VALZNE', 'VGNKennung': 1453, 'Longitude': 11.1312177388524, 'Latitude': 49.438023260575, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Veilhofstr. (Nürnberg)', 'VAGKennung': 'VEILHF', 'VGNKennung': 397, 'Longitude': 11.1041926761653, 'Latitude': 49.4584795909884}
+{'Haltestellenname': 'Vershofenstr. (Nürnberg)', 'VAGKennung': 'VERSHO', 'VGNKennung': 1175, 'Longitude': 11.0051563693195, 'Latitude': 49.4487594480104}
+{'Haltestellenname': 'Virnsberg.Str. Wende (Nürnberg)', 'VAGKennung': 'VIRW', 'VGNKennung': 1161, 'Longitude': 11.0089988321029, 'Latitude': 49.4456004343316, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Vorjurastr. (Nürnberg)', 'VAGKennung': 'VORJUR', 'VGNKennung': 1850, 'Longitude': 11.0411948698852, 'Latitude': 49.3743616111295, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wacholderweg (Nürnberg)', 'VAGKennung': 'WACH', 'VGNKennung': 1772, 'Longitude': 11.0619711480201, 'Latitude': 49.4164779765545, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldarbeitsschule (Nürnberg)', 'VAGKennung': 'WALDAR', 'VGNKennung': 1358, 'Longitude': 11.1014414396228, 'Latitude': 49.5025614367579, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldemar-Klink-Str. (Nürnberg)', 'VAGKennung': 'WKLINK', 'VGNKennung': 1317, 'Longitude': 11.0572485178114, 'Latitude': 49.4730503486349, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldlust (Nürnberg)', 'VAGKennung': 'WALDLU', 'VGNKennung': 1455, 'Longitude': 11.1200910201808, 'Latitude': 49.4372377930107, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldstr. (Nürnberg)', 'VAGKennung': 'WALDST', 'VGNKennung': 1464, 'Longitude': 11.1370867911822, 'Latitude': 49.4618587373379, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Walter-Braun-Str. (Nürnberg)', 'VAGKennung': 'WALTBR', 'VGNKennung': 1302, 'Longitude': 11.0536269022912, 'Latitude': 49.4834149439451, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wehrenreuthweg (Nürnberg)', 'VAGKennung': 'WEHREN', 'VGNKennung': 1247, 'Longitude': 11.0442281029721, 'Latitude': 49.4919425165444}
+{'Haltestellenname': 'Weiherhaus (Nürnberg)', 'VAGKennung': 'WEIH-H', 'VGNKennung': 1875, 'Longitude': 11.066768115141, 'Latitude': 49.3757218251019, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Weiherhauser Str. (Nürnberg)', 'VAGKennung': 'WEIH-S', 'VGNKennung': 1348, 'Longitude': 11.0550298098994, 'Latitude': 49.3537497335786, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Weintraubengasse (Nürnberg)', 'VAGKennung': 'WEINTR', 'VGNKennung': 148, 'Longitude': 11.0737316860255, 'Latitude': 49.4543103435973, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Weißer Turm (Nürnberg)', 'VAGKennung': 'WT', 'VGNKennung': 101, 'Longitude': 11.070184355065, 'Latitude': 49.4500738412981, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Weißer Weg (Nürnberg)', 'VAGKennung': 'WEIS', 'VGNKennung': 1392, 'Longitude': 11.1235387788448, 'Latitude': 49.4634922201674, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Welfenstr. (Nürnberg)', 'VAGKennung': 'WELFEN', 'VGNKennung': 1666, 'Longitude': 11.1726029057556, 'Latitude': 49.4039880783317, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Welserstr. (Nürnberg)', 'VAGKennung': 'WELSER', 'VGNKennung': 343, 'Longitude': 11.0979388932566, 'Latitude': 49.4670268603633, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Werkvolksiedlung (Nürnberg)', 'VAGKennung': 'WERKVO', 'VGNKennung': 1554, 'Longitude': 11.1266522208235, 'Latitude': 49.4000624707233, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wertachstr. (Nürnberg)', 'VAGKennung': 'WERTAC', 'VGNKennung': 1795, 'Longitude': 11.0501403093373, 'Latitude': 49.4096376929166, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wertheimer Str. (Nürnberg)', 'VAGKennung': 'WERTHS', 'VGNKennung': 1304, 'Longitude': 11.0203396055039, 'Latitude': 49.5324829728605, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Westpark (Nürnberg)', 'VAGKennung': 'WESTPA', 'VGNKennung': 760, 'Longitude': 11.0357241452489, 'Latitude': 49.4449092293739, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wetzendorf Ost (Nürnberg)', 'VAGKennung': 'WETZ-O', 'VGNKennung': 1258, 'Longitude': 11.0436319218199, 'Latitude': 49.4694048944309, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wetzlarer Str. (Nürnberg)', 'VAGKennung': 'WTZLRR', 'VGNKennung': 1245, 'Longitude': 11.0022609184213, 'Latitude': 49.5166384042946}
+{'Haltestellenname': 'Willstätterstr. (Nürnberg)', 'VAGKennung': 'WILLST', 'VGNKennung': 1993, 'Longitude': 11.0147999757018, 'Latitude': 49.4258685299155, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wohnanlage Regensburger Str. (Nürnberg)', 'VAGKennung': 'W-REGE', 'VGNKennung': 1446, 'Longitude': 11.1388003016661, 'Latitude': 49.4294121400612, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wohnstift am Tiergarten (Nürnberg)', 'VAGKennung': 'WOHNST', 'VGNKennung': 1436, 'Longitude': 11.132154553935, 'Latitude': 49.445879894459, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Worzeldorf Schule (Nürnberg)', 'VAGKennung': 'WOR-SC', 'VGNKennung': 1867, 'Longitude': 11.0869559816973, 'Latitude': 49.3705150263511, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Worzeldorfer Hauptstr. (Nürnberg)', 'VAGKennung': 'WOR-HA', 'VGNKennung': 1864, 'Longitude': 11.0995242345109, 'Latitude': 49.3729424490134, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wurzelbauerstr. (Nürnberg)', 'VAGKennung': 'WURZ', 'VGNKennung': 337, 'Longitude': 11.0896815315112, 'Latitude': 49.4614593625215}
+{'Haltestellenname': 'Zeppelinstr. (Nürnberg)', 'VAGKennung': 'ZEPPEL', 'VGNKennung': 1576, 'Longitude': 11.1216516577421, 'Latitude': 49.4340037127467}
+{'Haltestellenname': 'Zerzabelshof Ost (Nürnberg)', 'VAGKennung': 'ZABO-O', 'VGNKennung': 1445, 'Longitude': 11.1412305282394, 'Latitude': 49.4283961866925, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ziegelstein (Nürnberg)', 'VAGKennung': 'ZI', 'VGNKennung': 1320, 'Longitude': 11.105115904708, 'Latitude': 49.4850386013597, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Ziegelstein Nord (Nürnberg)', 'VAGKennung': 'ZIEG-N', 'VGNKennung': 1330, 'Longitude': 11.1047796676185, 'Latitude': 49.4860700182589, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ziegenstr. (Nürnberg)', 'VAGKennung': 'ZIEGEN', 'VGNKennung': 1463, 'Longitude': 11.1322418357385, 'Latitude': 49.4612470319712, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Zollamt-Hafen (Nürnberg)', 'VAGKennung': 'ZOLLAM', 'VGNKennung': 1786, 'Longitude': 11.0520681052301, 'Latitude': 49.3982611428444, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Zuckmayerweg (Nürnberg)', 'VAGKennung': 'ZUCKMA', 'VGNKennung': 1569, 'Longitude': 11.1283010278804, 'Latitude': 49.4104332143949, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Zum Felsenkeller (Nürnberg)', 'VAGKennung': 'Z-FELS', 'VGNKennung': 1360, 'Longitude': 11.1018137203006, 'Latitude': 49.5003254583519, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Zwieselbachweg (Nürnberg)', 'VAGKennung': 'ZWIESE', 'VGNKennung': 1964, 'Longitude': 11.0316417332453, 'Latitude': 49.4141239107082, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Akeleiweg (Nürnberg)', 'VAGKennung': 'AKELEI', 'VGNKennung': 1773, 'Longitude': 11.0613841770222, 'Latitude': 49.4190717816955, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Alpenrosenweg (Nürnberg)', 'VAGKennung': 'ALPENR', 'VGNKennung': 1771, 'Longitude': 11.0595882481259, 'Latitude': 49.4164046708088, 'Produkte': 'Bus'}
+{'Haltestellenname': 'An der Marterlach (Nürnberg)', 'VAGKennung': 'A-D-MA', 'VGNKennung': 1770, 'Longitude': 11.0584523349565, 'Latitude': 49.4188681132245, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bärenschanzstr. (Nürnberg)', 'VAGKennung': 'BSS', 'VGNKennung': 697, 'Longitude': 11.0600475230935, 'Latitude': 49.4515204569949}
+{'Haltestellenname': 'Bremer Str. Wende (Nürnberg)', 'VAGKennung': 'BREM-W', 'VGNKennung': 1767, 'Longitude': 11.0597406032251, 'Latitude': 49.3939988268871, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brunn Schleife (Nürnberg)', 'VAGKennung': 'BR-S', 'VGNKennung': 1676, 'Longitude': 11.2589538461391, 'Latitude': 49.4350370214277, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Burkhardtstr. (Nürnberg)', 'VAGKennung': 'BURKHA', 'VGNKennung': 1885, 'Longitude': 11.0744515338604, 'Latitude': 49.3786878984881, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Doku-Zentrum Nord (Nürnberg)', 'VAGKennung': 'DOKU-N', 'VGNKennung': 463, 'Longitude': 11.1122992120012, 'Latitude': 49.4350382559382, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dunantstr. (Nürnberg)', 'VAGKennung': 'DUNANT', 'VGNKennung': 764, 'Longitude': 11.0354854100437, 'Latitude': 49.4388019689661, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dutzendteich Bf Wende (Nürnberg)', 'VAGKennung': 'DUT-BW', 'VGNKennung': 1511}
+{'Haltestellenname': 'Eichstätter Platz (Nürnberg)', 'VAGKennung': 'EICHPL', 'VGNKennung': 1918, 'Longitude': 11.0374061761861, 'Latitude': 49.3829171554474, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Flachsröste (Nürnberg)', 'VAGKennung': 'FLAC', 'VGNKennung': 1650, 'Longitude': 11.1820101392237, 'Latitude': 49.4265878300321, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Forchheimer Str. (Nürnberg)', 'VAGKennung': 'FORCHH', 'VGNKennung': 1316, 'Longitude': 11.053423164992, 'Latitude': 49.4725065892898, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fraunhofer Institut (Nürnberg)', 'VAGKennung': 'FRNHIN', 'VGNKennung': 1404, 'Longitude': 11.1283159060423, 'Latitude': 49.4865914538299}
+{'Haltestellenname': 'Friedrich-Ebert-Platz West (Nürnberg)', 'VAGKennung': 'FRIE-W', 'VGNKennung': 241, 'Longitude': 11.0710123315719, 'Latitude': 49.4624528328665}
+{'Haltestellenname': 'Fuchsweg (Nürnberg)', 'VAGKennung': 'FUCHSW', 'VGNKennung': 1349, 'Longitude': 11.1137704651775, 'Latitude': 49.5017933672089}
+{'Haltestellenname': 'Georg-Ledebour-Schule (Nürnberg)', 'VAGKennung': 'GLH', 'VGNKennung': 1557, 'Longitude': 11.1506249698324, 'Latitude': 49.4008614903899, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Germersheimer Str. (Nürnberg)', 'VAGKennung': 'GERMER', 'VGNKennung': 1754, 'Longitude': 11.0935649629524, 'Latitude': 49.4064615805458}
+{'Haltestellenname': 'Gewerbepark N/F Am Flachmoor (Nürnberg)', 'VAGKennung': 'FLACHM', 'VGNKennung': 1688, 'Longitude': 11.1773347942204, 'Latitude': 49.386317425746, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gleißbühlstr. (Nürnberg)', 'VAGKennung': 'GLEISB', 'VGNKennung': 515, 'Longitude': 11.0854366542474, 'Latitude': 49.4501325247482, 'Produkte': 'Bus'}
+{'Haltestellenname': 'GNF Thomas-Dachser-Str. (Nürnberg)', 'VAGKennung': 'T-Dach', 'VGNKennung': 1686, 'Longitude': 11.1665901837787, 'Latitude': 49.3855750900808, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hansengarten (Nürnberg)', 'VAGKennung': 'HANSEN', 'VGNKennung': 1261, 'Longitude': 11.0198027879214, 'Latitude': 49.5268587801043, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heilig-Geist-Spital (Nürnberg)', 'VAGKennung': 'HL-G', 'VGNKennung': 150, 'Longitude': 11.0787839656801, 'Latitude': 49.4533526388651}
+{'Haltestellenname': 'Henfenfelder Str. Wende (Nürnberg)', 'VAGKennung': 'HENF-W', 'VGNKennung': 1472, 'Longitude': 11.1746426879119, 'Latitude': 49.4688584649247, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Holzheim Schleife (Nürnberg)', 'VAGKennung': 'HZHESC', 'VGNKennung': 1954, 'Longitude': 11.0259568428592, 'Latitude': 49.374072367741, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Insinger Str. (Nürnberg)', 'VAGKennung': 'INSING', 'VGNKennung': 1995, 'Longitude': 11.0324438567921, 'Latitude': 49.4216925596486, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kirschgartenstr. (Nürnberg)', 'VAGKennung': 'KIRGAR', 'VGNKennung': 273, 'Longitude': 11.0554016486742, 'Latitude': 49.4614632018476}
+{'Haltestellenname': 'Koppenhof Wende (Nürnberg)', 'VAGKennung': 'KOPP-W', 'VGNKennung': 1946, 'Longitude': 11.0322092187264, 'Latitude': 49.3880619455645, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kornburg Schleife (Nürnberg)', 'VAGKennung': 'KOSL', 'VGNKennung': 1860, 'Longitude': 11.1000377854231, 'Latitude': 49.3508449558416, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Leipziger Platz (Nürnberg)', 'VAGKennung': 'LEIPLA', 'VGNKennung': 1326, 'Longitude': 11.1037580486847, 'Latitude': 49.4717207007364, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mögeldorfer Hauptstr. (Nürnberg)', 'VAGKennung': 'MOEGHA', 'VGNKennung': 1438, 'Longitude': 11.1299738856633, 'Latitude': 49.4600071500602}
+{'Haltestellenname': 'Nelson-Mandela-Platz (Nürnberg)', 'VAGKennung': 'NMP', 'VGNKennung': 509}
+{'Haltestellenname': 'Pillenreuth (Nürnberg)', 'VAGKennung': 'PILLEN', 'VGNKennung': 1887, 'Longitude': 11.0751302558918, 'Latitude': 49.3806804828421, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Plärrer Ost (Nürnberg)', 'VAGKennung': 'PLAE-O', 'VGNKennung': 706, 'Longitude': 11.0679779511062, 'Latitude': 49.4471518140066, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Quellweg (Nürnberg)', 'VAGKennung': 'QUELLW', 'VGNKennung': 1262, 'Longitude': 11.0139803198368, 'Latitude': 49.5272139193687, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rathenauplatz Süd (Nürnberg)', 'VAGKennung': 'RAP-SU', 'VGNKennung': 323, 'Longitude': 11.0877890750732, 'Latitude': 49.4556539162772}
+{'Haltestellenname': 'Rosa-Luxemburg-Pl. (Nürnberg)', 'VAGKennung': 'RO-LUX', 'VGNKennung': 425, 'Longitude': 11.0851455405026, 'Latitude': 49.4516947478956, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sieboldstr. Schleife (Nürnberg)', 'VAGKennung': 'SIW', 'VGNKennung': 1399, 'Longitude': 11.1268530443502, 'Latitude': 49.4803763121485, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stadtpark Schleife (Nürnberg)', 'VAGKennung': 'STPAS', 'VGNKennung': 329, 'Longitude': 11.0957717954263, 'Latitude': 49.4640877004162}
+{'Haltestellenname': 'Trafowerk/Gelände (Nürnberg)', 'VAGKennung': 'TRA-E', 'VGNKennung': 1748, 'Longitude': 11.0792740274831, 'Latitude': 49.4227672924241, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Von-Soden-Str. (Nürnberg)', 'VAGKennung': 'VONSOD', 'VGNKennung': 1668, 'Longitude': 11.1711409019093, 'Latitude': 49.4057129789107, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldherrenstr. (Nürnberg)', 'VAGKennung': 'WALDHE', 'VGNKennung': 1405, 'Longitude': 11.1061442298719, 'Latitude': 49.5020853579202}
+{'Haltestellenname': 'Waldstromerstr. (Nürnberg)', 'VAGKennung': 'WLDSTR', 'VGNKennung': 1923, 'Longitude': 11.0371616456251, 'Latitude': 49.3827442777229, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ziegelstein Wende (Nürnberg)', 'VAGKennung': 'ZIEG-W', 'VGNKennung': 1323, 'Longitude': 11.1052470167649, 'Latitude': 49.4854172572515}
+{'Haltestellenname': 'Zweibrückener Str. (Nürnberg)', 'VAGKennung': 'ZWBRUE', 'VGNKennung': 661, 'Longitude': 11.0513792778318, 'Latitude': 49.4261474330726, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fürth Hauptbahnhof (Fürth)', 'VAGKennung': 'F-HB,FH', 'VGNKennung': 2110, 'Longitude': 10.9902092040669, 'Latitude': 49.4701197084622, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Billinganlage (Fürth)', 'VAGKennung': 'BILLIN', 'VGNKennung': 2362, 'Longitude': 10.9777428797136, 'Latitude': 49.4804223917171, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Jakobinenstr. (Fürth)', 'VAGKennung': 'JA,JAKO', 'VGNKennung': 2171, 'Longitude': 11.0013240291143, 'Latitude': 49.4683639599567, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Rathaus (Fürth)', 'VAGKennung': 'RATHAU,RF', 'VGNKennung': 2164, 'Longitude': 10.988577857152, 'Latitude': 49.4776493488425, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Hansastr. (Fürth)', 'VAGKennung': 'HANSAS', 'VGNKennung': 2383, 'Longitude': 10.9563011240733, 'Latitude': 49.4847985975514, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hans-Böckler-Str. (Fürth)', 'VAGKennung': 'H-BOEC', 'VGNKennung': 1299, 'Longitude': 11.0206170455028, 'Latitude': 49.4722514319766, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fürther Freiheit (Fürth)', 'VAGKennung': 'FREIHE', 'VGNKennung': 2152, 'Longitude': 10.9919939460416, 'Latitude': 49.471897617666, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kaiserstr. (Fürth)', 'VAGKennung': 'KAISER', 'VGNKennung': 2261, 'Longitude': 10.9868433390515, 'Latitude': 49.4620608239563, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kurgartenstr. (Fürth)', 'VAGKennung': 'KURGAR', 'VGNKennung': 2168, 'Longitude': 11.0133192150699, 'Latitude': 49.4680712862699, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hardhöhe (Fürth)', 'VAGKennung': 'HF,HRDHHF', 'VGNKennung': 2390, 'Longitude': 10.957181021673, 'Latitude': 49.4804096746872, 'Produkte': 'Bus,UBahn'}
+{'Haltestellenname': 'Karl-Bröger-Str. (Poppenreuth/FÜ)', 'VAGKennung': 'KARL-B', 'VGNKennung': 2454, 'Longitude': 11.0135881164974, 'Latitude': 49.4773528313274, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kulturforum (Fürth)', 'VAGKennung': 'F-KULT', 'VGNKennung': 2131, 'Longitude': 10.980816374796, 'Latitude': 49.4806113622163, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Libellenweg (Burgfarrnbach)', 'VAGKennung': 'LIBELL', 'VGNKennung': 2659, 'Longitude': 10.9209442580425, 'Latitude': 49.4890958085894, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Magazinstr. (Fürth)', 'VAGKennung': 'MAGAZI', 'VGNKennung': 2278, 'Longitude': 10.9976232369792, 'Latitude': 49.4570295737448}
+{'Haltestellenname': 'Pillauer Str. (Fürth)', 'VAGKennung': 'PILLAU', 'VGNKennung': 2359, 'Longitude': 10.9648006003542, 'Latitude': 49.4776997372316, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ritterstr. (Fürth)', 'VAGKennung': 'RITTER', 'VGNKennung': 2255, 'Longitude': 10.9996611393759, 'Latitude': 49.4660117897303}
+{'Haltestellenname': 'Simonstr. (Fürth)', 'VAGKennung': 'SIMONS', 'VGNKennung': 2253, 'Longitude': 10.9911109002918, 'Latitude': 49.4645078648194}
+{'Haltestellenname': 'Sperlingstr. (Burgfarrnbach)', 'VAGKennung': 'SPERLI', 'VGNKennung': 2655, 'Longitude': 10.9340323843718, 'Latitude': 49.4921214291346, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stresemannplatz (Fürth)', 'VAGKennung': 'STRESP', 'VGNKennung': 2254, 'Longitude': 10.9955648074557, 'Latitude': 49.4652839382158}
+{'Haltestellenname': 'Geißäckerstr. (Burgfarrnbach)', 'VAGKennung': 'GEISSA', 'VGNKennung': 2657, 'Longitude': 10.9303672729395, 'Latitude': 49.4873850233504, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hard-/Soldnerstr. (Fürth)', 'VAGKennung': 'HARDSO', 'VGNKennung': 2386, 'Longitude': 10.9594429085866, 'Latitude': 49.4778674577707, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Klinikum (Fürth)', 'VAGKennung': 'KF', 'VGNKennung': 2180, 'Longitude': 10.9687974186812, 'Latitude': 49.4825369176707, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Klinikum Ost (Fürth)', 'VAGKennung': 'KF-OST', 'VGNKennung': 2181, 'Longitude': 10.9696430644754, 'Latitude': 49.482355631759, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Klinikum West (Fürth)', 'VAGKennung': 'KF-WES', 'VGNKennung': 2182, 'Longitude': 10.9684868617211, 'Latitude': 49.4822104535422, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Külsheimstr. (Burgfarrnbach)', 'VAGKennung': 'KÜLSHE', 'VGNKennung': 2615, 'Longitude': 10.9165358006758, 'Latitude': 49.4893423280628, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lübecker Str. (Unterfarrnbach)', 'VAGKennung': 'LUEBEC', 'VGNKennung': 2379, 'Longitude': 10.9577002835429, 'Latitude': 49.4884527820147, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maxstr. (Fürth)', 'VAGKennung': 'MAXSTR', 'VGNKennung': 2155, 'Longitude': 10.9877989106565, 'Latitude': 49.4719239213416, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Riemenschneiderstr. (Fürth)', 'VAGKennung': 'RIEMEN', 'VGNKennung': 2372, 'Longitude': 10.9747193362429, 'Latitude': 49.4910595719134, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stadttheater (Fürth)', 'VAGKennung': 'STADTT', 'VGNKennung': 2165, 'Longitude': 10.9919718626054, 'Latitude': 49.4749905117422, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stiftungsstr. (Fürth)', 'VAGKennung': 'STIFTS', 'VGNKennung': 2360, 'Longitude': 10.9702391894761, 'Latitude': 49.4782787860867, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Süd (Weikershof)', 'VAGKennung': 'WEIK-S', 'VGNKennung': 2269, 'Longitude': 10.9923810102365, 'Latitude': 49.4409160876422, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Kavierlein (Fürth)', 'VAGKennung': 'AMKAVI', 'VGNKennung': 2457, 'Longitude': 11.0006436639, 'Latitude': 49.4794266520072, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Amalienstr. (Fürth)', 'VAGKennung': 'AMALIE', 'VGNKennung': 2250, 'Longitude': 10.9865014490204, 'Latitude': 49.4686036733236, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Benno-Strauß-Str. (Fürth)', 'VAGKennung': 'F-BENN', 'VGNKennung': 2270, 'Longitude': 10.9900652318207, 'Latitude': 49.4489343536942, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Feldstr. (Fürth)', 'VAGKennung': 'FELDST', 'VGNKennung': 2373, 'Longitude': 10.9747556697533, 'Latitude': 49.4899809124864, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Finkenstr. (Fürth)', 'VAGKennung': 'FINK-F', 'VGNKennung': 2179, 'Longitude': 11.0052427344061, 'Latitude': 49.4676604249888, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Flößaustr. (Fürth)', 'VAGKennung': 'FLOES', 'VGNKennung': 2262, 'Longitude': 10.9876871958776, 'Latitude': 49.459937215679, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fraunhofer Institut (Atzenhof)', 'VAGKennung': 'FRAUNH', 'VGNKennung': 2645, 'Longitude': 10.966507011006, 'Latitude': 49.5008681554505}
+{'Haltestellenname': 'Grüner Markt (Fürth)', 'VAGKennung': 'GRUENE', 'VGNKennung': 2163, 'Longitude': 10.9858169990864, 'Latitude': 49.4797022157747, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hafenstr. (Unterfarrnbach)', 'VAGKennung': 'HAFENS', 'VGNKennung': 2382, 'Longitude': 10.9452621016239, 'Latitude': 49.4911274054783, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hans-Bornkessel-Str. (Fürth)', 'VAGKennung': 'F-BORN', 'VGNKennung': 2249, 'Longitude': 11.0055194177156, 'Latitude': 49.4594445369481}
+{'Haltestellenname': 'Heidestr. (Unterfarrnbach)', 'VAGKennung': 'UNTFAH', 'VGNKennung': 2380, 'Longitude': 10.9547901656272, 'Latitude': 49.4915915379218, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heimgartenstr. (Fürth)', 'VAGKennung': 'HEIMGA', 'VGNKennung': 2363, 'Longitude': 10.9791152227242, 'Latitude': 49.4867645431576, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heuweg (Fürth)', 'VAGKennung': 'F-HEUW', 'VGNKennung': 2364, 'Longitude': 10.9759616303531, 'Latitude': 49.4937050887138, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Holzstr. (Fürth)', 'VAGKennung': 'HOLZST', 'VGNKennung': 2260, 'Longitude': 10.9858598687111, 'Latitude': 49.4649294997155, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Jakob-Henle-Str./Klinikum (Fürth)', 'VAGKennung': 'HENEL', 'VGNKennung': 2375, 'Longitude': 10.9714244814425, 'Latitude': 49.4842776902195, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Leibnizstr. (Fürth)', 'VAGKennung': 'LEIBNI', 'VGNKennung': 2384, 'Longitude': 10.9555942142066, 'Latitude': 49.4823465202441, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lucas-Cranach-Str. (Fürth)', 'VAGKennung': 'LUCAS-', 'VGNKennung': 2370, 'Longitude': 10.974654739118, 'Latitude': 49.4928303268251, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ludwigbrücke (Fürth)', 'VAGKennung': 'LUDW-B', 'VGNKennung': 2447, 'Longitude': 10.9914520078346, 'Latitude': 49.4801471150058, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ludwigstr. (Fürth)', 'VAGKennung': 'LUDW-S', 'VGNKennung': 2265, 'Longitude': 10.9911399553127, 'Latitude': 49.4597336062209}
+{'Haltestellenname': 'Luisenstr. (Fürth)', 'VAGKennung': 'LUIS-F', 'VGNKennung': 2177, 'Longitude': 10.9967076196252, 'Latitude': 49.4701223131227, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mathildenstr. (Fürth)', 'VAGKennung': 'MATHIL', 'VGNKennung': 2157, 'Longitude': 10.9866614236322, 'Latitude': 49.4742247850522, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maxbrücke (Fürth)', 'VAGKennung': 'MAXBRU', 'VGNKennung': 2162, 'Longitude': 10.9834134659116, 'Latitude': 49.4798159886989, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Merkurstr. (Fürth)', 'VAGKennung': 'MERKUR', 'VGNKennung': 2244, 'Longitude': 10.9999843945026, 'Latitude': 49.4582638739794}
+{'Haltestellenname': 'Ost (Burgfarrnbach)', 'VAGKennung': 'BURFAO', 'VGNKennung': 2611, 'Longitude': 10.9405711803233, 'Latitude': 49.4923073838992, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Otto-Lilienthal-Schule (Atzenhof)', 'VAGKennung': 'O-LI-S', 'VGNKennung': 2644, 'Longitude': 10.9632954834784, 'Latitude': 49.5038875365743}
+{'Haltestellenname': 'Poppenreuther Str. (Fürth)', 'VAGKennung': 'POPP-S', 'VGNKennung': 2458, 'Longitude': 10.9969132625423, 'Latitude': 49.4803204871317, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Regelsbacher Str. (Burgfarrnbach)', 'VAGKennung': 'REGELS', 'VGNKennung': 2658, 'Longitude': 10.9263503439686, 'Latitude': 49.4880401556964, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Robert-Koch-Str. (Fürth)', 'VAGKennung': 'RO-KO-', 'VGNKennung': 2374, 'Longitude': 10.9733811021373, 'Latitude': 49.4864080803902, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Saarburger Str. (Fürth)', 'VAGKennung': 'SAARBU', 'VGNKennung': 2266, 'Longitude': 10.988852573567, 'Latitude': 49.4549211306005, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schilfweg (Fürth)', 'VAGKennung': 'SCHILF', 'VGNKennung': 2455, 'Longitude': 11.0083627544686, 'Latitude': 49.475761608584, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schule (Unterfarrnbach)', 'VAGKennung': 'UNTFAS', 'VGNKennung': 2381, 'Longitude': 10.9495608696035, 'Latitude': 49.4895570409399, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stadthalle (Fürth)', 'VAGKennung': 'SF', 'VGNKennung': 2130, 'Longitude': 10.9814165720037, 'Latitude': 49.4802839629026, 'Produkte': 'UBahn'}
+{'Haltestellenname': 'Uferstadt (Fürth)', 'VAGKennung': 'UFERST', 'VGNKennung': 2169, 'Longitude': 11.0108256124029, 'Latitude': 49.4692638428475}
+{'Haltestellenname': 'Weigmannstr. (Poppenreuth/FÜ)', 'VAGKennung': 'WEIGMA', 'VGNKennung': 2449, 'Longitude': 11.0167279284799, 'Latitude': 49.4749158905112, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Weikershof (Weikershof)', 'VAGKennung': 'WEIKER', 'VGNKennung': 2267, 'Longitude': 10.9907532776277, 'Latitude': 49.4456494455422, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wickenstr. (Burgfarrnbach)', 'VAGKennung': 'WICKEN', 'VGNKennung': 2656, 'Longitude': 10.9321602540183, 'Latitude': 49.4899821601819, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wiesenstr. (Fürth)', 'VAGKennung': 'WIESEN', 'VGNKennung': 2456, 'Longitude': 11.0042687150249, 'Latitude': 49.4775966719187, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Eigenes Heim (Fürth)', 'VAGKennung': 'EIG-HE', 'VGNKennung': 2371, 'Longitude': 10.9710155668755, 'Latitude': 49.4919348261461, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gabelsbergerstr. (Fürth)', 'VAGKennung': 'GABE-F', 'VGNKennung': 2175, 'Longitude': 10.9936932065665, 'Latitude': 49.4697724296812, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hardhöhe Wende (Fürth)', 'VAGKennung': 'HARD-W', 'VGNKennung': 2394, 'Longitude': 10.9556089083224, 'Latitude': 49.4810069143559, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hirschenstr. (Fürth)', 'VAGKennung': 'F-HIRS', 'VGNKennung': 2156, 'Longitude': 10.9849935194208, 'Latitude': 49.47280748079, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kirchenstr. (Fürth)', 'VAGKennung': 'KIRC-F', 'VGNKennung': 2176, 'Longitude': 10.9953117860069, 'Latitude': 49.471584807811, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Maxstr. Süd (Fürth)', 'VAGKennung': 'MAXS-S', 'VGNKennung': 2154, 'Longitude': 10.9882186009503, 'Latitude': 49.470974490792, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Taubenweg (Fürth)', 'VAGKennung': 'TAUBEN', 'VGNKennung': 2369, 'Longitude': 10.973453750159, 'Latitude': 49.4934940379461, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Theaterstr. (Fürth)', 'VAGKennung': 'THEATE', 'VGNKennung': 2158, 'Longitude': 10.9846575395925, 'Latitude': 49.4750434235433, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Uferstadt Parkplatz (Fürth)', 'VAGKennung': 'UFRSTP', 'VGNKennung': 2170, 'Longitude': 11.0132844741028, 'Latitude': 49.4691140072509}
+{'Haltestellenname': 'Hugenottenplatz (Erlangen)', 'VAGKennung': 'HUGE', 'VGNKennung': 3171, 'Longitude': 11.0041076443851, 'Latitude': 49.5963450934629, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Arcaden (Erlangen)', 'VAGKennung': 'ARCADE', 'VGNKennung': 3151, 'Longitude': 11.0037785448629, 'Latitude': 49.5941663566513, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Neuer Markt (Erlangen)', 'VAGKennung': 'NEUMA', 'VGNKennung': 3152, 'Longitude': 11.0060403212106, 'Latitude': 49.5910927800825, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Technische Fakultät (Erlangen)', 'VAGKennung': 'TECH-F', 'VGNKennung': 3366, 'Longitude': 11.0284965345902, 'Latitude': 49.5760611022283, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Werner-von-Siemens-Str. (Erlangen)', 'VAGKennung': 'W-V-SI', 'VGNKennung': 3480, 'Longitude': 11.0069924904096, 'Latitude': 49.5884754796946, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Busbahnhof (Erlangen)', 'VAGKennung': 'EBA', 'VGNKennung': 3172, 'Longitude': 11.0001661882826, 'Latitude': 49.596302120946}
+{'Haltestellenname': 'Stintzingstr. (Erlangen)', 'VAGKennung': 'STINTZ', 'VGNKennung': 3475, 'Longitude': 11.0112024246548, 'Latitude': 49.5813633976513, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gebbertstr. (Erlangen)', 'VAGKennung': 'GEBB', 'VGNKennung': 3474, 'Longitude': 11.015539918611, 'Latitude': 49.5774711508927, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Görlitzer Str. (Erlangen)', 'VAGKennung': 'GOERLI', 'VGNKennung': 3362, 'Longitude': 11.0180348562182, 'Latitude': 49.5778609932055}
+{'Haltestellenname': 'Röthelheimbad (Erlangen)', 'VAGKennung': 'ROET-B', 'VGNKennung': 3359, 'Longitude': 11.0174586271071, 'Latitude': 49.5817673435953, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Skulpturenpark (Tennenlohe/ER)', 'VAGKennung': 'SKLPTP', 'VGNKennung': 3560, 'Longitude': 11.030897633509, 'Latitude': 49.5525597923137, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stubenlohstr. (Erlangen)', 'VAGKennung': 'STUBEN', 'VGNKennung': 3156, 'Longitude': 11.0150487034227, 'Latitude': 49.5943167625706, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Theodor-Heuss-Anlage (Erlangen)', 'VAGKennung': 'THEOHE', 'VGNKennung': 3370, 'Longitude': 11.0205636028383, 'Latitude': 49.5779453614943}
+{'Haltestellenname': 'Vogelherd (Tennenlohe/ER)', 'VAGKennung': 'VOGHER', 'VGNKennung': 3557, 'Longitude': 11.022521580161, 'Latitude': 49.5567602518739}
+{'Haltestellenname': 'Erlangen Hauptbahnhof (Erlangen)', 'VAGKennung': 'BFPL', 'VGNKennung': 3110, 'Longitude': 11.0017765594459, 'Latitude': 49.5960193066965, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Haselhofstr. (Tennenlohe/ER)', 'VAGKennung': 'HASELH,SAIDEL', 'VGNKennung': 3556, 'Longitude': 11.0178764793315, 'Latitude': 49.5533671295591}
+{'Haltestellenname': 'Sebaldussiedlung (Erlangen)', 'VAGKennung': 'SEBALS', 'VGNKennung': 3367, 'Longitude': 11.0266083730527, 'Latitude': 49.579228177185}
+{'Haltestellenname': 'Doris-Ruppenstein-Str. (Erlangen)', 'VAGKennung': 'RUPPEN', 'VGNKennung': 3378, 'Longitude': 11.0254529305163, 'Latitude': 49.5921120442923, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Erlangen Süd (Erlangen)', 'VAGKennung': 'E-SUED', 'VGNKennung': 3473, 'Longitude': 11.0229973376914, 'Latitude': 49.572400278878, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gleiwitzer Str. (Erlangen)', 'VAGKennung': 'GLEIWI', 'VGNKennung': 3361, 'Longitude': 11.0169148547693, 'Latitude': 49.5792361541822, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kurt-Schumacher-Str. (Erlangen)', 'VAGKennung': 'KSCHER', 'VGNKennung': 3343, 'Longitude': 11.0351093077862, 'Latitude': 49.5899091509795, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Langemarckplatz (Erlangen)', 'VAGKennung': 'LANGEM', 'VGNKennung': 3153, 'Longitude': 11.0105853200553, 'Latitude': 49.5940988663078, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Marie-Curie-Str. (Erlangen)', 'VAGKennung': 'M-CURI', 'VGNKennung': 3384, 'Longitude': 11.03372248932, 'Latitude': 49.5914980387, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nikolaus-Fiebiger-Str. (Erlangen)', 'VAGKennung': 'NIFIER', 'VGNKennung': 3345, 'Longitude': 11.0313853231004, 'Latitude': 49.5789086025274, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Obere Karlstr. (Erlangen)', 'VAGKennung': 'O-KARL', 'VGNKennung': 3160, 'Longitude': 11.0078221693477, 'Latitude': 49.596664718081}
+{'Haltestellenname': 'Ohmplatz (Erlangen)', 'VAGKennung': 'OHMPLA', 'VGNKennung': 3479, 'Longitude': 11.008423636579, 'Latitude': 49.584738355956, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Röthelheimpark-Zentrum (Erlangen)', 'VAGKennung': 'RÖ-P-Z', 'VGNKennung': 3381, 'Longitude': 11.0287911307004, 'Latitude': 49.5918703643594, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schellingstr./MVC (Erlangen)', 'VAGKennung': 'SCHELL', 'VGNKennung': 3353, 'Longitude': 11.019702909786, 'Latitude': 49.5939876314636, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Siemens-Stadion (Erlangen)', 'VAGKennung': 'SI-STA', 'VGNKennung': 3360, 'Longitude': 11.0131421174318, 'Latitude': 49.5818654872114, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Staudtstr. (Erlangen)', 'VAGKennung': 'STDTER', 'VGNKennung': 3344, 'Longitude': 11.0324649758828, 'Latitude': 49.5816510046747, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stettiner Str. (Erlangen)', 'VAGKennung': 'STETTI', 'VGNKennung': 3365, 'Longitude': 11.0243127824984, 'Latitude': 49.5736881508773}
+{'Haltestellenname': 'Tennenlohe Kirche (Tennenlohe/ER)', 'VAGKennung': 'TENN', 'VGNKennung': 3561, 'Longitude': 11.0303333079539, 'Latitude': 49.5496508434749, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Walderlebniszentrum (Tennenlohe/ER)', 'VAGKennung': 'WALDIN', 'VGNKennung': 3559, 'Longitude': 11.0317090772188, 'Latitude': 49.5541580618933, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wetterkreuz (Tennenlohe/ER)', 'VAGKennung': 'WETTER', 'VGNKennung': 3562, 'Longitude': 11.0303822552136, 'Latitude': 49.5450836211334, 'Produkte': 'Bus'}
+{'Haltestellenname': 'An der Steige (Ammerndorf)', 'VAGKennung': 'AMANST', 'VGNKennung': 5182, 'Longitude': 10.8568497750177, 'Latitude': 49.4212947337108, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hauptstr. (Ammerndorf)', 'VAGKennung': 'AMHAUP', 'VGNKennung': 5183, 'Longitude': 10.8510604087067, 'Latitude': 49.4207158330702, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Blumenstr. (Großhabersdorf)', 'VAGKennung': 'BLUMEN', 'VGNKennung': 5215, 'Longitude': 10.7931813150254, 'Latitude': 49.404516581555, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schlehenweg (Fernabrünst)', 'VAGKennung': 'FERSCH', 'VGNKennung': 5223, 'Longitude': 10.8301421757759, 'Latitude': 49.3932522193274, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sportplatz (Großhabersdorf)', 'VAGKennung': 'GHDSPO', 'VGNKennung': 5220, 'Longitude': 10.7973798824784, 'Latitude': 49.3990394112741, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Vincenzenbronn (Vincenzenbronn)', 'VAGKennung': 'VINCBR', 'VGNKennung': 5235, 'Longitude': 10.8206926184198, 'Latitude': 49.4133605916145, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Höhenweg (Burgthann)', 'VAGKennung': 'HOEWEG', 'VGNKennung': 7352, 'Longitude': 11.3190526063809, 'Latitude': 49.3483054827842, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rathaus (Reichenschwand)', 'VAGKennung': 'REIRAT', 'VGNKennung': 7672, 'Longitude': 11.3710436767787, 'Latitude': 49.5136743780032, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Abzw. Au (b. Simmelsdorf) (Au/LAU_Simmelsdorf)', 'VAGKennung': 'ABZAU', 'VGNKennung': 7908, 'Longitude': 11.335930915814, 'Latitude': 49.5867661766247, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Abzw. Hedersdorf (Hedersdorf)', 'VAGKennung': 'ABZHED', 'VGNKennung': 7803, 'Longitude': 11.3381804963027, 'Latitude': 49.5697316571705, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Abzw. Heuchling (b. Lauf) (Heuchling/LAU_Lauf)', 'VAGKennung': 'LAUHEN', 'VGNKennung': 6998, 'Longitude': 11.2953808219838, 'Latitude': 49.5166999751962, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Abzw. Wetzendorf (Wetzendorf/LAU)', 'VAGKennung': 'LAUWET', 'VGNKennung': 7011, 'Longitude': 11.2583153750867, 'Latitude': 49.5020281449089, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Albertistr. (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUALB', 'VGNKennung': 7013, 'Longitude': 11.2744814991016, 'Latitude': 49.5067432380892, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Alter Friedhof (Feucht)', 'VAGKennung': 'FE-FRI', 'VGNKennung': 7213, 'Longitude': 11.2128002167086, 'Latitude': 49.3726183984002, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Tucherschloss (Simmelsdorf)', 'VAGKennung': 'SIMTUC', 'VGNKennung': 7901, 'Longitude': 11.3377951985482, 'Latitude': 49.5961636988197, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Winkelsteig (Wetzendorf/LAU)', 'VAGKennung': 'WETZEN', 'VGNKennung': 7095, 'Longitude': 11.261726713859, 'Latitude': 49.4973564596126, 'Produkte': 'Bus'}
+{'Haltestellenname': 'AWO-Heim (Mimberg)', 'VAGKennung': 'MI-AWO', 'VGNKennung': 7363, 'Longitude': 11.2839394494795, 'Latitude': 49.3523732979762, 'Produkte': 'Bus'}
+{'Haltestellenname': 'B14 Ost (Behringersdorf)', 'VAGKennung': 'BDF14O', 'VGNKennung': 7823, 'Longitude': 11.2016619040693, 'Latitude': 49.4812674945372, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof (Schnaittach)', 'VAGKennung': 'SCHNAB', 'VGNKennung': 7800, 'Longitude': 11.3445412063797, 'Latitude': 49.5572520117677, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖTBHF', 'VGNKennung': 7700, 'Longitude': 11.2305503701818, 'Latitude': 49.4792064214453, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof Park&Ride-Platz (Feucht)', 'VAGKennung': 'FE-BF', 'VGNKennung': 7201, 'Longitude': 11.2034592855019, 'Latitude': 49.3831555043691, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brennerstr. (Gsteinach)', 'VAGKennung': 'GSTBRE', 'VGNKennung': 7877, 'Longitude': 11.2289239308064, 'Latitude': 49.3576931032319, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dorfplatz (Mimberg)', 'VAGKennung': 'MI-DOR', 'VGNKennung': 7362, 'Longitude': 11.2776331235027, 'Latitude': 49.3515967467496, 'Produkte': 'Bus'}
+{'Haltestellenname': 'EWS-Markt (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUEWS', 'VGNKennung': 7015, 'Longitude': 11.2898149213272, 'Latitude': 49.5157757988757, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Faunberg (Heuchling/LAU_Lauf)', 'VAGKennung': 'LAUFAB', 'VGNKennung': 6996, 'Longitude': 11.3087476084705, 'Latitude': 49.5177786506972}
+{'Haltestellenname': 'Feuerwehrhaus (Ludersheim)', 'VAGKennung': 'LU-FEU', 'VGNKennung': 7249, 'Longitude': 11.3212067912113, 'Latitude': 49.391783413802, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Feuerwehrhaus (Neunkirchen a. Sand)', 'VAGKennung': 'NEUN-F', 'VGNKennung': 7573, 'Longitude': 11.3203827920345, 'Latitude': 49.5262544843776, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Feuerwehrhaus (Altenthann/LAU)', 'VAGKennung': 'ATF', 'VGNKennung': 7872, 'Longitude': 11.3047326334531, 'Latitude': 49.3663472924484}
+{'Haltestellenname': 'Friedhof (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUFRI', 'VGNKennung': 7054, 'Longitude': 11.2777622745983, 'Latitude': 49.5033560343109, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fröschau (b. Schwarzenbruck) (Fröschau/LAU)', 'VAGKennung': 'FRÖ', 'VGNKennung': 7875, 'Longitude': 11.2745329661791, 'Latitude': 49.3630506192746, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Goethestr. (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖTGOE', 'VGNKennung': 7712, 'Longitude': 11.2485806137167, 'Latitude': 49.4886041002924, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gsteinacher Str. (Feucht)', 'VAGKennung': 'FE-GST', 'VGNKennung': 7209, 'Longitude': 11.2063168288779, 'Latitude': 49.364787333281, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heinrich-Diehl-Str. (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖHDS', 'VGNKennung': 7709, 'Longitude': 11.2201092904947, 'Latitude': 49.4771403954532, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Holzgartenstr. (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUHOL', 'VGNKennung': 7038, 'Longitude': 11.2800789699454, 'Latitude': 49.507308697312, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Innsbrucker Str. (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUINN', 'VGNKennung': 7035, 'Longitude': 11.2755091275275, 'Latitude': 49.5016695486851, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kath. Kirche (Schwarzenbruck)', 'VAGKennung': 'S-KIR', 'VGNKennung': 7861, 'Longitude': 11.2457654922433, 'Latitude': 49.3581818689436, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kriegerdenkmal (Altenthann/LAU)', 'VAGKennung': 'ATK', 'VGNKennung': 7873, 'Longitude': 11.3056635135945, 'Latitude': 49.3686817068588}
+{'Haltestellenname': 'Lindelburg (Oberlindelburg)', 'VAGKennung': 'O-LIND', 'VGNKennung': 7881, 'Longitude': 11.2844083193443, 'Latitude': 49.3314347043977, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Lohweg (Hersbruck)', 'VAGKennung': 'HERLOH', 'VGNKennung': 7154, 'Longitude': 11.4259544194846, 'Latitude': 49.5096799894652, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mitte (Oberferrieden)', 'VAGKennung': 'OB-MIT', 'VGNKennung': 7369, 'Longitude': 11.3277554050855, 'Latitude': 49.3267495610885, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mitte (Rückersdorf(Lkr.LAU))', 'VAGKennung': 'RÜCKMI', 'VGNKennung': 7751, 'Longitude': 11.2443198918948, 'Latitude': 49.4946095797884, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Moorweg (Schwarzenbruck)', 'VAGKennung': 'S-MOOR', 'VGNKennung': 7864, 'Longitude': 11.234149752099, 'Latitude': 49.3571343982243, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mühlstr. (Hersbruck)', 'VAGKennung': 'HERMÜH', 'VGNKennung': 7129, 'Longitude': 11.4328247674065, 'Latitude': 49.5078167044197, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nürnberger Str. (Altensittenbach)', 'VAGKennung': 'HERNÜR', 'VGNKennung': 7151, 'Longitude': 11.415376792297, 'Latitude': 49.5085750356083, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nürnberger Str. (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUNÜS', 'VGNKennung': 7005, 'Longitude': 11.2730746034344, 'Latitude': 49.5094408100987, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nürnberger Str. (Feucht)', 'VAGKennung': 'FE-NÜR', 'VGNKennung': 7203, 'Longitude': 11.2117618607556, 'Latitude': 49.3798585492356, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ort (Rollhofen)', 'VAGKennung': 'ROLLHO', 'VGNKennung': 7581, 'Longitude': 11.3422274620361, 'Latitude': 49.5432574289681, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ort (Speikern)', 'VAGKennung': 'SPEIKE', 'VGNKennung': 7589, 'Longitude': 11.3432463598219, 'Latitude': 49.5290929111848, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ortsmitte (Feucht)', 'VAGKennung': 'FEO', 'VGNKennung': 7202, 'Longitude': 11.2120342233759, 'Latitude': 49.376605449385, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ost (Oberlindelburg)', 'VAGKennung': 'O-OST', 'VGNKennung': 7882, 'Longitude': 11.2905589233921, 'Latitude': 49.33042959199, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Pfeifferhütte (Pfeifferhütte)', 'VAGKennung': 'PFEIFF', 'VGNKennung': 7884, 'Longitude': 11.2925900726555, 'Latitude': 49.3375004762241, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Plärrer (Schwarzenbruck)', 'VAGKennung': 'S-PLAE', 'VGNKennung': 7863, 'Longitude': 11.2416038794697, 'Latitude': 49.3557808530134, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Post (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖPOST', 'VGNKennung': 7703, 'Longitude': 11.2437182563609, 'Latitude': 49.4843824124519, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rathaus (Winkelhaid (Lkr.LAU))', 'VAGKennung': 'WI-RAT', 'VGNKennung': 7971, 'Longitude': 11.3022436412092, 'Latitude': 49.3875344107408, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rathaus (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖTRAT', 'VGNKennung': 7705, 'Longitude': 11.2361383463325, 'Latitude': 49.4819229041053, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rathaus (Ochenbruck)', 'VAGKennung': 'O-RATH', 'VGNKennung': 7867, 'Longitude': 11.2561451584576, 'Latitude': 49.3581592137474, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Saarstraße (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUSAS', 'VGNKennung': 7006, 'Longitude': 11.2795107749207, 'Latitude': 49.5121515084243, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sandstr. (Neunkirchen a. Sand)', 'VAGKennung': 'NEUN-S', 'VGNKennung': 7572, 'Longitude': 11.3156030640853, 'Latitude': 49.5233221086175, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Scharfes Eck (Hersbruck)', 'VAGKennung': 'HERSCH', 'VGNKennung': 7137, 'Longitude': 11.4327215496052, 'Latitude': 49.5095784989087, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schlachthofplatz (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUSHF', 'VGNKennung': 7042, 'Longitude': 11.2704083211454, 'Latitude': 49.5067445962516, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schule (Burgthann)', 'VAGKennung': 'BT-SCH', 'VGNKennung': 7359, 'Longitude': 11.309952224487, 'Latitude': 49.3514794990218, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schule (Penzenhofen)', 'VAGKennung': 'PE-KIR', 'VGNKennung': 7977, 'Longitude': 11.302302312653, 'Latitude': 49.3824185702082, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sparkasse (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖTSPK', 'VGNKennung': 7702, 'Longitude': 11.2405579672315, 'Latitude': 49.4834805476509, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stühleinshöhstr. (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUSTÜ', 'VGNKennung': 7021, 'Longitude': 11.2791672923854, 'Latitude': 49.5045156939204, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Tankstelle Hammer (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖTANK', 'VGNKennung': 7704, 'Longitude': 11.2459031404264, 'Latitude': 49.4858982436326, 'Produkte': 'Bus'}
+{'Haltestellenname': 'TSV Sportgelände (Burgthann)', 'VAGKennung': 'BT-TSV', 'VGNKennung': 7357, 'Longitude': 11.2974076417843, 'Latitude': 49.3509183822223, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldspitze (Altdorf)', 'VAGKennung': 'AL-WAL', 'VGNKennung': 7307, 'Longitude': 11.3309686590887, 'Latitude': 49.3951671825557}
+{'Haltestellenname': 'West (Rückersdorf(Lkr.LAU))', 'VAGKennung': 'RÜCKWE', 'VGNKennung': 7754, 'Longitude': 11.2386644960752, 'Latitude': 49.4925584222235, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wichernhaus (Rummelsberg)', 'VAGKennung': 'RUW', 'VGNKennung': 7887, 'Longitude': 11.2626112535177, 'Latitude': 49.3620940080376}
+{'Haltestellenname': 'Zeidlersiedlung (Feucht)', 'VAGKennung': 'FE-ZEI', 'VGNKennung': 7219, 'Longitude': 11.2070700618268, 'Latitude': 49.3693152831634, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ziegelhüttenweg (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUZIG', 'VGNKennung': 6999, 'Longitude': 11.2850147211613, 'Latitude': 49.5144424862401, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Abzw. Pfeifferhütte (Pfeifferhütte)', 'VAGKennung': 'ABZPFE', 'VGNKennung': 7883, 'Longitude': 11.3005248922523, 'Latitude': 49.3387986052861}
+{'Haltestellenname': 'Altdorfer Kirchweg (Röthenbach b.Altdorf)', 'VAGKennung': 'AL-RÖT', 'VGNKennung': 7262, 'Longitude': 11.339398443102, 'Latitude': 49.4003857817138, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Altdorfer Str. (Feucht)', 'VAGKennung': 'FE-ALT', 'VGNKennung': 7215, 'Longitude': 11.2195033598636, 'Latitude': 49.3788770416707, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Altdorfer Str. (Schwarzenbach/LAU)', 'VAGKennung': 'SB-ALT', 'VGNKennung': 7375, 'Longitude': 11.3443270793814, 'Latitude': 49.3530463216252, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Alte Schulstr. (Penzenhofen)', 'VAGKennung': 'PE-ASS', 'VGNKennung': 7978, 'Longitude': 11.3048992250053, 'Latitude': 49.3808966568259, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Kindergarten (Schwarzenbach/LAU)', 'VAGKennung': 'SB-KIG', 'VGNKennung': 7376, 'Longitude': 11.3447760110754, 'Latitude': 49.3492993722074, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Reichswald (Feucht)', 'VAGKennung': 'FE-ARW', 'VGNKennung': 7206, 'Longitude': 11.2108378550939, 'Latitude': 49.381659554791, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof (Altdorf)', 'VAGKennung': 'AL-BHF', 'VGNKennung': 7300, 'Longitude': 11.3537056011265, 'Latitude': 49.3894160565728, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof (Winkelhaid (Lkr.LAU))', 'VAGKennung': 'WINK-B', 'VGNKennung': 7970, 'Longitude': 11.3005286119595, 'Latitude': 49.3928830093396}
+{'Haltestellenname': 'Bahnhof (Burgthann)', 'VAGKennung': 'BT-BHF', 'VGNKennung': 7350, 'Longitude': 11.3095286874896, 'Latitude': 49.3424044341767}
+{'Haltestellenname': 'Bahnhof (li Pegn) (Hersbruck)', 'VAGKennung': 'HERBHF', 'VGNKennung': 7100, 'Longitude': 11.4352429785404, 'Latitude': 49.5004556390237, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bayernstr. (Altdorf)', 'VAGKennung': 'AFY', 'VGNKennung': 7277, 'Longitude': 11.3678761085353, 'Latitude': 49.3843062879267, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Feuerwehrhaus (Ungelstetten)', 'VAGKennung': 'UNGEL', 'VGNKennung': 7974, 'Longitude': 11.2978110267542, 'Latitude': 49.4105438845314}
+{'Haltestellenname': 'Gauchsmühle (Moosbach/LAU)', 'VAGKennung': 'MO-GAU', 'VGNKennung': 7225, 'Longitude': 11.2580291987324, 'Latitude': 49.3875558271466, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hagenhausen (Hagenhausen)', 'VAGKennung': 'HAGENH', 'VGNKennung': 7246, 'Longitude': 11.4023752837233, 'Latitude': 49.3810639974535, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hansgörglstr. (Altensittenbach)', 'VAGKennung': 'HERHAN', 'VGNKennung': 7158, 'Longitude': 11.4097720456036, 'Latitude': 49.5084746467454, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hauptstr. (Ezelsdorf)', 'VAGKennung': 'EZ-HAU', 'VGNKennung': 7344, 'Longitude': 11.3469187888184, 'Latitude': 49.3277855756332, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hersbrucker Str. (Speikern)', 'VAGKennung': 'SPEIKH', 'VGNKennung': 7588, 'Longitude': 11.3411122703498, 'Latitude': 49.52754326182}
+{'Haltestellenname': 'Hospiz (Rummelsberg)', 'VAGKennung': 'RUH', 'VGNKennung': 7886, 'Longitude': 11.2682302794559, 'Latitude': 49.3638021530007}
+{'Haltestellenname': 'Kirche (Moosbach/LAU)', 'VAGKennung': 'MO-KIR', 'VGNKennung': 7222, 'Longitude': 11.2601346458063, 'Latitude': 49.3931890447192, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mitte (Unterferrieden)', 'VAGKennung': 'UN-MIT', 'VGNKennung': 7379, 'Longitude': 11.3088309803713, 'Latitude': 49.325406080808, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Mühlweg (Altdorf)', 'VAGKennung': 'AL-MUE', 'VGNKennung': 7289, 'Longitude': 11.3534076524994, 'Latitude': 49.3816816665856, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Neumarkter Str. (Altdorf)', 'VAGKennung': 'AFN', 'VGNKennung': 7293, 'Longitude': 11.3651666239411, 'Latitude': 49.3840127038491, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ortsmitte (Pattenhofen)', 'VAGKennung': 'PAT-MI', 'VGNKennung': 7373, 'Longitude': 11.303187605544, 'Latitude': 49.3587670716624, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Osterhof (b. Burgthann) (Osterhof)', 'VAGKennung': 'OSTERH', 'VGNKennung': 7372, 'Longitude': 11.3486995759752, 'Latitude': 49.339835404572, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Prackenfelser Str. (Altdorf)', 'VAGKennung': 'AL-PRA', 'VGNKennung': 7294, 'Longitude': 11.3466982923427, 'Latitude': 49.3828937718334, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rascher Berg (Rasch/LAU)', 'VAGKennung': 'RA-BER', 'VGNKennung': 7259, 'Longitude': 11.3778971917981, 'Latitude': 49.3705676148073, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rathaus (Burgthann)', 'VAGKennung': 'BT-RAT', 'VGNKennung': 7355, 'Longitude': 11.3143991835454, 'Latitude': 49.3513890702692}
+{'Haltestellenname': 'Reinholdshöhe (Burgthann)', 'VAGKennung': 'BT-REI', 'VGNKennung': 7358, 'Longitude': 11.3172225293204, 'Latitude': 49.358221412486, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rollhofener Str. (Kersbach/LAU)', 'VAGKennung': 'KERSBA', 'VGNKennung': 7578, 'Longitude': 11.3551393877707, 'Latitude': 49.5406776734588, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schleife (Ottensoos)', 'VAGKennung': 'OTTENS', 'VGNKennung': 7632, 'Longitude': 11.3386186637507, 'Latitude': 49.5127203036193, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schleife (Ungelstetten)', 'VAGKennung': 'UNGELS', 'VGNKennung': 7975, 'Longitude': 11.2945420378708, 'Latitude': 49.4097956730354}
+{'Haltestellenname': 'Schleifmühle (b. Altdorf) (Schleifmühle/LAU)', 'VAGKennung': 'SCHLEM', 'VGNKennung': 7264, 'Longitude': 11.3954140591355, 'Latitude': 49.3714787841375, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Simmelsdorf-Hüttenbach Bf (Simmelsdorf)', 'VAGKennung': 'SIMHÜB', 'VGNKennung': 7900, 'Longitude': 11.3415012416504, 'Latitude': 49.598297778034, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sportplatz (Rasch/LAU)', 'VAGKennung': 'RA-SPO', 'VGNKennung': 7257, 'Longitude': 11.3778597064517, 'Latitude': 49.3691737216914, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Steinbacher Str. (Ezelsdorf)', 'VAGKennung': 'EZ-STE', 'VGNKennung': 7347, 'Longitude': 11.3390530232417, 'Latitude': 49.3265090068522, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Süd (Oberferrieden)', 'VAGKennung': 'OB-SPA', 'VGNKennung': 7386, 'Longitude': 11.3321832714179, 'Latitude': 49.3238349656623}
+{'Haltestellenname': 'Sulzbacher Str. (Röthenbach a.d.Pegn.)', 'VAGKennung': 'RÖTSUS', 'VGNKennung': 7706, 'Longitude': 11.2469922545368, 'Latitude': 49.4868764115201}
+{'Haltestellenname': 'Türkeistr. (Altdorf)', 'VAGKennung': 'AL-TÜR', 'VGNKennung': 7290, 'Longitude': 11.3572551590815, 'Latitude': 49.3876285461976, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Villacher Str. (Lauf a. d. Pegnitz)', 'VAGKennung': 'LAUVIL', 'VGNKennung': 7036, 'Longitude': 11.275400151083, 'Latitude': 49.5015699609357}
+{'Haltestellenname': 'Weinhof (Weinhof)', 'VAGKennung': 'AL-WEI', 'VGNKennung': 7271, 'Longitude': 11.3288015805421, 'Latitude': 49.3793025306342, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Werkstr. (Ludersheim)', 'VAGKennung': 'LDWRKS', 'VGNKennung': 7248, 'Longitude': 11.3280467386293, 'Latitude': 49.3972902217585, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Westendstr. (Oberferrieden)', 'VAGKennung': 'OB-WES', 'VGNKennung': 7384, 'Longitude': 11.3226690377706, 'Latitude': 49.327484153081, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wilhelm-Ulmerstr. (Hersbruck)', 'VAGKennung': 'HERULM', 'VGNKennung': 7156, 'Longitude': 11.4231145628683, 'Latitude': 49.5092882278637, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ziegelhütte (b. Altdorf) (Ziegelhütte/LAU_Altd)', 'VAGKennung': 'AL-ZIE', 'VGNKennung': 7273, 'Longitude': 11.3490567709809, 'Latitude': 49.4003596377755, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rathaus (Oberasbach (Lkr.FÜ))', 'VAGKennung': 'OBERAS', 'VGNKennung': 5664, 'Longitude': 10.9693885807142, 'Latitude': 49.4320006008454, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bayreuther Str. (Altenberg)', 'VAGKennung': 'BAYREU', 'VGNKennung': 5653, 'Longitude': 10.9797542999169, 'Latitude': 49.4320835317878, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ost (Altenberg)', 'VAGKennung': 'ALTB-O', 'VGNKennung': 5667, 'Longitude': 10.9799099322497, 'Latitude': 49.4365447359305, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Albrecht-Dürer-Platz (Oberasbach (Lkr.FÜ))', 'VAGKennung': 'A-DUER', 'VGNKennung': 5661, 'Longitude': 10.9608691587726, 'Latitude': 49.4306655301893, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gymnasium (Oberasbach (Lkr.FÜ))', 'VAGKennung': 'OA-GYM', 'VGNKennung': 5649, 'Longitude': 10.9622574417333, 'Latitude': 49.4334743871434, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Humboldtstr. (Oberasbach (Lkr.FÜ))', 'VAGKennung': 'HUM-OA', 'VGNKennung': 5670, 'Longitude': 10.9579203718541, 'Latitude': 49.4299466392091, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ost (Kreutles)', 'VAGKennung': 'KREUTO', 'VGNKennung': 5657, 'Longitude': 10.9799078509781, 'Latitude': 49.4286680781462, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Talstr. (Altenberg)', 'VAGKennung': 'TALSTR', 'VGNKennung': 5650, 'Longitude': 10.968137389771, 'Latitude': 49.437096671101, 'Produkte': 'Bus'}
+{'Haltestellenname': 'West (Kreutles)', 'VAGKennung': 'KREUTW', 'VGNKennung': 5658, 'Longitude': 10.9738123854341, 'Latitude': 49.4287759925035, 'Produkte': 'Bus'}
+{'Haltestellenname': 'West (Altenberg)', 'VAGKennung': 'ALTB-W', 'VGNKennung': 5651, 'Longitude': 10.9743550420732, 'Latitude': 49.4351468605395, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fichtelstr. (Oberasbach (Lkr.FÜ))', 'VAGKennung': 'OAFICH', 'VGNKennung': 5662, 'Longitude': 10.9527908812374, 'Latitude': 49.4287044133649, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Leipziger Pl. (Oberasbach (Lkr.FÜ))', 'VAGKennung': 'OASLEI', 'VGNKennung': 5663, 'Longitude': 10.9514139019443, 'Latitude': 49.4299237857764, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Willy-Brandt-Platz (Oberasbach (Lkr.FÜ))', 'VAGKennung': 'WBR-OA', 'VGNKennung': 5669, 'Longitude': 10.9570589460833, 'Latitude': 49.4302625707701, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Pfefferloh (Obermichelbach (FÜ))', 'VAGKennung': 'OMB-PF', 'VGNKennung': 5242, 'Longitude': 10.9073332053992, 'Latitude': 49.5288454010481}
+{'Haltestellenname': 'Rothenberg (b. Obermichelb.) (Rothenberg/FÜ-L)', 'VAGKennung': 'RTHNBG', 'VGNKennung': 5251, 'Longitude': 10.9249752074577, 'Latitude': 49.5149030305986}
+{'Haltestellenname': 'Bahnhof (Hilpoltstein)', 'VAGKennung': 'HIB', 'VGNKennung': 8250, 'Longitude': 11.1839219272738, 'Latitude': 49.1887436313545}
+{'Haltestellenname': 'Bahnhof (Roßtal)', 'VAGKennung': 'ROSBHF', 'VGNKennung': 5150, 'Longitude': 10.8984160936503, 'Latitude': 49.4005767962204}
+{'Haltestellenname': 'Frankenstr. (Roßtal)', 'VAGKennung': 'ROSFRA', 'VGNKennung': 5158, 'Longitude': 10.8789955177529, 'Latitude': 49.397890427827, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ort (Großweismannsdorf)', 'VAGKennung': 'GROSSW', 'VGNKennung': 5171, 'Longitude': 10.9360521934075, 'Latitude': 49.3810217001257, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Untere Bahnhofstr. (Roßtal)', 'VAGKennung': 'ROSUBF', 'VGNKennung': 5159, 'Longitude': 10.8870005596149, 'Latitude': 49.399082741232}
+{'Haltestellenname': 'B 14 (Oedenreuth)', 'VAGKennung': 'OEDENR', 'VGNKennung': 5178, 'Longitude': 10.9098911707615, 'Latitude': 49.3763810141345, 'Produkte': 'Bus'}
+{'Haltestellenname': 'B 14 (Buchschwabach)', 'VAGKennung': 'BCHSCB', 'VGNKennung': 5132, 'Longitude': 10.8846678833133, 'Latitude': 49.3658088966945, 'Produkte': 'Bus'}
+{'Haltestellenname': 'B 14 (Defersdorf)', 'VAGKennung': 'DEFERS', 'VGNKennung': 5137, 'Longitude': 10.9006238752677, 'Latitude': 49.3726516022679, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Buttendorf (Buttendorf)', 'VAGKennung': 'BUTNDF', 'VGNKennung': 5134, 'Longitude': 10.858382508653, 'Latitude': 49.4051338421856}
+{'Haltestellenname': 'Clarsbach (Clarsbach)', 'VAGKennung': 'CLARS', 'VGNKennung': 5135, 'Longitude': 10.8549693584474, 'Latitude': 49.3836278816113, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Clarsbacher Str. (Roßtal)', 'VAGKennung': 'ROSCLA', 'VGNKennung': 5153, 'Longitude': 10.8792395010733, 'Latitude': 49.3956448692376}
+{'Haltestellenname': 'Ort (Raitersaich)', 'VAGKennung': 'RAITRS', 'VGNKennung': 5142, 'Longitude': 10.8444327704696, 'Latitude': 49.3748280225886, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schwalbenhof (Roßtal)', 'VAGKennung': 'ROSSWA', 'VGNKennung': 5163, 'Longitude': 10.8812998549392, 'Latitude': 49.3977329150269}
+{'Haltestellenname': 'Siedlung (Buchschwabach)', 'VAGKennung': 'BCHSCS', 'VGNKennung': 5131, 'Longitude': 10.8811635062649, 'Latitude': 49.3667371456488, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sparkasse (Roßtal)', 'VAGKennung': 'ROSSPK', 'VGNKennung': 5155, 'Longitude': 10.8844738229493, 'Latitude': 49.3987167039686, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Süd (Buttendorf)', 'VAGKennung': 'BUTNSD', 'VGNKennung': 5141, 'Longitude': 10.8645430593493, 'Latitude': 49.4038817231889, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wilhelm-Löhe-Str. (Roßtal)', 'VAGKennung': 'ROSWIL', 'VGNKennung': 5167, 'Longitude': 10.8917808735596, 'Latitude': 49.3923669108543, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nördlinger Str. (Schwabach)', 'VAGKennung': 'NOER', 'VGNKennung': 4553, 'Longitude': 11.0175289076551, 'Latitude': 49.3257245700354, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schillerplatz (Schwabach)', 'VAGKennung': 'S-SCHI', 'VGNKennung': 4160, 'Longitude': 11.0208932714859, 'Latitude': 49.3274165946886, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof (Schwabach)', 'VAGKennung': 'SC-BHF', 'VGNKennung': 4411, 'Longitude': 11.0351108812958, 'Latitude': 49.3263852313188, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kreuzwegstr. (Schwabach)', 'VAGKennung': 'SC-KWS', 'VGNKennung': 4172, 'Longitude': 11.0262798540674, 'Latitude': 49.3361031584066}
+{'Haltestellenname': 'Mitte (Wolkersdorf)', 'VAGKennung': 'WOLK-M', 'VGNKennung': 4250, 'Longitude': 11.0297428831441, 'Latitude': 49.3629185651958, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nasbach (Nasbach)', 'VAGKennung': 'NASBAC', 'VGNKennung': 4154, 'Longitude': 11.0223082493187, 'Latitude': 49.3414107117957, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Abzw. Baimbach (Wolkersdorf)', 'VAGKennung': 'ABZWBI', 'VGNKennung': 4254, 'Longitude': 11.0149760581257, 'Latitude': 49.3633421632112, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ansbacher Str. (Schwabach)', 'VAGKennung': 'ANSBAC', 'VGNKennung': 4155, 'Longitude': 11.0213495866698, 'Latitude': 49.3370146380832, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fr.-Ebert-Str. (Schwabach)', 'VAGKennung': 'SC-EB', 'VGNKennung': 4556, 'Longitude': 11.0221748821784, 'Latitude': 49.3231383844035, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fürther Str. (Schwabach)', 'VAGKennung': 'SC-FUE', 'VGNKennung': 4597, 'Longitude': 11.0239549291819, 'Latitude': 49.3367759100725}
+{'Haltestellenname': 'Gutenbergstr. (Schwabach)', 'VAGKennung': 'SC-GUT', 'VGNKennung': 4552, 'Longitude': 11.0126271223868, 'Latitude': 49.325943555, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hallerstr. (Wolkersdorf)', 'VAGKennung': 'WHASTR', 'VGNKennung': 4256, 'Longitude': 11.0230845742889, 'Latitude': 49.3619723072021, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Heroldsberg (Dietersdorf/SC)', 'VAGKennung': 'DDHDB', 'VGNKennung': 4253, 'Longitude': 11.0046598842894, 'Latitude': 49.3662929828175, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ludwigstr. (Schwabach)', 'VAGKennung': 'SC-LUD', 'VGNKennung': 4190, 'Longitude': 11.0251431832012, 'Latitude': 49.3288642250268, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Markgrafensaal (Schwabach)', 'VAGKennung': 'SC-MAR', 'VGNKennung': 4170, 'Longitude': 11.026457637197, 'Latitude': 49.3277873052701}
+{'Haltestellenname': 'Neutorstr. (Schwabach)', 'VAGKennung': 'NEUTOR', 'VGNKennung': 4157, 'Longitude': 11.0245971107019, 'Latitude': 49.3307388899998, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nord (Wolkersdorf)', 'VAGKennung': 'WOLKER', 'VGNKennung': 4251, 'Longitude': 11.0306879594909, 'Latitude': 49.3666670327457, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Nürnberger Str. (Schwabach)', 'VAGKennung': 'NBGSTR', 'VGNKennung': 4156, 'Longitude': 11.0212783312222, 'Latitude': 49.3336691120344, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Parkbad (Schwabach)', 'VAGKennung': 'SC-PAR', 'VGNKennung': 4589, 'Longitude': 11.0313213045142, 'Latitude': 49.3239077764861, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schule (Wolkersdorf)', 'VAGKennung': 'WSCHUL', 'VGNKennung': 4255, 'Longitude': 11.0155443011197, 'Latitude': 49.3617734586839, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schützenstr. (Schwabach)', 'VAGKennung': 'SC-STE', 'VGNKennung': 4179, 'Longitude': 11.0176049119682, 'Latitude': 49.3225960885449, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Stadtpark (Schwabach)', 'VAGKennung': 'STPA-S', 'VGNKennung': 4564, 'Longitude': 11.0256721515194, 'Latitude': 49.3236714603477, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Volckamer Str. (Wolkersdorf)', 'VAGKennung': 'WVOSTR', 'VGNKennung': 4612, 'Longitude': 11.03402842907, 'Latitude': 49.3606076291438, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Waldstromerstr. (Wolkersdorf)', 'VAGKennung': 'WHPSTR', 'VGNKennung': 4615, 'Longitude': 11.0294555266792, 'Latitude': 49.3607311735458, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wallenrodstr. (Schwabach)', 'VAGKennung': 'SC-WRO', 'VGNKennung': 4551, 'Longitude': 11.0286953294638, 'Latitude': 49.3273295717935, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wasserschloss (Wolkersdorf)', 'VAGKennung': 'WWSCHL', 'VGNKennung': 4613, 'Longitude': 11.0206223111542, 'Latitude': 49.3611781857966, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wasserwerk (Schwabach)', 'VAGKennung': 'SC-WAS', 'VGNKennung': 4165, 'Longitude': 11.0134572882525, 'Latitude': 49.3284593410473, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Wengleinstr. (Schwabach)', 'VAGKennung': 'SC-WGS', 'VGNKennung': 4605, 'Longitude': 11.0308281458605, 'Latitude': 49.3322120047123}
+{'Haltestellenname': 'Wolkersdorfer Berg (Wolkersdorf)', 'VAGKennung': 'WOLKBE', 'VGNKennung': 4267, 'Longitude': 11.0250901755779, 'Latitude': 49.3580149138996, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Baywa/Bahnhof (Schwabach)', 'VAGKennung': 'SC-BAY', 'VGNKennung': 4550, 'Longitude': 11.0316625134689, 'Latitude': 49.326149579035}
+{'Haltestellenname': 'Burggrafenstr. (Schwabach)', 'VAGKennung': 'SC-BUR', 'VGNKennung': 4471, 'Longitude': 11.0611342334304, 'Latitude': 49.3251878719981}
+{'Haltestellenname': 'Busbahnhof Süd (Schwabach)', 'VAGKennung': 'SC-BUS', 'VGNKennung': 4563, 'Longitude': 11.0232023182487, 'Latitude': 49.3191817122193, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Dietersdorfer Str. (Wolkersdorf)', 'VAGKennung': 'WDISTR', 'VGNKennung': 4257, 'Longitude': 11.028943636663, 'Latitude': 49.3629568120375, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Falbenholz Mitte (Schwabach)', 'VAGKennung': 'SC-FAL', 'VGNKennung': 4458, 'Longitude': 11.0523944732847, 'Latitude': 49.3203958794222}
+{'Haltestellenname': 'Falbenholz Ost (Schwabach)', 'VAGKennung': 'SC-HAN', 'VGNKennung': 4572, 'Longitude': 11.0569171832061, 'Latitude': 49.3205407771122}
+{'Haltestellenname': 'Fichtestr. (Schwabach)', 'VAGKennung': 'SC-FIC', 'VGNKennung': 4452, 'Longitude': 11.0467110961961, 'Latitude': 49.3283607721528}
+{'Haltestellenname': 'Gartenheim (Schwabach)', 'VAGKennung': 'SC-GAR', 'VGNKennung': 4451, 'Longitude': 11.0400203893364, 'Latitude': 49.3293034711972}
+{'Haltestellenname': 'Helmschule (Schwabach)', 'VAGKennung': 'SC-HEL', 'VGNKennung': 4353, 'Longitude': 11.0306541371952, 'Latitude': 49.3291623485882}
+{'Haltestellenname': 'Hindenburgstr. (Schwabach)', 'VAGKennung': 'HIN-SC', 'VGNKennung': 4555, 'Longitude': 11.0204116319701, 'Latitude': 49.3260367768031, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rohrersmühle (Schwabach)', 'VAGKennung': 'SC-ROH', 'VGNKennung': 4354, 'Longitude': 11.0368322686559, 'Latitude': 49.329115093911}
+{'Haltestellenname': 'Schillerstr. (Schwabach)', 'VAGKennung': 'S-SCHS', 'VGNKennung': 4183, 'Longitude': 11.0218062618022, 'Latitude': 49.3271635656074, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schleife (Wolkersdorf)', 'VAGKennung': 'WOLKSC', 'VGNKennung': 4262, 'Longitude': 11.0295905851209, 'Latitude': 49.3629622451306, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Vogelherd (Schwabach)', 'VAGKennung': 'S-VOGE', 'VGNKennung': 4459, 'Longitude': 11.0462558085221, 'Latitude': 49.3184571146465}
+{'Haltestellenname': 'Vorderer Rotenberg (Dietersdorf/SC)', 'VAGKennung': 'DVRRTB', 'VGNKennung': 4248, 'Longitude': 11.0040397348848, 'Latitude': 49.3690480886514, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Zöllnertorstr. (Schwabach)', 'VAGKennung': 'ZOELLN', 'VGNKennung': 4161, 'Longitude': 11.0182669675004, 'Latitude': 49.3280417197536}
+{'Haltestellenname': 'Bahnhof (Schwaig (Lkr.LAU))', 'VAGKennung': 'SCHG', 'VGNKennung': 7850, 'Longitude': 11.199891227944, 'Latitude': 49.4713646686094, 'Produkte': 'Bus'}
+{'Haltestellenname': 'B 14 (Behringersdorf)', 'VAGKennung': 'BDFB14', 'VGNKennung': 7822, 'Longitude': 11.198603444718, 'Latitude': 49.4801044321139, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof (Behringersdorf)', 'VAGKennung': 'BEHR', 'VGNKennung': 7820, 'Longitude': 11.1984413938042, 'Latitude': 49.4815779054674, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Behringersdorfer Str. (Schwaig (Lkr.LAU))', 'VAGKennung': 'SHGBST', 'VGNKennung': 7846, 'Longitude': 11.1991116409932, 'Latitude': 49.4726360595646, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Einkaufszentrum (Behringersdorf)', 'VAGKennung': 'BDFEKZ', 'VGNKennung': 7827, 'Longitude': 11.1978600855424, 'Latitude': 49.4816817729939}
+{'Haltestellenname': 'Einkaufszentrum (Schwaig (Lkr.LAU))', 'VAGKennung': 'SHGEKZ', 'VGNKennung': 7843, 'Longitude': 11.2083178049625, 'Latitude': 49.4690219348392}
+{'Haltestellenname': 'Fachmarktzentrum (Schwaig (Lkr.LAU))', 'VAGKennung': 'FCHMKT', 'VGNKennung': 7844, 'Longitude': 11.208222918937, 'Latitude': 49.4714849435072}
+{'Haltestellenname': 'Hallen- und Freibad (Schwaig (Lkr.LAU))', 'VAGKennung': 'SWGBAD', 'VGNKennung': 7849, 'Longitude': 11.2056910813876, 'Latitude': 49.4753249158286}
+{'Haltestellenname': 'Im Föhrenwinkel (Behringersdorf)', 'VAGKennung': 'IFOEHR', 'VGNKennung': 7838, 'Longitude': 11.1913940203616, 'Latitude': 49.4787864643069}
+{'Haltestellenname': 'Lortzingstr. (Schwaig (Lkr.LAU))', 'VAGKennung': 'LORTZI', 'VGNKennung': 7845, 'Longitude': 11.2073623897721, 'Latitude': 49.4743653048164, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Malmsbach (Malmsbach)', 'VAGKennung': 'MALMBA', 'VGNKennung': 7831, 'Longitude': 11.1901307422232, 'Latitude': 49.4700379338684, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Max-Reger-Str. (Schwaig (Lkr.LAU))', 'VAGKennung': 'MAXR', 'VGNKennung': 7848, 'Longitude': 11.2126349673515, 'Latitude': 49.4759838108752, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Max-Reger-Str. Nord (Schwaig (Lkr.LAU))', 'VAGKennung': 'MXRE-N', 'VGNKennung': 7853, 'Longitude': 11.2151174674043, 'Latitude': 49.4786531578747}
+{'Haltestellenname': 'Mittelbügweg (Schwaig (Lkr.LAU))', 'VAGKennung': 'MITLBG', 'VGNKennung': 7852, 'Longitude': 11.2109757005622, 'Latitude': 49.4779146555325}
+{'Haltestellenname': 'Ost (Schwaig (Lkr.LAU))', 'VAGKennung': 'SHGOST', 'VGNKennung': 7847, 'Longitude': 11.2071136047101, 'Latitude': 49.4735363864578, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Eichenrangen (Behringersdorf)', 'VAGKennung': 'AEICHN', 'VGNKennung': 7837}
+{'Haltestellenname': 'Am Finkenschlag (Behringersdorf)', 'VAGKennung': 'AFINKN', 'VGNKennung': 7826, 'Longitude': 11.2059944707145, 'Latitude': 49.4855772386045}
+{'Haltestellenname': 'Am Neubruch (Behringersdorf)', 'VAGKennung': 'A-NE', 'VGNKennung': 7825, 'Longitude': 11.2019152062185, 'Latitude': 49.4843622965377, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Friedenstr. (Schwaig (Lkr.LAU))', 'VAGKennung': 'SFRIED', 'VGNKennung': 7859, 'Longitude': 11.1938899644947, 'Latitude': 49.4688053905327}
+{'Haltestellenname': 'Gartenstr. (Schwaig (Lkr.LAU))', 'VAGKennung': 'SHGART', 'VGNKennung': 7851, 'Longitude': 11.1931149281148, 'Latitude': 49.4689528411155}
+{'Haltestellenname': 'Hegelweg (Behringersdorf)', 'VAGKennung': 'HEGELW', 'VGNKennung': 7819, 'Longitude': 11.1947191852639, 'Latitude': 49.4847080465941}
+{'Haltestellenname': 'Heidestr. (Behringersdorf)', 'VAGKennung': 'SWGHEI', 'VGNKennung': 7828, 'Longitude': 11.2040680817539, 'Latitude': 49.486921705345}
+{'Haltestellenname': 'Im Steinicht (Behringersdorf)', 'VAGKennung': 'IMSTNR', 'VGNKennung': 7829, 'Longitude': 11.2118232146343, 'Latitude': 49.4852934101032}
+{'Haltestellenname': 'Mustleitenstr. (Malmsbach)', 'VAGKennung': 'MSTLTN', 'VGNKennung': 7834, 'Longitude': 11.1862915752626, 'Latitude': 49.4727533832737}
+{'Haltestellenname': 'Nelkenstr. (Schwaig (Lkr.LAU))', 'VAGKennung': 'NELKEN', 'VGNKennung': 7858, 'Longitude': 11.1979328209555, 'Latitude': 49.4670891534388}
+{'Haltestellenname': 'Parkstr. (Malmsbach)', 'VAGKennung': 'Park', 'VGNKennung': 7835, 'Longitude': 11.1946798209498, 'Latitude': 49.4728030996513}
+{'Haltestellenname': 'Reichswaldstr. (Schwaig (Lkr.LAU))', 'VAGKennung': 'RCHSWL', 'VGNKennung': 7855, 'Longitude': 11.2049605941638, 'Latitude': 49.4701588044987}
+{'Haltestellenname': 'Steinlachstr. (Schwaig (Lkr.LAU))', 'VAGKennung': 'STNLCH', 'VGNKennung': 7856, 'Longitude': 11.2030457641187, 'Latitude': 49.4682754036027}
+{'Haltestellenname': 'Warthestr. (Schwaig (Lkr.LAU))', 'VAGKennung': 'SHWART', 'VGNKennung': 7854, 'Longitude': 11.1935376473312, 'Latitude': 49.4667348982541}
+{'Haltestellenname': 'Wieseneckstr. (Malmsbach)', 'VAGKennung': 'WSNECK', 'VGNKennung': 7832, 'Longitude': 11.1886470570927, 'Latitude': 49.4704861000418}
+{'Haltestellenname': 'A-Magnus-Str. (Stein (Lkr.FÜ))', 'VAGKennung': 'A-MAGN', 'VGNKennung': 5750, 'Longitude': 11.0104174170986, 'Latitude': 49.4086841100369, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Deutenbach Mitte (Stein (Lkr.FÜ))', 'VAGKennung': 'DEUTBM', 'VGNKennung': 5751, 'Longitude': 11.0073466447024, 'Latitude': 49.401743225068, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Rosenstr. (Stein (Lkr.FÜ))', 'VAGKennung': 'ROSENS', 'VGNKennung': 5757, 'Longitude': 11.008455632956, 'Latitude': 49.4116705034049, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Jagdweg (Stein (Lkr.FÜ))', 'VAGKennung': 'JAGDWE', 'VGNKennung': 5754, 'Longitude': 11.0110512238873, 'Latitude': 49.3997698386957, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Palm Beach (Stein (Lkr.FÜ))', 'VAGKennung': 'PALMBE', 'VGNKennung': 5756, 'Longitude': 11.0065341654405, 'Latitude': 49.4071851734658, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schillerstr. (Stein (Lkr.FÜ))', 'VAGKennung': 'SCHILL', 'VGNKennung': 5758, 'Longitude': 11.0148877446987, 'Latitude': 49.4008276383396, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Eckershof (Eckershof)', 'VAGKennung': 'ECKERH', 'VGNKennung': 5768, 'Longitude': 10.9890487458808, 'Latitude': 49.3896977125441, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Fabergut (Stein (Lkr.FÜ))', 'VAGKennung': 'FABG', 'VGNKennung': 5752, 'Longitude': 10.9964697398364, 'Latitude': 49.4074489287585, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gymnasium (Stein (Lkr.FÜ))', 'VAGKennung': 'GYMNAS', 'VGNKennung': 5771, 'Longitude': 11.0084527434924, 'Latitude': 49.4042883563398, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kirche (Stein (Lkr.FÜ))', 'VAGKennung': 'S-KIRC', 'VGNKennung': 5755, 'Longitude': 11.0154201117878, 'Latitude': 49.4141667466186, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Oberweihersbuch (Oberweihersbuch)', 'VAGKennung': 'OBWEB', 'VGNKennung': 5762, 'Longitude': 10.992887409168, 'Latitude': 49.4033895280345, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ort (Bertelsdorf)', 'VAGKennung': 'BERTEL', 'VGNKennung': 5767, 'Longitude': 10.9936288088766, 'Latitude': 49.3927318942063, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ort (Gutzberg)', 'VAGKennung': 'GUTZBE', 'VGNKennung': 5769, 'Longitude': 10.9683759495385, 'Latitude': 49.3908728267341, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sommerstr. (Stein (Lkr.FÜ))', 'VAGKennung': 'SOMMER', 'VGNKennung': 5759, 'Longitude': 11.0105520308341, 'Latitude': 49.4047289476349, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Spitzleitenweg (Stein (Lkr.FÜ))', 'VAGKennung': 'SPITZL', 'VGNKennung': 5747, 'Longitude': 11.0025560240274, 'Latitude': 49.4090211802477, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Unterweihersbuch (Unterweihersbuch)', 'VAGKennung': 'UNTWEB', 'VGNKennung': 5760, 'Longitude': 11.0005563500573, 'Latitude': 49.4097771914678, 'Produkte': 'Bus'}
+{'Haltestellenname': 'B 14 (Gutzberg)', 'VAGKennung': 'GUTZ14', 'VGNKennung': 5770, 'Longitude': 10.9669211299814, 'Latitude': 49.3879914932201}
+{'Haltestellenname': 'Goethering (Stein (Lkr.FÜ))', 'VAGKennung': 'GOET', 'VGNKennung': 5753, 'Longitude': 11.017426258853, 'Latitude': 49.3992757048991}
+{'Haltestellenname': 'Marktplatz (Schwand/RH)', 'VAGKennung': 'MARK-S', 'VGNKennung': 8751, 'Longitude': 11.1215749291035, 'Latitude': 49.2968895581333, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Forsthaus (Schwand/RH)', 'VAGKennung': 'AFORST', 'VGNKennung': 8752, 'Longitude': 11.1214104546231, 'Latitude': 49.2999544929698, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Sägerhof (Schwand/RH)', 'VAGKennung': 'AM-SGH', 'VGNKennung': 8748, 'Longitude': 11.121077940844, 'Latitude': 49.3024157014847, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Brunnenstr. (Leerstetten)', 'VAGKennung': 'LBN', 'VGNKennung': 8773, 'Longitude': 11.12309552493, 'Latitude': 49.3196681683686, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gemeindezentrum (Schwand/RH)', 'VAGKennung': 'SGK', 'VGNKennung': 8755, 'Longitude': 11.1250980907746, 'Latitude': 49.3114469324432, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hauptstr. (Leerstetten)', 'VAGKennung': 'LHP', 'VGNKennung': 8776, 'Longitude': 11.1235249262418, 'Latitude': 49.3241492970111, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Katholische Kirche (Schwand/RH)', 'VAGKennung': 'SKK', 'VGNKennung': 8757, 'Longitude': 11.1201549846323, 'Latitude': 49.3048274552732, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Allerheiligenkirche (Kleinschwarzenlohe)', 'VAGKennung': 'KLALLH', 'VGNKennung': 8171, 'Longitude': 11.1095205641903, 'Latitude': 49.3447680959397, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Erichmühle (Kleinschwarzenlohe)', 'VAGKennung': 'KLERIM', 'VGNKennung': 8173, 'Longitude': 11.1117045318845, 'Latitude': 49.3434721162122, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Grundschule (Wendelstein)', 'VAGKennung': 'WSGRDS', 'VGNKennung': 8138, 'Longitude': 11.147286447596, 'Latitude': 49.3541524460666, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Gymnasium (Wendelstein)', 'VAGKennung': 'WSGYMN', 'VGNKennung': 8133, 'Longitude': 11.1582615904885, 'Latitude': 49.3458077109995, 'Produkte': 'Bus'}
+{'Haltestellenname': 'H.-Kudlich-Str. (Wendelstein)', 'VAGKennung': 'WSHKDS', 'VGNKennung': 8129, 'Longitude': 11.1523273300997, 'Latitude': 49.3515729531121, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hinteres Dorf (Großschwarzenlohe)', 'VAGKennung': 'GSH', 'VGNKennung': 8161, 'Longitude': 11.1127530874374, 'Latitude': 49.3394968545076, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Holunderweg (Wendelstein)', 'VAGKennung': 'WSHLND', 'VGNKennung': 8140, 'Longitude': 11.1367124643392, 'Latitude': 49.3488048434254, 'Produkte': 'Bus'}
+{'Haltestellenname': 'In der Gibitzen Nord (Wendelstein)', 'VAGKennung': 'WSIDGN', 'VGNKennung': 8142, 'Longitude': 11.1591078824039, 'Latitude': 49.3494465006708, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kaufland (Großschwarzenlohe)', 'VAGKennung': 'GSK', 'VGNKennung': 8165, 'Longitude': 11.1130752537967, 'Latitude': 49.3361184522591, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Max-Reger-Weg (Wendelstein)', 'VAGKennung': 'WSMXRW', 'VGNKennung': 8145, 'Longitude': 11.1570174401629, 'Latitude': 49.3501595976127, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Parkstr. (Großschwarzenlohe)', 'VAGKennung': 'GLPRKS', 'VGNKennung': 8166, 'Longitude': 11.1190577049906, 'Latitude': 49.343222678319, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Primelweg (Wendelstein)', 'VAGKennung': 'WSPRML', 'VGNKennung': 8151, 'Longitude': 11.1407870364898, 'Latitude': 49.3503458032625, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schwarzachbrücke (Großschwarzenlohe)', 'VAGKennung': 'GLSCHB', 'VGNKennung': 8168, 'Longitude': 11.1125377011802, 'Latitude': 49.3422916146515, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sorg (b. Wendelst.) (Sorg/RH)', 'VAGKennung': 'SORG', 'VGNKennung': 8193, 'Longitude': 11.1282121336896, 'Latitude': 49.3461694253044, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sperlingstr. (Großschwarzenlohe)', 'VAGKennung': 'GLSPRL', 'VGNKennung': 8163, 'Longitude': 11.1231986216664, 'Latitude': 49.344845692433, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sportplatz (Kleinschwarzenlohe)', 'VAGKennung': 'KSLSPL', 'VGNKennung': 8177, 'Longitude': 11.1053693232946, 'Latitude': 49.3452575560903, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Altes Rathaus (Wendelstein)', 'VAGKennung': 'WSALTR', 'VGNKennung': 8127, 'Longitude': 11.1429111433732, 'Latitude': 49.355630683248}
+{'Haltestellenname': 'Frankenstr. (Kleinschwarzenlohe)', 'VAGKennung': 'KLFRNK', 'VGNKennung': 8175, 'Longitude': 11.1068743552208, 'Latitude': 49.3487849413461, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Querstr. (Wendelstein)', 'VAGKennung': 'WSQUER', 'VGNKennung': 8121, 'Longitude': 11.146713387708, 'Latitude': 49.3522689615467}
+{'Haltestellenname': 'Rangaustr. (Kleinschwarzenlohe)', 'VAGKennung': 'KLRNG', 'VGNKennung': 8176, 'Longitude': 11.1142820529416, 'Latitude': 49.3478438684328}
+{'Haltestellenname': 'Schule (Kleinschwarzenlohe)', 'VAGKennung': 'KLSCHL', 'VGNKennung': 8178, 'Longitude': 11.1093955196955, 'Latitude': 49.3463586595281, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Sperbersloher Str. (Wendelstein)', 'VAGKennung': 'WSSPBS', 'VGNKennung': 8124, 'Longitude': 11.1494429459109, 'Latitude': 49.3528195871123}
+{'Haltestellenname': 'Bahnhof (Weiherhof/FÜ-L)', 'VAGKennung': 'WEIBHF', 'VGNKennung': 5580, 'Longitude': 10.9281771756197, 'Latitude': 49.4599944461642}
+{'Haltestellenname': 'Bahnhof (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'ZIR-BA', 'VGNKennung': 5500, 'Longitude': 10.9584541986733, 'Latitude': 49.4437985133973, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Jahnstr. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'JAHNST', 'VGNKennung': 5518, 'Longitude': 10.9652477668263, 'Latitude': 49.4420611841943, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kraftstr. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-KRAF', 'VGNKennung': 5529, 'Longitude': 10.96145368921, 'Latitude': 49.4428094405876, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Landratsamt (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-LAND', 'VGNKennung': 5540, 'Longitude': 10.9502771079061, 'Latitude': 49.4392647430115, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Grasweg (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'ZGRASW', 'VGNKennung': 5507, 'Longitude': 10.9491631019249, 'Latitude': 49.4423567264944, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Am Schreiberholz (Weiherhof/FÜ-L)', 'VAGKennung': 'AMSCHR', 'VGNKennung': 5578, 'Longitude': 10.922317600756, 'Latitude': 49.455453191329}
+{'Haltestellenname': 'Banderbacher Str. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-BAND', 'VGNKennung': 5509, 'Longitude': 10.9457950944596, 'Latitude': 49.442514895235, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Hirtenackerstr. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-HIRT', 'VGNKennung': 5516, 'Longitude': 10.9629503706341, 'Latitude': 49.4365737144787, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Marktplatz (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'MARK-Z', 'VGNKennung': 5525, 'Longitude': 10.9569699749437, 'Latitude': 49.441609170506, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ost (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'ZIRN-O', 'VGNKennung': 5537, 'Longitude': 10.9649570322243, 'Latitude': 49.4394959786975, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Siedlerstr. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-SIED', 'VGNKennung': 5545, 'Longitude': 10.9479423724243, 'Latitude': 49.446562684409, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Albert-Einstein-Str. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'AL-EIN', 'VGNKennung': 5506, 'Longitude': 10.9508161424858, 'Latitude': 49.4430820721764, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bahnhof Wende (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'ZIR-BW', 'VGNKennung': 5501, 'Longitude': 10.9574481162534, 'Latitude': 49.443771464295}
+{'Haltestellenname': 'Banderbach (Banderbach)', 'VAGKennung': 'BANDBA', 'VGNKennung': 5556, 'Longitude': 10.9254667744254, 'Latitude': 49.4489456073932, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Bussardstr. (Bronnamberg)', 'VAGKennung': 'BBBSTR', 'VGNKennung': 5567, 'Longitude': 10.9122938204929, 'Latitude': 49.4409458067642, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Feuerwehrhaus (Bronnamberg)', 'VAGKennung': 'BRONFW', 'VGNKennung': 5568, 'Longitude': 10.9100579978895, 'Latitude': 49.4397918108869}
+{'Haltestellenname': 'Friedenstr. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-FRIE', 'VGNKennung': 5515, 'Longitude': 10.9471598375463, 'Latitude': 49.4438221184124, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Geisleithenstr. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-GEIS', 'VGNKennung': 5517, 'Longitude': 10.9429769913392, 'Latitude': 49.448522529832, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Humboldtstr. (Weiherhof/FÜ-L)', 'VAGKennung': 'WEIHUM', 'VGNKennung': 5583, 'Longitude': 10.9321980727375, 'Latitude': 49.45714534419}
+{'Haltestellenname': 'Jakob-Wassermann-Str. (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'J-WASS', 'VGNKennung': 5519, 'Longitude': 10.9424499599683, 'Latitude': 49.4403263673829, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kneippallee (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'Z-KNEI', 'VGNKennung': 5520, 'Longitude': 10.945345898885, 'Latitude': 49.4499558375318, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Kreuzung (Leichendorf)', 'VAGKennung': 'LEIKRZ', 'VGNKennung': 5560, 'Longitude': 10.9341233965915, 'Latitude': 49.4319686431541}
+{'Haltestellenname': 'Ortsmitte (Wintersdorf)', 'VAGKennung': 'WINMIT', 'VGNKennung': 5599, 'Longitude': 10.9135657055183, 'Latitude': 49.4270657031859, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Ost (Weiherhof/FÜ-L)', 'VAGKennung': 'WEIOST', 'VGNKennung': 5582, 'Longitude': 10.9315949049851, 'Latitude': 49.4576073356938}
+{'Haltestellenname': 'Ost (Wintersdorf)', 'VAGKennung': 'WINOST', 'VGNKennung': 5598, 'Longitude': 10.9185911087804, 'Latitude': 49.4273465945893, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Realschule (Zirndorf (Lkr.FÜ))', 'VAGKennung': 'ZIR-RE', 'VGNKennung': 5510, 'Longitude': 10.9430575215829, 'Latitude': 49.4422111666644, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Schwabacher Str. (Leichendorf)', 'VAGKennung': 'LEISCS', 'VGNKennung': 5564, 'Longitude': 10.9342377657303, 'Latitude': 49.4343255008989, 'Produkte': 'Bus'}
+{'Haltestellenname': 'Weiherstr. (Weiherhof/FÜ-L)', 'VAGKennung': 'ZIR-WH', 'VGNKennung': 5584, 'Longitude': 10.9239334728774, 'Latitude': 49.4578779829136}

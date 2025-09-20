@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:34:13+02:00"},"Haltestellenname":"Friedrich-Ebert-Platz West (Nürnberg)","VAGKennung":"FRIE-W","VGNKennung":241,"Abfahrten":[]}

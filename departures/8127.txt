@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:40+02:00"},"Haltestellenname":"Altes Rathaus (Wendelstein)","VAGKennung":"WSALTR","VGNKennung":8127,"Abfahrten":[]}

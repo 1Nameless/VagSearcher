@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:45:21+02:00"},"Haltestellenname":"Humboldtstr. (Weiherhof/FÜ-L)","VAGKennung":"WEIHUM","VGNKennung":5583,"Abfahrten":[]}

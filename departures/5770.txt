@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:45:45+02:00"},"Haltestellenname":"B 14 (Gutzberg)","VAGKennung":"GUTZ14","VGNKennung":5770,"Abfahrten":[]}

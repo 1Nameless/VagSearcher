@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:44:31+02:00"},"Haltestellenname":"Vogelherd (Schwabach)","VAGKennung":"S-VOGE","VGNKennung":4459,"Abfahrten":[]}

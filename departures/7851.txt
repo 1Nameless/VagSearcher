@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:12+02:00"},"Haltestellenname":"Gartenstr. (Schwaig (Lkr.LAU))","VAGKennung":"SHGART","VGNKennung":7851,"Abfahrten":[]}

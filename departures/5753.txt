@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:45:37+02:00"},"Haltestellenname":"Goethering (Stein (Lkr.FÜ))","VAGKennung":"GOET","VGNKennung":5753,"Abfahrten":[]}

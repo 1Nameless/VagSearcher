@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:40:59+02:00"},"Haltestellenname":"Koblenzer Str. (Nürnberg)","VAGKennung":"KOBLEN","VGNKennung":1781,"Abfahrten":[]}

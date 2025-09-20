@@ -1,0 +1,1 @@
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:38:34+02:00"},"Haltestellenname":"Buchenbühler Weg (Nürnberg)","VAGKennung":"BUBUEW","VGNKennung":1366,"Abfahrten":[]}
