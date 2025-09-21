@@ -33,6 +33,11 @@ good_stations = [
     1731, # Worzeldorfer Str.
     1764, # Am Rangierbahnhof
     1765, # Trafowerk
+    532,  # Heynestr.
+    538,  # Alemannenstr.
+    233,  # Tiergärtnertor
+    730,  # Obere Turnstr.
+    630,  # Kohlenhof
 ]
 
 
