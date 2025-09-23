@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:40:56+02:00"},"Haltestellenname":"Duisburger Str. Nord (Nürnberg)","VAGKennung":"DUISBN","VGNKennung":1776,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:15:52+02:00"},"Haltestellenname":"Duisburger Str. Nord (Nürnberg)","VAGKennung":"DUISBN","VGNKennung":1776,"Abfahrten":[]}

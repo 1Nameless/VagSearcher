@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:34:12+02:00"},"Haltestellenname":"Mühlgasse (Nürnberg)","VAGKennung":"MÜHLGA","VGNKennung":240,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:07:56+02:00"},"Haltestellenname":"Mühlgasse (Nürnberg)","VAGKennung":"MÜHLGA","VGNKennung":240,"Abfahrten":[]}

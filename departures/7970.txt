@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:35+02:00"},"Haltestellenname":"Bahnhof (Winkelhaid (Lkr.LAU))","VAGKennung":"WINK-B","VGNKennung":7970,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:24:09+02:00"},"Haltestellenname":"Bahnhof (Winkelhaid (Lkr.LAU))","VAGKennung":"WINK-B","VGNKennung":7970,"Abfahrten":[]}

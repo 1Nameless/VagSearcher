@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:36:21+02:00"},"Haltestellenname":"Kontumazgarten (Nürnberg)","VAGKennung":"KNTMZG","VGNKennung":734,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:10:15+02:00"},"Haltestellenname":"Kontumazgarten (Nürnberg)","VAGKennung":"KNTMZG","VGNKennung":734,"Abfahrten":[]}

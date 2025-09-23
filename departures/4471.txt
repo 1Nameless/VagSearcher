@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:44:32+02:00"},"Haltestellenname":"Burggrafenstr. (Schwabach)","VAGKennung":"SC-BUR","VGNKennung":4471,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:20:34+02:00"},"Haltestellenname":"Burggrafenstr. (Schwabach)","VAGKennung":"SC-BUR","VGNKennung":4471,"Abfahrten":[]}

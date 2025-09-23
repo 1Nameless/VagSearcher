@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:40:39+02:00"},"Haltestellenname":"Germersheimer Str. (Nürnberg)","VAGKennung":"GERMER","VGNKennung":1754,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:15:29+02:00"},"Haltestellenname":"Germersheimer Str. (Nürnberg)","VAGKennung":"GERMER","VGNKennung":1754,"Abfahrten":[]}

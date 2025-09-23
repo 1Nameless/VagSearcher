@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:40:36+02:00"},"Haltestellenname":"Trafowerk/Gelände (Nürnberg)","VAGKennung":"TRA-E","VGNKennung":1748,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-23T12:30:17+02:00"},"Haltestellenname":"Trafowerk/Gelände (Nürnberg)","VAGKennung":"TRA-E","VGNKennung":1748,"Abfahrten":[]}

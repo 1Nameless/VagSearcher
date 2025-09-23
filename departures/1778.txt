@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:40:58+02:00"},"Haltestellenname":"Duisburger Str. Mitte (Nürnberg)","VAGKennung":"DUISBM","VGNKennung":1778,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:15:53+02:00"},"Haltestellenname":"Duisburger Str. Mitte (Nürnberg)","VAGKennung":"DUISBM","VGNKennung":1778,"Abfahrten":[]}

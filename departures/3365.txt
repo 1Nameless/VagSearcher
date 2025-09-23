@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:43:50+02:00"},"Haltestellenname":"Stettiner Str. (Erlangen)","VAGKennung":"STETTI","VGNKennung":3365,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:19:44+02:00"},"Haltestellenname":"Stettiner Str. (Erlangen)","VAGKennung":"STETTI","VGNKennung":3365,"Abfahrten":[]}

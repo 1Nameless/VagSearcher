@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:37+02:00"},"Haltestellenname":"Schleife (Ungelstetten)","VAGKennung":"UNGELS","VGNKennung":7975,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:24:11+02:00"},"Haltestellenname":"Schleife (Ungelstetten)","VAGKennung":"UNGELS","VGNKennung":7975,"Abfahrten":[]}

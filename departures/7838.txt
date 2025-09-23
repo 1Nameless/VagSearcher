@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:06+02:00"},"Haltestellenname":"Im Föhrenwinkel (Behringersdorf)","VAGKennung":"IFOEHR","VGNKennung":7838,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:23:40+02:00"},"Haltestellenname":"Im Föhrenwinkel (Behringersdorf)","VAGKennung":"IFOEHR","VGNKennung":7838,"Abfahrten":[]}

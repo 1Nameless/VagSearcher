@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:36:10+02:00"},"Haltestellenname":"Zweibrückener Str. (Nürnberg)","VAGKennung":"ZWBRUE","VGNKennung":661,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-23T12:26:37+02:00"},"Haltestellenname":"Zweibrückener Str. (Nürnberg)","VAGKennung":"ZWBRUE","VGNKennung":661,"Abfahrten":[]}

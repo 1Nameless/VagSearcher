@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:04+02:00"},"Haltestellenname":"Parkstr. (Malmsbach)","VAGKennung":"Park","VGNKennung":7835,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:23:39+02:00"},"Haltestellenname":"Parkstr. (Malmsbach)","VAGKennung":"Park","VGNKennung":7835,"Abfahrten":[]}

@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:44:12+02:00"},"Haltestellenname":"Markgrafensaal (Schwabach)","VAGKennung":"SC-MAR","VGNKennung":4170,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:20:15+02:00"},"Haltestellenname":"Markgrafensaal (Schwabach)","VAGKennung":"SC-MAR","VGNKennung":4170,"Abfahrten":[]}

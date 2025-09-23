@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:47:13+02:00"},"Haltestellenname":"Mittelbügweg (Schwaig (Lkr.LAU))","VAGKennung":"MITLBG","VGNKennung":7852,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:23:47+02:00"},"Haltestellenname":"Mittelbügweg (Schwaig (Lkr.LAU))","VAGKennung":"MITLBG","VGNKennung":7852,"Abfahrten":[]}

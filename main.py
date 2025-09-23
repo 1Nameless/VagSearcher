@@ -1,5 +1,6 @@
 #! /bin/env python3
 import json, requests, sys, argparse
+import os
 
 
 stations_vgn = []
@@ -9,7 +10,6 @@ Search_char = ""
 Station_type = "all"
 update = ""
 
-
 # Program Arguments
 
 parser = argparse.ArgumentParser(
@@ -18,8 +18,11 @@ parser = argparse.ArgumentParser(
                     epilog='beep boop')
 
 parser.add_argument('search')
-parser.add_argument('-d', '--display')
-parser.add_argument('-u', '--update')
+parser.add_argument('-d', '--display', help='what kind of display to search for [good, all]')
+parser.add_argument('-u', '--update', help='which stations to update [good, all]')
+#parser.add_argument('-f', '--filter', const='tram,bus,info',  help='[tram, bus, info]')
+parser.add_argument('--notify', help='send notification when done', action='store_true')
+
 
 
 good_stations = [
@@ -38,6 +41,7 @@ good_stations = [
     233,  # Tiergärtnertor
     730,  # Obere Turnstr.
     630,  # Kohlenhof
+    336,  # Tauroggenstr. NOT VERIFIED
 ]
 
 
@@ -80,10 +84,17 @@ def update_good_departures():
 
 
 def loadStations():
+    if(not os.path.isfile('stations.txt')): return
+
     global stations_vgn
     with open("stations.txt", "r") as f:
         for s in f.readlines():
-            stations_vgn.append(json.loads(s.replace("\'", "\""))["VGNKennung"])
+            station = json.loads(s.replace("\'", "\""))
+            products = ''
+            if('Produkte' in station):
+                products = station['Produkte']
+            if('Bus' in products or 'Tram' in products):
+                stations_vgn.append(json.loads(s.replace("\'", "\""))["VGNKennung"])
     stations_vgn.sort()
 
 
@@ -109,6 +120,8 @@ def load_good_departures():
 
 def find_chars(chars):
 
+    all_matches = []
+
 
     for station in departures:
         station_name = station["Haltestellenname"]
@@ -116,6 +129,12 @@ def find_chars(chars):
 
         dp = station["Abfahrten"]
         for abfahrt in dp:
+
+            # skip if not tram or bus
+            if(abfahrt['Produkt'] != 'Bus' and abfahrt['Produkt'] != 'Tram'):
+                #print(abfahrt['Produkt'])
+                continue
+
             text = abfahrt["Richtungstext"]
 
             
@@ -141,12 +160,13 @@ def find_chars(chars):
 
         # log if match was found
         if(matches):
+            all_matches.append([station_name, matches])
             print("+++  " + station_name + "  +++")
             for m in matches:
                 print(m)
     
 
-    return
+    return all_matches
 
 def handle_args():
     global Search_char
@@ -158,6 +178,23 @@ def handle_args():
 
     if(len(sys.argv) > 3):
         update = sys.argv[3]
+
+
+def send_notification(messages):
+    print("NOTIFIED!!!")
+    
+    message = "+++ Stations found +++\n"
+
+    for m in messages:
+        message += m[0] + "\n"
+        for i in m[1]:
+            message += i + "\n"
+        message += "\n"
+
+    url = "https://ntfy.catgirl.cloud/Luc3SsMbYpyfO9HK"
+    requests.post(url, data=message)
+    
+
 
 
 def __main__():
@@ -186,9 +223,10 @@ def __main__():
         return -1
 
 
-    find_chars(args.search)
+    result = find_chars(args.search)
     
-
+    if(args.notify and result):
+        send_notification(result)
 
 
     return

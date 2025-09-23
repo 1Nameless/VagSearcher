@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:45:18+02:00"},"Haltestellenname":"Feuerwehrhaus (Bronnamberg)","VAGKennung":"BRONFW","VGNKennung":5568,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:21:33+02:00"},"Haltestellenname":"Feuerwehrhaus (Bronnamberg)","VAGKennung":"BRONFW","VGNKennung":5568,"Abfahrten":[]}

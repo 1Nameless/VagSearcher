@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:34:26+02:00"},"Haltestellenname":"Rathenauplatz Süd (Nürnberg)","VAGKennung":"RAP-SU","VGNKennung":323,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:08:10+02:00"},"Haltestellenname":"Rathenauplatz Süd (Nürnberg)","VAGKennung":"RAP-SU","VGNKennung":323,"Abfahrten":[]}

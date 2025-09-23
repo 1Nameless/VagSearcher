@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:39:37+02:00"},"Haltestellenname":"Dutzendteich Bf Wende (Nürnberg)","VAGKennung":"DUT-BW","VGNKennung":1511,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:14:15+02:00"},"Haltestellenname":"Dutzendteich Bf Wende (Nürnberg)","VAGKennung":"DUT-BW","VGNKennung":1511,"Abfahrten":[]}

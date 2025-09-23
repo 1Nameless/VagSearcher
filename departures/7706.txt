@@ -1,1 +1,1 @@
-{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-20T13:46:46+02:00"},"Haltestellenname":"Sulzbacher Str. (Röthenbach a.d.Pegn.)","VAGKennung":"RÖTSUS","VGNKennung":7706,"Abfahrten":[]}
+{"Metadata":{"Version":"Puls-API-v1.2.3","Timestamp":"2025-09-21T22:23:25+02:00"},"Haltestellenname":"Sulzbacher Str. (Röthenbach a.d.Pegn.)","VAGKennung":"RÖTSUS","VGNKennung":7706,"Abfahrten":[]}
